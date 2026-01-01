@@ -1,0 +1,1145 @@
+{
+  "schema": "jump_start.validation.v1",
+  "source_sha256": {
+    "assetgen/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assetgen/atomic.py": "1642b94dfba240dfe8bd44b9f6611280d139c3923345ca478dde9fc61b451410",
+    "assetgen/parts.py": "a2445341d3a1d8f9c128204223e725d9b0ddecfc17758960b24e99b5650b8745",
+    "assetgen/preview.py": "d67b89c6b848c8e911fc85011b07a07aad23c0dbf690a9fcab217ccb4f8366ce",
+    "assetgen/textures.py": "e8c893c5a1be097f6e3bc7fcb621b4d82c80c9c504aeb75ab04ae08763c332de",
+    "assetgen/wooden_blocks.py": "abd39447282234e8aaef0436ae9ef6bf4a985b663518afefbcc2e837129b6734",
+    "assetgen/workpiece.py": "d63bd76520a86615e517484bc38b113f575e299a93d9ee09f9bc9da2acac9574",
+    "vifbench/action_contract.py": "4df9f2917b40282544719f02028b0728b6541c93d150c7694ba9f8008b09b9bf",
+    "vifbench/core/__init__.py": "6a656a5b29bc34b30ecbc446ca2e57bca45f31b090bc23de3faae4b3a9f0e3ee",
+    "vifbench/core/axes.py": "d3d8128333501fc78de50257d65d91014b6b87c0e96a262ed2b6894f162e2db8",
+    "vifbench/core/c4a.py": "33872259d754d9d5ae9c2266a45c471127685f9ae623015dc0797c80b8325c59",
+    "vifbench/core/failure_provenance.py": "4b725ad16f73b7541f4b66daad692ed1027faebb39482463325f724056751604",
+    "vifbench/core/gates.py": "6e61dc27bcd3367f47ebbfd6059abad393eb5277c2ec1e200e870882209cef61",
+    "vifbench/core/instruction.py": "d0b4ec28fef46ae8a3347b8b960f56db507a53aa0f83b801b8dfc28b84714aa8",
+    "vifbench/core/oracle.py": "1a024629c6cf12a63e4f4cf3df92ecc526aa3f8fa40e980493138985608412fa",
+    "vifbench/core/outcome.py": "029ba451f5e17b860aaba9a684191ba3c03f071f8e13725e8f65cbd8ef10ca52",
+    "vifbench/core/progress.py": "4433a84652e737a0ba6b142bb00b61d86a3d58d96ddba1653d2e2f9a81fcc0c1",
+    "vifbench/core/release.py": "ef786567299ceae722d929e7c6136182b9b0f5e4f3495751b6954d26a79f1fe0",
+    "vifbench/core/scene.py": "4b062291abd6a9a3a54076eabc8e0c3528e34fb1baa6fdc751be1617d74f8a79",
+    "vifbench/core/splits.py": "8e0e3f1d6c5931dcf2408397db5362bf7e521f725e5879c86782ebae892cc19c",
+    "vifbench/core/test_case.py": "33eb2583466b5cda32ec3df401ebe0bc49d9a410f4f482a29d16e9141bbbb890",
+    "vifbench/envs/__init__.py": "e0bcfe63c78a5b88fabdb6eb44111e208084e5fca88c442198256b82e7f7cd77",
+    "vifbench/envs/asset_objects.py": "e29da9c06c2ba548e456c00a4e0d3f307fd060521e1a7805d4255ca6b5cc9d51",
+    "vifbench/envs/backdrop.py": "c9464369aee0009d6a6dd43f804386e6850fdd5c84677b41dd58eda0a5386da0",
+    "vifbench/envs/block_support_observation.py": "02f6b437957544021e24ed48403e8a4564c79c4901b818fb02361b2c6a4e20f8",
+    "vifbench/envs/bookcase_arm.py": "e808490cbbf61cf3570638853cec7856325f2aeb1972568be573bf6a3074cff5",
+    "vifbench/envs/box_arm.py": "aed718f6cf9ce0fcffe83001a11e4e6bf72d854782d19bdff5e715007c7276ed",
+    "vifbench/envs/cartesian_velocity.py": "8db7cb6c9a21e0e7505cba9cc6ca07186d43ec5fcf24a10db66a9dafb0b280ad",
+    "vifbench/envs/contact_mode.py": "9fdf2b052118345da0cab96b1e4c9998f77b4cacfc997c479c0fcfc1cc5e2b8c",
+    "vifbench/envs/decals.py": "777a719780ded0978ce4b7cfd48c056136e51cf8334b4a17d2027e87928ff123",
+    "vifbench/envs/demo_video.py": "67c4ef11b8e195edd555de4f1deafe723fbafa967f400232250c4acec0163da6",
+    "vifbench/envs/export_video.py": "1b26d406caae027f434fadba07807184ab96b351b871cfa8e4ea44691df4597c",
+    "vifbench/envs/furniture_demo.py": "ad930f4c917e8325ad27e65b24949dce5dcf111461ad87e4d4e5562d63d8e431",
+    "vifbench/envs/human_hand.py": "c88571c23a697844f53d1d254a662983086589ccba1a2d68506acf1fcc7e661a",
+    "vifbench/envs/instruction_video.py": "35f8e7d9e9fc704347b7f267cf4296ef31f3aee0ab67264b258d72f499e14afe",
+    "vifbench/envs/lamp_ball.py": "76314583ac3245dcbfbfc045356a9c6d88e8fe58dc2937090ff7347a4e4cd122",
+    "vifbench/envs/measurement.py": "f69c6c10618bbf41392d15b2b1b4d4efd6a84f4822e273acbb65ed7cf55b89db",
+    "vifbench/envs/native_panda.py": "7c3bc904bdb3fb167661c9601ab84c2fae3d093e8d6af6bf2f6a8197ac19747a",
+    "vifbench/envs/observed_block_state.py": "8b75050d64532edadc3ebfb5e52d810c22c7d4e044af4f7710dbc8c79ff63d41",
+    "vifbench/envs/paper_cut_arm.py": "986444a7e772d904f3947e72392d1bfaf2d9ef7ab323fd406f97fc35f9b17f6a",
+    "vifbench/envs/planned_setpoint.py": "76c36240cdaf9ee69f5de454b47976f3123155d45d7b5840af9fbb149c40154f",
+    "vifbench/envs/receptacle_geometry.py": "a4e47fa20261fd70d9e94a0bdbf7b0e550191fddb94842d8123f413992816f8d",
+    "vifbench/envs/render_style.py": "1b0cbd368c99b114a3aec4211849eb8be54d907cd1d5a6f504980ef62f86ce07",
+    "vifbench/envs/rendering.py": "4967d30d2924d5378946844c5bec03b5bebc8e4f342a1008d9007313f00c67a3",
+    "vifbench/envs/robot.py": "82e215f97a3e3f6a142acf5adeec8e731806a985c7a4bfbd470b06d1f5b0439b",
+    "vifbench/envs/robot_driver.py": "38e3c9063de60509b0734e50351464a331fe175b4aa87618a06acbe37edcee76",
+    "vifbench/envs/robot_gripper.py": "897c6e11c59e3c7a8d21f030e128ac713dfaf937b4dd550687d2e528c974e080",
+    "vifbench/envs/robot_observation.py": "db804f407a6f8f1a1d8ad3df8400fc5d8d4d53cdb11234f8359088b471bf5026",
+    "vifbench/envs/robot_pick_place.py": "702c40e819e3b5c320ed95c2080b0665568a0ca1a1e7c684fc32e2c2fbc27499",
+    "vifbench/envs/robot_stylus.py": "bd368af97992fa89b3e09198bf158d3cd544990de456d0d5b203274c74b44138",
+    "vifbench/envs/robot_suction.py": "bfc92d61504fb01a1d62fa7ceaf1ad23126f5cd8d7ed5e88354bffdd703bb85f",
+    "vifbench/envs/setpoint_guard.py": "2677d0ca513c2396c85efd5dbeb93eef9ee87abddf4ee2ef2c7fe9da6b669847",
+    "vifbench/envs/stylus_trace.py": "b97035dbb07d30dbfa61e6f39ff60493059bcff027a8c0e0616ba3765e38a441",
+    "vifbench/envs/tabletop.py": "fc4f285b994f494b5ced146fa58406395aab0962a86d9398c73480393db3c5fc",
+    "vifbench/envs/tabletop_camera.py": "73fb5eb53724db5295f612cf6165d11ff0eb073ea343dc8674290ff7cdb55c4f",
+    "vifbench/envs/touch_robot.py": "a932f6493bd09d842fca0054759f7e3233064e0dd6e0e4f9bc5f23aa55537ba9",
+    "vifbench/envs/touch_toys.py": "921fcf4db6728e2edb27eed9c6d0ac16f975ad4c8f89a5f66a93e5651ecfae2c",
+    "vifbench/envs/toys.py": "b9c37f9edbdfbc06eb06f25c6de7da1b31f3782226c1f3f952a90110eb2dd6de",
+    "vifbench/envs/tv_remote_state.py": "d0783f503ac913459575f2db8a40e61e825aa094e9394b22d4ec528e973a1f43",
+    "vifbench/envs/wooden_blocks.py": "ac24905fd05e8ccf891088a374bcd9929227035103f72a4d5022c2553c0f761f",
+    "vifbench/envs/wrist_camera.py": "0a9f60f2980a5bffd3818b520d666e3a457d3bbd52efa30c75a4ea5087b389b7",
+    "vifbench/families/jump_start/__init__.py": "eb4478a32a330f148900ef0448e3716f78880bae4c233f2f85cb6274a1b56d36",
+    "vifbench/families/jump_start/budgets.py": "8948da8c42020a3a59b571e6446edc537467b70ed55e851031a437546ccaeaa0",
+    "vifbench/families/jump_start/cables.py": "dfb780fc717a43102dd49e70e1cc4e0814c4e378992dea6daf13f7e29173d176",
+    "vifbench/families/jump_start/contacts.py": "da8c78a57a3b43250f69c9c3dced4caff685b5d1d17e47153b71d08eb1663f0b",
+    "vifbench/families/jump_start/environment.py": "e00d0c79f5bc7bf8d23ddc58692e2383bd0de8f97328bd4610a25d150443f6b4",
+    "vifbench/families/jump_start/evaluator.py": "7325415feff78ef452587d7c7f2abb83672573fb0e97383ed0e32691f1d60b01",
+    "vifbench/families/jump_start/fast_projection.py": "3558c561a16dc80e8df40c9b3c75bcb3b568af9582fef35b6ed7913319a2879b",
+    "vifbench/families/jump_start/generator.py": "cfe82d31b472f8745b21685a728035aeb37314dece44b33a8d7384717917deba",
+    "vifbench/families/jump_start/layout.py": "1ebdf77a15b2043042f75fe379d7672823e09356643c5c2d2eba113435aa6b60",
+    "vifbench/families/jump_start/media_support.py": "c2123f0ddd08b7660133031ab6cf75f5c02ba12b32f2a363892facc47df3ca4d",
+    "vifbench/families/jump_start/model.py": "69362e1e4eed3f51d13d33b1008ce685aa9dd918eea5765f72fff5a8e0abc8d6",
+    "vifbench/families/jump_start/motion.py": "3aeca673a4fa8ca7484c72ac4e2e167e112cbd778d2bdda970c08bad1898441f",
+    "vifbench/families/jump_start/oracle.py": "9ecb658b4dc137d14c3e9fe9d2dcb54f03cf5b204dc9fc78c794552e4a996c1b",
+    "vifbench/families/jump_start/render.py": "cedfbc942b22619196b1d196581db7199eb2b99bca969d60c61f1b82914b4462",
+    "vifbench/families/jump_start/room_check.py": "09c61a60073872e64f372e4559cd5606d46704281ff649d27a2b2c727bfb2a6f",
+    "vifbench/families/jump_start/split.py": "8ec898a5f18fbe05761f8108c4dbb0adb1f59150b5e1efbf6cf4f213e9fd3a4e",
+    "vifbench/families/jump_start/validation.py": "d5100bdf494d9594187ee6f0a201135b7631f5803f256115411edee6b62914e2",
+    "vifbench/motion/__init__.py": "e1f35de4a6fd060f9dba71f45718e30362c0117b1b85b6432f23efeb68cec747",
+    "vifbench/motion/bootstrap.py": "f40464027addc451d86cca623028e64052f0e69d12f69823e2706f10b36531dc",
+    "vifbench/motion/configuration.py": "f32c4f3144058f7fa3ddd33a25b384ce4eb58babf4f0f7feb2a5fabdca3d6409",
+    "vifbench/motion/contact_depth.py": "ca2248ca372e092d2a86a6f599a9ad1f62696891c59fc6999a0881a200d3f02a",
+    "vifbench/motion/contact_observer.py": "871fc62856a5332c9bc786b627ffc38e3d86f7e896f59025ea6933572886ec7d",
+    "vifbench/motion/escape.py": "43b2e89241d4a59eff388fdc32708ebd0ea5010e13d1f6358ee3b6e137e4a3f1",
+    "vifbench/motion/ik.py": "d9eed9261d0d763625c9c957ddcfb3f09a5e276b2764e45abb883a004b3d1dc0",
+    "vifbench/motion/lamp_ball.py": "0cc18bda8855e5697c7ee03e36b3340b6fa501dac172cece5616dfe93fc40b3f",
+    "vifbench/motion/payload.py": "f63dff6741f136227fc0350124cca9cf549243cc9f42be17dc5f90d52e25ef6c",
+    "vifbench/motion/solver.py": "08b7e5b57d021e7b606f7c4cba32f270f804c87c046b8948e637e7c254e6f8ac",
+    "vifbench/motion/support.py": "5c8be85c6169568d70a87971fb6156066be7b11b288cbf1c1a0ace9b6b72954c",
+    "vifbench/proprioception.py": "68ac3801008941784008d2decf2afa76e7fd464978b28fb6fdc8b6109d77004c"
+  },
+  "runtime": {
+    "python": [
+      3,
+      10
+    ],
+    "versions": {
+      "mujoco": "3.3.2",
+      "robosuite": "1.5.2",
+      "numpy": "1.26.4",
+      "scipy": "1.15.3",
+      "mink": "0.0.5",
+      "toppra": "0.6.10",
+      "qpsolvers": "4.13.0",
+      "quadprog": "0.1.13"
+    },
+    "controller_code": {
+      "controllers/__init__.py": "ff4bd26d31ae5b28fb96d60877ca6aa52be9f6e37e790689df9af60cb9efab61",
+      "controllers/composite/__init__.py": "d46ba2fe57fb9417315001d32c9f5411a3208eecc192fdbb92646cff1e31ef34",
+      "controllers/composite/composite_controller.py": "28e1bd7d1f48d6f6d9799dd6ef748040fe2833d384f905bcdc6369a67cfab6d0",
+      "controllers/composite/composite_controller_factory.py": "eadacb99410312f084dad5c248eff0dfba4070b5b2c0ce2ade86ab14f23bbcfc",
+      "controllers/parts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "controllers/parts/arm/__init__.py": "c74cb69ff0173b646ff5025e08e10386340dc491dafa2bacecd7ce2d0ec047a8",
+      "controllers/parts/arm/ik.py": "700f8ac41541cd30e35f4507176054cbfc96f2063068920870759dac53db0936",
+      "controllers/parts/arm/osc.py": "e406c0620b039156e4643fae68983a6ca19234632897b8a87bd6062b98869796",
+      "controllers/parts/controller.py": "dabc92411886895be495ca920459c00433f17be7240510872a6fd5c005545e20",
+      "controllers/parts/controller_factory.py": "db74f3a52666d5755bfb12c63e8c84abfc0dce8f3e70d23b17c87a53ee4a4fdd",
+      "controllers/parts/generic/__init__.py": "0eab222c32b32a38198a297fbb035d4261f10ccb41766ad355f8810f7b982b5b",
+      "controllers/parts/generic/joint_pos.py": "744ee0d0a793a0bb3acb1822a20c8960b25689001fddb1f343a1ea7d4f2788aa",
+      "controllers/parts/generic/joint_tor.py": "63d64ba63104f1f5d31293d7c88f7bfa2309f6b7a397a50cb5899807d5096e97",
+      "controllers/parts/generic/joint_vel.py": "4e8e5c15208c00a1e068efd4caa91f780369647d49e82e51bd1631d92e819fc1",
+      "controllers/parts/gripper/__init__.py": "f98ad958b344fae5b3676fd051e32e4e41465aff5334d8affaa1e7d947cde877",
+      "controllers/parts/gripper/gripper_controller.py": "8cd31a8683f9e6da11623f0aa83eab8a3678c165d4f1b86a1b47f17e9798f460",
+      "controllers/parts/gripper/simple_grip.py": "2207911877d3416ae7dd247c948eeae9c684c511e92cb9dc5410668b40a90c4c",
+      "controllers/parts/mobile_base/__init__.py": "ee437a0ef26c536d6f1b2e5bd78f242a8452804e419a04b11e399cb568258853",
+      "controllers/parts/mobile_base/joint_vel.py": "1760095cec61e7cc81cb83eb3f705ab11a0e816ca6fe021ae3d413f8f08ebe26",
+      "controllers/parts/mobile_base/mobile_base_controller.py": "755c201ae0dbbb0a5008858558d73ed902f27684488755e7e1d8e0cb317a0d89",
+      "utils/control_utils.py": "c599f39eaae07b581155ec42c498cb3888cd3e50f72062bd1d2ff13b69e164b5",
+      "utils/transform_utils.py": "bd96a08eab2c7dc2dde6f9363ed3595b41105e70cde2dca6a6c2fed27160c445"
+    },
+    "robot_assets": {
+      "arenas/bins_arena.xml": "f0e6231a5647ed90d691594a92887acf29a3b3a67d1c52fb598c5dbf344baf64",
+      "arenas/empty_arena.xml": "bf18901870dccedba2d7ec0f7771d545471b1a6306250007c906c076482e5acf",
+      "arenas/multi_table_arena.xml": "7f92c28f2fb6790217064e8cf86f883d7de6fe057caf653b2f7cca1f8ac05d72",
+      "arenas/pegs_arena.xml": "d734129237879d9dbfae44c46dd9952072a0d3eecba35196440ddd1d8b8af316",
+      "arenas/table_arena.xml": "855c2fbc0758c6b7cf3ff8b55a12032a9075ed0807e13ef463ccfbf1fb9d327e",
+      "base.xml": "6b24417576ecc2300a52b1643da0c1e7edeac68d434fbdd4d11fc656dd302f9c",
+      "bases/floating_legged_base.xml": "2a6d71bdf3bbe57b91fda48ecc0564ca8b63a296a6b03d263b1317d8b0d665de",
+      "bases/meshes/rethink_mount/pedestal.dae": "b9a74be4ae114c9acafccf68e1e49d8fd815ec030012ce1b60bdcf9b30db49f5",
+      "bases/meshes/rethink_mount/pedestal.mtl": "ad7c0b8f65e2212a0c70ba09e79ff4729cc288a963bc52d69c0bc0304a683aaa",
+      "bases/meshes/rethink_mount/pedestal.obj": "a5db81bfd184f4a20857a238d878cdb73428986767ec7aec5bd629f75ee71c75",
+      "bases/meshes/rethink_mount/pedestal.stl": "f96ff12bfb347c77580e4392556b15e47ef7228711c45b0f1193b100af22866a",
+      "bases/no_actuation_base.xml": "4eec3bdf598fea138c502f7ad5970526ec890dadb830694f755f0bfd0106ea75",
+      "bases/null_base.xml": "6633e27dd1f63b06e8931d4381331287519a924ab45af6baf9046d59f157f52b",
+      "bases/null_mobile_base.xml": "f4c8c40483be08ddffdd0c7318c4a5c8c74b58306af55a835947692460a26145",
+      "bases/null_mount.xml": "7d77d0a1fae81041a976165ebceaf1a91145a7b1924264d5894ae57a0c45bedc",
+      "bases/omron_mobile_base.xml": "703d342e1959e20da635a0983055fe876f1b47951923b279d40a86943a386288",
+      "bases/rethink_minimal_mount.xml": "0d8d24110d71f4b95a7b0ca7673c4f5287d205b6c06274126f85e285035bc2a5",
+      "bases/rethink_mount.xml": "7a7b2593020c40c7c36e1794e131e9bb2cb824778aaf39ee9c32421ad6f85ab0",
+      "bullet_data/panda_description/package.xml": "9f51b350ec17fc46cef9e7e64d8c33b4f353f73cfe1bd07f73c151190f7d5331",
+      "bullet_data/sawyer_description/package.xml": "b45f9a0cceb92ffa58b2af7621cf32005cf310fdde9bcdfffcaedcb3a3b33a12",
+      "grippers/bd_gripper.xml": "8199c9aaf99e9781543c55f5ea6a1ab433ba0953af25c0cede2c5e846ee8382f",
+      "grippers/fourier_left_hand.xml": "01cf4dc513054358707f189b3eb4c12ef1bbedb2aae179622084a9875c91d32b",
+      "grippers/fourier_right_hand.xml": "0ac8b3a858a9f35a1347c20b880d8b21fee1e18bd69204e4dcf9728b8a03fc83",
+      "grippers/inspire_left_hand.xml": "1c2ba5a49a6f37713a462dd83b5703f0c1c62d13e6c961f0b8b6311f7ff06508",
+      "grippers/inspire_right_hand.xml": "0e7e90411507f930e6444563305d3692ad3f3ddce8fd9914f210f2cd5b814778",
+      "grippers/jaco_three_finger_gripper.xml": "2d3aa513efdf1a66c529bfc7b897e17b1d041ab3c05f946daf43a3097a188142",
+      "grippers/meshes/panda_gripper/finger.stl": "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8",
+      "grippers/meshes/panda_gripper/finger_longer.stl": "8857e33ee59c3a395c3036a11e4f1731c88c203c821bb03ca97737a2d04cba27",
+      "grippers/meshes/panda_gripper/finger_vis.dae": "caefea762f2d18ca9412cf6c2e64e5007ad03571181d790a8e0c828b1b2035cf",
+      "grippers/meshes/panda_gripper/finger_vis.mtl": "54213c34eb8bc8db0d52a3d38c28954dcb7e3d36395d5f78a77e6f5efa5f1d69",
+      "grippers/meshes/panda_gripper/finger_vis.obj": "105cce7bacc069fd288a55b214fdfe37287d52f26d844940b56f022ad5d4839e",
+      "grippers/meshes/panda_gripper/finger_vis.stl": "e49613148a74f1ba9b5793813078e5becf15833e0296073dc1c523508be35ae4",
+      "grippers/meshes/panda_gripper/hand.stl": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed",
+      "grippers/meshes/panda_gripper/hand_vis.dae": "fe5d445d509e44a9bd107ff78f0b03c49752c98e5e0a8ebafddf2b6cf5a8b380",
+      "grippers/meshes/panda_gripper/hand_vis.mtl": "732ba90affaf8debb3a4f3bddbe2bc5438137ed5cf325ce1f5829d0bab5e7b82",
+      "grippers/meshes/panda_gripper/hand_vis.obj": "c8fa0939d6143d690838f611716901bbf5220d12068a5a60d76251bd3d24862f",
+      "grippers/meshes/panda_gripper/hand_vis.stl": "fdeb1a924b8d0f1f997f47d6d8af102c7290a1d5144145efdc39501dc13f0fa1",
+      "grippers/null_gripper.xml": "3f89080fcc1011d1ffaac8aeaf0bda1f09a53291abefe4107bdebbf0662b882e",
+      "grippers/obj_meshes/rethink_gripper/connector_plate/connector_plate.xml": "e910f4eb39de8c473d7f5ed813ea6ebc9991065178856924c726e0c283ac8143",
+      "grippers/panda_gripper.xml": "066fd7ae45afb11e1844869360e587646e9768210ba5389aa3cd35292cde29c1",
+      "grippers/rethink_gripper.xml": "4cb6a716d879c26a9197d17865acee204c82f672d53c675f1b4a8efd169127db",
+      "grippers/robotiq_gripper_140.xml": "4792761b61411052ced36116ee8a0553429c9756d095fddf3730bfedb67900f0",
+      "grippers/robotiq_gripper_85.xml": "5b2ebc1c36c71c3246fe2a9e95040cf2fa08d1f156a1ca6340efb10967d942a6",
+      "grippers/robotiq_gripper_s.xml": "08a7b85b0146839273ff07c419a013e12754ba45dd777089e59af746c12baf3e",
+      "grippers/wiping_gripper.xml": "c1b338bd5fb15deee9087f3deb4c3bf554cdae239d4bbc12211e9855fedea4f4",
+      "grippers/xarm7_gripper.xml": "17f64d3dbc7f0df574ecbe5d83b4d5e5efc6a159cfba499723d92f37139b942a",
+      "objects/bottle.xml": "aa724e4080db8bf0bfbf917d047fad952f8bcf50f205310d4bbf5eed66b06d70",
+      "objects/bread-visual.xml": "315a0b43317c50f70de811f2af8a6d7def4cc0810782d91591c083df055aada8",
+      "objects/bread.xml": "fb58c4d9a38baec0bc8046270e0d5f2756f283677dc4b8af3d3ae3a10bac50c8",
+      "objects/can-visual.xml": "f8d03dfa9a2f65b0591ef83531dc3080342c5681377f1f4defbd5e3f1161ed17",
+      "objects/can.xml": "c9401545f5e9b621d957e75432b0fc551ab94de96cd41833604080d0c16889a1",
+      "objects/cereal-visual.xml": "e43e62cf232e642f363e2fddefb913a5513a4e3609af6a5763ed48465881b73d",
+      "objects/cereal.xml": "a1fe1155ab3eccd824bda9b2f9bcea62fe461a8b92c2b6315b812921edeb8900",
+      "objects/door.xml": "a2ba3be6223732494ea5f1ae9c7b7d48da7be4b2e304a4240114bc32315c410a",
+      "objects/door_lock.xml": "411d0acbc8aa4d331da4309021ca7a5fe5c59d6c22e66408101492e99c723679",
+      "objects/lemon.xml": "1c377709b2e2efd185b9cf7cad5e410d255d73d545fc841aad16c363575da374",
+      "objects/milk-visual.xml": "3d3ecb7ac0c82a571ac65348a0aff470217b764350e90749d51827733c097e1f",
+      "objects/milk.xml": "b36bb019d5abac8a9d73b02dbe6728b77d3728ed9ba514d9084cd87e85e31c4f",
+      "objects/plate-with-hole.xml": "d97427a22d67484779162eb46f4b465958bcb80afaa3bb99e311718c1a18ade0",
+      "objects/round-nut.xml": "538b04d95899af7ff9fa0205711882fedffad8c9c03aa1a31493d67df42c8636",
+      "objects/square-nut.xml": "d7310836fb05f1ba02f35c7915b7b3a4557fe1c2bd11e859c1559a80270d48dd",
+      "robots/baxter/robot.xml": "d503fb3f98df6510a574e6b08593756c5d09c66d0f177069fa425f1a6c62cb04",
+      "robots/gr1/robot.xml": "c2806641a8e41f10d1daba7b56e2409da37496720deb5a27420b6195bc8fc60d",
+      "robots/iiwa/robot.xml": "c53a30dfbd497eb3dda94e50ee0fc2fe89f1e98171558db3bac78406cecc3e9f",
+      "robots/jaco/robot.xml": "c8410966feb24642b2895170990bcd4786f4d69fa752d03b2235223f043252e1",
+      "robots/kinova3/robot.xml": "1189a756907d204e5b34881887886e993fb59f0147284bdd5b2937602447737a",
+      "robots/panda/meshes/finger.stl": "2d07a740392f3b9b0816f65d64fff9927d3d57c897870fc4b6ff9c56fff3a0c8",
+      "robots/panda/meshes/hand.stl": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed",
+      "robots/panda/meshes/link0.stl": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+      "robots/panda/meshes/link1.stl": "d24e332dffccf260b91d05dde17c5998bb9559d37da8608a8ee5213d9661f603",
+      "robots/panda/meshes/link2.stl": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+      "robots/panda/meshes/link3.stl": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+      "robots/panda/meshes/link4.stl": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+      "robots/panda/meshes/link5.stl": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a",
+      "robots/panda/meshes/link6.stl": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+      "robots/panda/meshes/link7.stl": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_0.obj": "ff032aa0aa3514c0820f8c07a676892fe5a7a85977ed3e4818d8ee8080cd8a2c",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_1.obj": "d033464e59f40a3096d2d6cf7853afb5bdb258bf19accefa24fa040ea73763e2",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_10.obj": "5d879fddef79581242c8d28bc4dea19759712f5d83820b9a7c8bf519035d52d3",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_11.obj": "1f47131b0f4a638b64065fa9d7fa0f6d196c7aa56ba717ce9d127d36a67338a5",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_2.obj": "5f8782b8a222da3981d0c0108930fb8dadf44639a16bd85bc89cd7401ee5a766",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_3.obj": "3fc91c0cd10c4aef9a493699fa83457c225d0854b28d55ccb0b47fe38f412f28",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_4.obj": "f23819a788f7ce26965e540cef7a9bf5970ed99da3c1b875a91b0e544511e39d",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_5.obj": "e8e5ff98258aaca852979fd62a39d929c1d726d9e6fa19f1acc030553cdf2ed3",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_6.obj": "41be78cbdc6b0d401efe4fa630fe6924ee3312e294403aa35a4e18a70f99139e",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_7.obj": "75e3a2661f6366bb6c665282cd77f18b0da09ec1eaa8df29617fccf279970f6f",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_8.obj": "d751e2ad68ca735b0c3b0f8f11f7364026fe64166ebf4aab69446d4465c6129d",
+      "robots/panda/obj_meshes/link0_vis/link0_vis_9.obj": "19817601101caeea79826ffe057ad0481b97f60e80870ee768fe32b6855ab9d2",
+      "robots/panda/obj_meshes/link1_vis/link1_vis.obj": "7e6cffc2656cac8c8faa9b43e41cba312b35519c9cc4c5bddd7159f14df50f2d",
+      "robots/panda/obj_meshes/link2_vis/link2_vis.obj": "42ada2805819bd9364e567e23b4c1b71b91d9ac02525598d823c14bf8d25dabd",
+      "robots/panda/obj_meshes/link3_vis/link3_vis_0.obj": "6a1f18e21663f2acea23752dcb79b2a8e8ae96ab286dd9d90de1d61c0dd87c0b",
+      "robots/panda/obj_meshes/link3_vis/link3_vis_1.obj": "73ad9e69c96283cc865424a64e38b53b7cd4385a0ff9834cae91a258ab92cb97",
+      "robots/panda/obj_meshes/link3_vis/link3_vis_2.obj": "9cd5a95e3599005bfc76e3700f1e3b3051efe07665b0ae6efbce75860a89e7f9",
+      "robots/panda/obj_meshes/link3_vis/link3_vis_3.obj": "01f69ca50a96cceb1bc1a0fcb4de9a7fe2b5b11d1d2e2a5c445723acef7eb483",
+      "robots/panda/obj_meshes/link4_vis/link4_vis_0.obj": "76f42fd26edf4a6b78b055d3b48c4df59cebb93ffc36fc6e6e6c8d441dbec3c9",
+      "robots/panda/obj_meshes/link4_vis/link4_vis_1.obj": "85907c1c058ea1133cd6cf5a23535a1b77257b4852c753e08cbf87f79c4003c2",
+      "robots/panda/obj_meshes/link4_vis/link4_vis_2.obj": "a019f7f862b782af509f649050ef45354ff73642742dea7525d8e1369a07fd94",
+      "robots/panda/obj_meshes/link4_vis/link4_vis_3.obj": "b0fcc4417a0680860ee11af60df227ecc328b4b1c66908b9872dedfa8620d992",
+      "robots/panda/obj_meshes/link5_vis/link5_vis_0.obj": "e30aa36ca950b2b57ba695423ee30da5da662b1a70b72d1533c5cd435b88355d",
+      "robots/panda/obj_meshes/link5_vis/link5_vis_1.obj": "1d4089d9f2d26ef677ff42b27a2cb4ba9691a8fcd19ac665ac5203b23d22b876",
+      "robots/panda/obj_meshes/link5_vis/link5_vis_2.obj": "c095257424ff95526d2ebab4f396833a2d77227e0d2b3bb899a0019d19c38c49",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_0.obj": "ca3ca6f238a0ed1138bfd5d11982f610d96dfc98d2d663646f07fc4c2a3ea7b0",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_1.obj": "a96dc760e3b8b0f6ab4e098248e4019e67ec9fcf404c6ab944e216dfc752e590",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_10.obj": "915c2eedef0d04869814126a96da1ff70d1fc89fc65ac80021084b00cad5d757",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_11.obj": "6edb35baa656d0b647541ab9de4706c4d471ec831e732955f9f4d347f4bc02fb",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_12.obj": "5af3b6bdecc4de424eb0217627bf0f6185f126dbb0bc1a7fe39253f0a26f2907",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_13.obj": "21dfaf6cb5f27a8593be82cee6ca3023e3829d5f2be5e30af54b5955ea87a554",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_14.obj": "8aa89ae8b85fb54400771754d25d6813dfb41299821bc984f37498ac0d9cba14",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_15.obj": "a9c3bcfb59c80b0e9f67c62775ea7564f1f11f55faf94b971c7fa2ee436e91bc",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_16.obj": "0e76221e7c530dde22117afc57d95d48ddf30a5e586e3bd99ba6777a30b50e58",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_2.obj": "bef85a944a58e7032a765cbb10445ac44450fe047f3fefe501e3a3ac90dd6caf",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_3.obj": "a8f1f77b3978a16fcc8b4dd00af50431d1bca26576ef92f73d90d984dd188211",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_4.obj": "0cf60228d09854089185c5bf9f23004603b3aef874b61b2b8dad7bdcc29178e1",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_5.obj": "dfdcbfb610c052e2a4830fbc26a53ec99c0658ec3664a179c5471ff42d6a60de",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_6.obj": "b13bafd7d8cee84a07e5a0667da8d1e1d9467112415332f23ef79c582421f8ce",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_7.obj": "52d8f9cac4326716f46fad9aa1314491d377b1b36a374258a97aae196b006e51",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_8.obj": "5e586f0aaa641cdae0d372bd2fb689600cf13fc629a52ba4ad6076bfa7b0834f",
+      "robots/panda/obj_meshes/link6_vis/link6_vis_9.obj": "3a3caf4c3596ff2661d559ee291a9ac7f66a6d943ebfcc417f229de72962d0dc",
+      "robots/panda/obj_meshes/link7_vis/link7_vis_0.obj": "4a43571b6feb5dbb0b6f5b3d0a06f51f356371d27a10fc580c985107db16f2ac",
+      "robots/panda/obj_meshes/link7_vis/link7_vis_1.obj": "0fefd18ce20e90dac5ce7d181e676e6cf7504cca1f050c4d05c098169b417116",
+      "robots/panda/obj_meshes/link7_vis/link7_vis_2.obj": "44ae15f4a83bd36f4de3cce78e3f592c8a070ca1fd4539be3b1c58e21d8d8671",
+      "robots/panda/obj_meshes/link7_vis/link7_vis_3.obj": "08c6308530928ae7234edd1297039aff02b0d84d8bbfec8d01c5ab104fc4209b",
+      "robots/panda/obj_meshes/link7_vis/link7_vis_4.obj": "53e0bffb56a0fe9ebab0f43dc997512287ab14d8f9b2d77f1baf7f0c96367f59",
+      "robots/panda/obj_meshes/link7_vis/link7_vis_5.obj": "1fd161fb00e729732950770f20fb6e75c5a5ca1620bceac9d550c54f322d469d",
+      "robots/panda/obj_meshes/link7_vis/link7_vis_6.obj": "cd4f2b39adfd4857f922f3104fdd4cef01390265a5f2582c73d97f39dbc1755b",
+      "robots/panda/obj_meshes/link7_vis/link7_vis_7.obj": "f4f9e3c8532df4d1588e1c2ff82fae10facfb30a52329b7f595ee37d7bad6229",
+      "robots/panda/robot.xml": "67f62e98681d2ae0d5c50352105492b0041bcc9b9502e83fed02823195338c90",
+      "robots/sawyer/robot.xml": "dc8faaa097f04837af3d642a8779b28c4beb45ae835b9ed856e2a3089cc48ec7",
+      "robots/spot/robot.xml": "37ad5e0c3c6ac21d4237f79c33208c4962ccb38660c67b0f2173b7e4935ef292",
+      "robots/spot_arm/robot.xml": "82206fe0b542f3b102c1a30bd0924e4360b6ab3848263fac9e40a25ab689f7b7",
+      "robots/tiago/robot.xml": "bc6215009a0eba4ae44a0360309aca899c74e2e9a0bb25c0b95002d14b62293e",
+      "robots/ur5e/robot.xml": "f39d815f476aac03574b06dcbddb787efd6a92e0eabf5404e68221999f3fe364",
+      "robots/xarm7/robot.xml": "23baf73a2705e7ddad4953989610b16e7c980d6fe45de209cc2ea05e03d657ea"
+    }
+  },
+  "qualification": {
+    "schema": "jump_start.qualification_evidence.v1",
+    "run_sha256": "2a2cf38358a4352cd83e593ebee8764e8f6d2554175d73ec425c95c6acc5e589",
+    "manifest_sha256": "ddb0c66480c296013e594475793bd4ad74e04689aaff5a8c3f4904d79afe39c9",
+    "completed_sha256": "f9e03cb32a3acbe8c14becc4edc1df6799dd1758482b5aa009f68a8949d2a11f",
+    "summary_sha256": "370817ca0e5086dcffeba1d65f45eaba29dc00c9974c6f5e45fd7c5f2c8a16ca",
+    "scheduled_cases": 450,
+    "cases": 450,
+    "executions": 1125,
+    "passed_cases": 450,
+    "passed": true,
+    "full_cohort": true,
+    "cells": {
+      "easy/train": 150,
+      "easy/heldout_scene": 150,
+      "easy/heldout_mission": 150,
+      "hard/train": 225,
+      "hard/heldout_scene": 225,
+      "hard/heldout_mission": 225
+    },
+    "refusals": [
+      {
+        "case": "easy-heldout_scene-20032",
+        "level": "easy",
+        "split": "heldout_scene",
+        "seed": 20032,
+        "members": [
+          {
+            "member": 1,
+            "cause": "oracle_exceeded_1mm_cap",
+            "error": "native geometric 1 mm cap exceeded at 21.010000s: 0.001009426 m ['clamp2_-1_handle_rib0.035', 'gripper0_right_finger1_collision']",
+            "controls": 420,
+            "execution_uid": "4bfbc861c31f431492f4d5cfb9f91908"
+          }
+        ]
+      }
+    ],
+    "top_up_manifest_sha256": "5a6c1b4debf8655a3ba7017d21dab6dd82e810707b1bddcecb595519298fa670"
+  },
+  "qualification_evidence_sha256": "019c1cae5dc1d71cfa4fc21ea0e88df6a705f4696c2895c75d0d8a5dd49ded81",
+  "validation_oracle": {
+    "schema": "jump_start.qualification_evidence.v1",
+    "run_sha256": "6e6c20c76ea64c4bde94acbba1e81d1d5165b304101ff6b75e8bca22e10b716e",
+    "manifest_sha256": "87c7f4c78ed40dc97b034f14ab1ec8863b0b89b7b042550259061317e7b1d363",
+    "completed_sha256": "e92172ea762e3e951b14539376f3c583ce9df48601d883c190cc6698ec09eac1",
+    "summary_sha256": "a500d76f5dbd3a7c5deab8350909b1160f8c0061cebf71ca6d28c65f31b6f6b6",
+    "scheduled_cases": 75,
+    "cases": 74,
+    "executions": 178,
+    "passed_cases": 74,
+    "passed": true,
+    "full_cohort": true,
+    "cells": {
+      "easy/validation": 88,
+      "hard/validation": 90
+    },
+    "refusals": [
+      {
+        "case": "easy-validation-10909",
+        "level": "easy",
+        "split": "validation",
+        "seed": 10909,
+        "members": [
+          {
+            "member": 0,
+            "cause": "oracle_exceeded_1mm_cap",
+            "error": "native geometric 1 mm cap exceeded at 31.306000s: 0.001015509 m ['clamp2_-1_handle_rib0.035', 'gripper0_right_finger1_collision']",
+            "controls": 626,
+            "execution_uid": "b970ecc28943410d96134dcbe2b0cf0a"
+          },
+          {
+            "member": 1,
+            "cause": "oracle_exceeded_1mm_cap",
+            "error": "native geometric 1 mm cap exceeded at 23.156000s: 0.001015429 m ['clamp2_-1_handle_rib0.035', 'gripper0_right_finger1_collision']",
+            "controls": 463,
+            "execution_uid": "fd53d85c44634a45b0bfe9c6b43fdea2"
+          }
+        ]
+      }
+    ],
+    "top_up_manifest_sha256": null
+  },
+  "validation_evidence_sha256": "51a881fcde6cd4865da00b16dfaaee5f7f9caf0780eba5245bfbef1cd835f74f",
+  "shortcut": {
+    "schema": "jump_start.shortcut.v1",
+    "classifier_script_sha256": "a5d5372741901a13e80a6542b868b44827519ec2250e04efdc9e5881c0915231",
+    "levels": [
+      "easy",
+      "hard"
+    ],
+    "manifest_file": "manifest.json",
+    "manifest_sha256": "b376c09e2776cd989f357879c37d0453919ea05a96d42a7bbc272627b3ad40dd",
+    "classifier": "StandardScaler + logistic regression C=.01, liblinear dual, max_iter=30000",
+    "features": {
+      "final": "raw RGB at 224",
+      "last_2s": "224px temporal mean/std/last-minus-first and 40 ordered RGB frames at 32px"
+    },
+    "split": "scene-group SHA256 modulo 10: 0,1,2 held out; no hyperparameter search",
+    "interval": "envelope of scene-cluster percentile bootstrap (20000, seed260) and 95% Clopper-Pearson reference",
+    "cells": [
+      {
+        "level": "easy",
+        "selected_pair": [
+          0,
+          1
+        ],
+        "input": "final",
+        "domain": "raw",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 0.9785714285714285,
+        "features": 150528,
+        "fit_iterations": 5374,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 31,
+        "accuracy": 0.5166666666666667,
+        "interval95": [
+          0.38394601733159683,
+          0.6476870699978736
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.4166666666666667,
+          0.6333333333333333
+        ],
+        "binomial_reference95": [
+          0.38394601733159683,
+          0.6476870699978736
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.easy-0-1-raw-final.npz",
+          "sha256": "b08b01770462087fd66eb771e9e4cb4596a3f36a5b160fc9ebda2a9e981d108c"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "easy",
+        "selected_pair": [
+          0,
+          1
+        ],
+        "input": "last_2s",
+        "domain": "raw",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 574464,
+        "fit_iterations": 627,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 35,
+        "accuracy": 0.5833333333333334,
+        "interval95": [
+          0.44883779775401195,
+          0.7166666666666667
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.45,
+          0.7166666666666667
+        ],
+        "binomial_reference95": [
+          0.44883779775401195,
+          0.7093193335295773
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.easy-0-1-raw-last_2s.npz",
+          "sha256": "996496778a651ab2db85324da190df95c491b9ee88c2d31256180339d3fe0f7f"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "easy",
+        "selected_pair": [
+          0,
+          1
+        ],
+        "input": "final",
+        "domain": "h264",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 150528,
+        "fit_iterations": 122,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 36,
+        "accuracy": 0.6,
+        "interval95": [
+          0.46540543731142764,
+          0.7243784212644652
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.4666666666666667,
+          0.7166666666666667
+        ],
+        "binomial_reference95": [
+          0.46540543731142764,
+          0.7243784212644652
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.easy-0-1-h264-final.npz",
+          "sha256": "bfc211bb7c6eb5552162d6096b4f7b7b2bee3d134e0be8c8e9a8cf2a7da9dc80"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "easy",
+        "selected_pair": [
+          0,
+          1
+        ],
+        "input": "last_2s",
+        "domain": "h264",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 574464,
+        "fit_iterations": 75,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 38,
+        "accuracy": 0.6333333333333333,
+        "interval95": [
+          0.4989692823562928,
+          0.754059389562713
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.5166666666666667,
+          0.75
+        ],
+        "binomial_reference95": [
+          0.4989692823562928,
+          0.754059389562713
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.easy-0-1-h264-last_2s.npz",
+          "sha256": "15ca7b39ce54cecb21d66cae682a033abfc014b405ceeedf27e2743efb83bd3a"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          0,
+          1
+        ],
+        "input": "final",
+        "domain": "raw",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 0.9785714285714285,
+        "features": 150528,
+        "fit_iterations": 4078,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 31,
+        "accuracy": 0.5166666666666667,
+        "interval95": [
+          0.38394601733159683,
+          0.6476870699978736
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.45,
+          0.5833333333333334
+        ],
+        "binomial_reference95": [
+          0.38394601733159683,
+          0.6476870699978736
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-0-1-raw-final.npz",
+          "sha256": "daf46be6c09426e3a6fcf23d9f80297056c8df246e341d463e25889c41623625"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          0,
+          1
+        ],
+        "input": "last_2s",
+        "domain": "raw",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 574464,
+        "fit_iterations": 410,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 35,
+        "accuracy": 0.5833333333333334,
+        "interval95": [
+          0.44883779775401195,
+          0.7166666666666667
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.45,
+          0.7166666666666667
+        ],
+        "binomial_reference95": [
+          0.44883779775401195,
+          0.7093193335295773
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-0-1-raw-last_2s.npz",
+          "sha256": "1026dfa41a282320b7630771d55f9ea68aa80e6ab1e6afc8a0ee1edcdef27cea"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          0,
+          1
+        ],
+        "input": "final",
+        "domain": "h264",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 150528,
+        "fit_iterations": 145,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 28,
+        "accuracy": 0.4666666666666667,
+        "interval95": [
+          0.33669913625045217,
+          0.6000350974156974
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.36666666666666664,
+          0.5666666666666667
+        ],
+        "binomial_reference95": [
+          0.33669913625045217,
+          0.6000350974156974
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-0-1-h264-final.npz",
+          "sha256": "cc05271664bf507b196de8fa1da1e132f84dab61939a2d38a74c82fa213fd1d8"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          0,
+          1
+        ],
+        "input": "last_2s",
+        "domain": "h264",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 574464,
+        "fit_iterations": 98,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 28,
+        "accuracy": 0.4666666666666667,
+        "interval95": [
+          0.33669913625045217,
+          0.6000350974156974
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.36666666666666664,
+          0.55
+        ],
+        "binomial_reference95": [
+          0.33669913625045217,
+          0.6000350974156974
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-0-1-h264-last_2s.npz",
+          "sha256": "96e8f35e0799480220cec71efca5915b2bbf288f0e7a651ac9cc55dafb8104d8"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          0,
+          2
+        ],
+        "input": "final",
+        "domain": "raw",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 0.9857142857142858,
+        "features": 150528,
+        "fit_iterations": 5499,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 31,
+        "accuracy": 0.5166666666666667,
+        "interval95": [
+          0.38394601733159683,
+          0.6476870699978736
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.4,
+          0.6166666666666667
+        ],
+        "binomial_reference95": [
+          0.38394601733159683,
+          0.6476870699978736
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-0-2-raw-final.npz",
+          "sha256": "922f3c5ecf7430c47d220ce0a162828cb5a26df8aaebdea71d5ccba20b17ba4f"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          0,
+          2
+        ],
+        "input": "last_2s",
+        "domain": "raw",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 574464,
+        "fit_iterations": 438,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 32,
+        "accuracy": 0.5333333333333333,
+        "interval95": [
+          0.39996490258430256,
+          0.6666666666666666
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.4,
+          0.6666666666666666
+        ],
+        "binomial_reference95": [
+          0.39996490258430256,
+          0.6633008637495477
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-0-2-raw-last_2s.npz",
+          "sha256": "8d69d413da7af4a429b894d93830674c0ba9bb16334e0053a6b3646a193371a2"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          0,
+          2
+        ],
+        "input": "final",
+        "domain": "h264",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 150528,
+        "fit_iterations": 220,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 28,
+        "accuracy": 0.4666666666666667,
+        "interval95": [
+          0.33669913625045217,
+          0.6000350974156974
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.38333333333333336,
+          0.5666666666666667
+        ],
+        "binomial_reference95": [
+          0.33669913625045217,
+          0.6000350974156974
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-0-2-h264-final.npz",
+          "sha256": "1ff8e31e790b18db4ee48c9df72518a3a4739067e4a09191f1684846e7f88a4a"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          0,
+          2
+        ],
+        "input": "last_2s",
+        "domain": "h264",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 574464,
+        "fit_iterations": 98,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 30,
+        "accuracy": 0.5,
+        "interval95": [
+          0.3680620319424369,
+          0.631937968057563
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.38333333333333336,
+          0.6166666666666667
+        ],
+        "binomial_reference95": [
+          0.3680620319424369,
+          0.631937968057563
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-0-2-h264-last_2s.npz",
+          "sha256": "c805badac2f63b217b5a3da9a16a23b82e6fd9cd8ca33705283ba23a7370bf12"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          1,
+          2
+        ],
+        "input": "final",
+        "domain": "raw",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 0.9714285714285714,
+        "features": 150528,
+        "fit_iterations": 5883,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 30,
+        "accuracy": 0.5,
+        "interval95": [
+          0.3680620319424369,
+          0.631937968057563
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.43333333333333335,
+          0.5666666666666667
+        ],
+        "binomial_reference95": [
+          0.3680620319424369,
+          0.631937968057563
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-1-2-raw-final.npz",
+          "sha256": "67279e68762851b18a4dec1f89f8d31043a1918e25267deb9cdb8c2461233d19"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          1,
+          2
+        ],
+        "input": "last_2s",
+        "domain": "raw",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 574464,
+        "fit_iterations": 599,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 29,
+        "accuracy": 0.48333333333333334,
+        "interval95": [
+          0.35,
+          0.6166666666666667
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.35,
+          0.6166666666666667
+        ],
+        "binomial_reference95": [
+          0.35231293000212643,
+          0.6160539826684032
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-1-2-raw-last_2s.npz",
+          "sha256": "8074fcd021fcfb29e8400a074a5e596c2204ac385f77a603ef8cc91e923c42a8"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          1,
+          2
+        ],
+        "input": "final",
+        "domain": "h264",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 150528,
+        "fit_iterations": 167,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 35,
+        "accuracy": 0.5833333333333334,
+        "interval95": [
+          0.44883779775401195,
+          0.7093193335295773
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.4666666666666667,
+          0.7
+        ],
+        "binomial_reference95": [
+          0.44883779775401195,
+          0.7093193335295773
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-1-2-h264-final.npz",
+          "sha256": "b71f81623eb5c4470899c33839a97e6869647772b4839a8df0652867cd07c1bd"
+        },
+        "includes_chance": true
+      },
+      {
+        "level": "hard",
+        "selected_pair": [
+          1,
+          2
+        ],
+        "input": "last_2s",
+        "domain": "h264",
+        "total": 200,
+        "train": 140,
+        "test": 60,
+        "role_counts": [
+          100,
+          100
+        ],
+        "training_accuracy": 1.0,
+        "features": 574464,
+        "fit_iterations": 101,
+        "test_role_counts": [
+          30,
+          30
+        ],
+        "correct": 34,
+        "accuracy": 0.5666666666666667,
+        "interval95": [
+          0.4324096535546156,
+          0.6941185731578272
+        ],
+        "independent_test_scenes": 30,
+        "cluster_bootstrap95": [
+          0.45,
+          0.6833333333333333
+        ],
+        "binomial_reference95": [
+          0.4324096535546156,
+          0.6941185731578272
+        ],
+        "prediction_evidence": {
+          "file": "full_shortcut.hard-1-2-h264-last_2s.npz",
+          "sha256": "15601652051dcd56479f916f25740949f7b6e369414b945e17e6bc1a6fd920e2"
+        },
+        "includes_chance": true
+      }
+    ],
+    "versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.5.2",
+      "Pillow": "12.3.0"
+    },
+    "passed": true,
+    "limitation": "One fixed simple classifier, finite held-out sample and binomial intervals. The bootstrap is approximate with a finite number of scenes. An interval containing chance does not establish equality or exclude stronger shortcut classifiers."
+  },
+  "shortcut_sha256": "84eeade8a1cca98d355dde907122cb764a707021e2bb1a6de0422746966c42c5",
+  "review": {
+    "inspected": true,
+    "clips": 8,
+    "evidence": [
+      {
+        "clip": "easy0_instruction",
+        "frames": 847,
+        "video_sha256": "d3317cf2ecca3456068c23f17d786eaa6723b3169b6447bae8746060f59dd08b",
+        "inspection_sha256": "d4a90c3a006aaca64e82a9d93a22b8d2586913be05bf4f569a293bbf7eda1ad9"
+      },
+      {
+        "clip": "easy0_test",
+        "frames": 857,
+        "video_sha256": "6fd76d613b5bbb46337d1ba70efb9805a543422ea9fc6b36cc845f6e27469424",
+        "inspection_sha256": "261c14dea9d61b4d3a4884fc4faaa7778686faab0f33c3dfe0d950565fe9a40c"
+      },
+      {
+        "clip": "easy1_instruction",
+        "frames": 788,
+        "video_sha256": "ae184647e45b8b0eb17dca3676084fc1eccbb1a6f7c1a26ea4d859406ad3ae3c",
+        "inspection_sha256": "01a8b296d28c2b1751b6041021535902a08e858fd56ebf8afe1976e71870ba7e"
+      },
+      {
+        "clip": "easy1_test",
+        "frames": 874,
+        "video_sha256": "cbb75533d3569c4436709ac41d9cbdc45a2f92ce49c89a9fb241d665b54e159a",
+        "inspection_sha256": "51d645ec0a65f38e1dce07275afe3459829e989d7c728f5daa741912c765e6f4"
+      },
+      {
+        "clip": "hard0_instruction",
+        "frames": 824,
+        "video_sha256": "01c2d6d72b398a57b9a3a9eb6d4724761f25c59d642a1f868b6ad471d3da4372",
+        "inspection_sha256": "28488753edb77678ee8ae14dba9497dda26e03c98eb64fd52ff9593496d5d3bc"
+      },
+      {
+        "clip": "hard0_test",
+        "frames": 919,
+        "video_sha256": "8401e19a0fee47ed54f97b5c7fb38da3a5db24857e36a230fd1761dda0b77bef",
+        "inspection_sha256": "abd82c99991af27498e6bae5532a9c1dcadcd017ba41a890b4d94414e09f14aa"
+      },
+      {
+        "clip": "hard1_instruction",
+        "frames": 885,
+        "video_sha256": "6bb511b08178f06f5944d3a7de287a43758f61242ab8ba720b0f89e2708ed707",
+        "inspection_sha256": "4eedad2cef58d1bd6b99bb0d8cf35eb0f8f3d593223a2b65b0850e4edf2171a5"
+      },
+      {
+        "clip": "hard1_test",
+        "frames": 837,
+        "video_sha256": "f5155e75c557566bf6feaa3070ce6995bbc154433dc09311c158622bc2989f47",
+        "inspection_sha256": "a487c027f39ed8f5b94524697df67f775f9864ebb301d6d73e05cf126a093172"
+      }
+    ]
+  },
+  "ci": {
+    "schema": "jump_start.ci_comparison.v1",
+    "baseline_xml_sha256": "fe279ad9e0af6aaa9e485eae78b6520f109a881ce0c93c04cb3d985de0d47e88",
+    "candidate_xml_sha256": "4843b5416be3522f63681df14e4fc552155b0bada3b62eb52c260a589718bf38",
+    "baseline_counts": {
+      "error": 155,
+      "passed": 6830,
+      "failure": 26,
+      "skipped": 145
+    },
+    "candidate_counts": {
+      "error": 171,
+      "passed": 6978,
+      "failure": 26,
+      "skipped": 145
+    },
+    "new_problems": {},
+    "missing_baseline_ids": [],
+    "resolved_problem_ids": [],
+    "no_new_failures": true
+  },
+  "ci_sha256": "856e469a442254e2a65b970dbd5e1c6c182aabd58d9de84ee9e7ff06194e912b"
+}

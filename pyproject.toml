@@ -1,0 +1,96 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vifbench"
+version = "0.1.0"
+description = "RoboVIF: a benchmark for visual instruction following in robot manipulation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "RoboVIF Contributors"}]
+dependencies = [
+    "numpy>=1.24,<2",
+    "mujoco==3.3.2",
+    "robosuite==1.5.2",
+    "imageio>=2.30",
+    "imageio-ffmpeg>=0.4",
+    "pillow>=10.1",
+    "mink==0.0.5",
+    "qpsolvers>=4",
+    "quadprog>=0.1.13",
+    "toppra==0.6.10",
+    "scipy>=1.10,<1.17",
+    "scikit-image>=0.21",
+    "opencv-python-headless>=4.8,<4.12",
+    "av>=12",
+    "numba>=0.58",
+    "matplotlib>=3.7",
+    "PyOpenGL>=3.1",
+    "glfw>=2.6",
+]
+
+[project.scripts]
+robovif-eval = "vifbench.interface.cli:main"
+robovif-eval-report = "vifbench.interface.cli:report_main"
+vif-eval = "vifbench.interface.cli:main"
+vif-eval-report = "vifbench.interface.cli:report_main"
+
+[project.optional-dependencies]
+realistic-assets = [
+    "pyarrow>=16,<20",
+    "zstandard>=0.22",
+]
+data = [
+    "pyarrow>=16,<20",
+    "zstandard>=0.22",
+    "lerobot==0.4.4",
+]
+test = [
+    "pytest>=8",
+    "pytest-xdist>=3",
+    "pyarrow>=16,<20",
+]
+
+[tool.setuptools.packages.find]
+include = [
+    "vifbench", "vifbench.*",
+    "assetgen", "assetgen.*",
+    "baselines", "baselines.*",
+    "examples", "examples.*",
+    "scripts", "scripts.*",
+    "assets", "assets.backdrop_props", "assets.backdrop_props.*", "assets.objects", "assets.objects.*",
+]
+exclude = ["tests", "tests.*", "*.tests", "*.tests.*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"assets" = [
+    "backdrop_props/**/*.json", "backdrop_props/**/*.xml",
+    "backdrop_props/**/*.obj", "backdrop_props/**/*.mtl",
+    "backdrop_props/**/*.png", "backdrop_props/**/*.md",
+    "objects/*.json", "objects/*.md",
+    "objects/**/*.json", "objects/**/*.xml",
+    "objects/**/*.obj", "objects/**/*.mtl",
+    "objects/**/*.png", "objects/**/*.md", "objects/**/*.lock",
+]
+"vifbench" = ["render_contract.lock.json"]
+"vifbench.families.organize" = ["budget.json", "allocation.json"]
+"vifbench.families.wandwork" = ["layout_redraws.json"]
+"vifbench.families.jump_start" = ["step_budgets.json", "validation.json"]
+"vifbench.families.train_cargo" = ["allocations/*.json", "step_budget.json"]
+"vifbench.families.block_build" = ["allocations/*.json", "step_budget.json", "construction_step_budget.json", "native_box/*.c", "native_box/engine/*.c", "native_box/engine/*.h", "native_box/LICENSE", "native_box/README.md"]
+"vifbench.eval" = ["split_reference.json", "step_budgets.json"]
+"vifbench.families.coloring" = ["assets/*.json", "assets/*.png", "assets/*.svg", "assets/*.md"]
+"vifbench.families.paper_cut" = ["assets/*.npz", "split_train_arrangements.json"]
+"vifbench.families.desk_lamp" = ["goalbank_head*.json", "training_source_manifest.json"]
+"vifbench.families.bookcase_shelves" = ["hard_seen_targets.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "assetgen/tests"]
+pythonpath = ["."]
+markers = [
+    "remote_mujoco: environment-level robosuite/MuJoCo verification",
+    "sim: needs the simulator and a renderer (minutes per test)",
+]

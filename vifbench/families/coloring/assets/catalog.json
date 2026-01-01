@@ -1,0 +1,253 @@
+{
+  "pictures": {
+    "cottage": {
+      "regions": [
+        "wall",
+        "roof",
+        "door",
+        "window",
+        "tree",
+        "sun"
+      ],
+      "title": "A  /  Orchard cottage"
+    },
+    "cat": {
+      "regions": [
+        "curtain_left",
+        "curtain_right",
+        "cushion",
+        "body",
+        "head",
+        "moon"
+      ],
+      "title": "B  /  The window cat"
+    },
+    "sailboat": {
+      "regions": [
+        "hull",
+        "sail_left",
+        "sail_right",
+        "sun",
+        "cloud",
+        "water"
+      ],
+      "title": "C  /  A quiet sail"
+    },
+    "teapot": {
+      "regions": [
+        "pot",
+        "lid",
+        "spout",
+        "cup",
+        "leaf",
+        "knob"
+      ],
+      "title": "D / Afternoon tea"
+    },
+    "garden": {
+      "regions": [
+        "pot_left",
+        "pot_right",
+        "flower_left",
+        "flower_right",
+        "leaf_left",
+        "leaf_right"
+      ],
+      "title": "E / The garden shelf"
+    },
+    "balloon": {
+      "regions": [
+        "panel_left",
+        "panel_center",
+        "panel_right",
+        "basket",
+        "cloud_left",
+        "cloud_right"
+      ],
+      "title": "F / A slow balloon"
+    },
+    "lighthouse": {
+      "regions": [
+        "tower_top",
+        "tower_bottom",
+        "roof",
+        "lamp",
+        "sun",
+        "island"
+      ],
+      "title": "G / The little lighthouse"
+    }
+  },
+  "shades": {
+    "blues_0": "#31566e",
+    "blues_1": "#4b7f96",
+    "blues_2": "#73a7b8",
+    "blues_3": "#aad1d8",
+    "blues_4": "#434c68",
+    "blues_5": "#727b98",
+    "blues_6": "#9ca6bd",
+    "blues_7": "#c9d0df",
+    "greens_0": "#46563a",
+    "greens_1": "#718361",
+    "greens_2": "#9eb18d",
+    "greens_3": "#cad6a5",
+    "greens_4": "#36584d",
+    "greens_5": "#63887a",
+    "greens_6": "#91b6a5",
+    "greens_7": "#b5d8d0",
+    "reds_pinks_0": "#744357",
+    "reds_pinks_1": "#a27586",
+    "reds_pinks_2": "#cda1af",
+    "reds_pinks_3": "#e8ccd2",
+    "reds_pinks_4": "#754c42",
+    "reds_pinks_5": "#a37868",
+    "reds_pinks_6": "#cda795",
+    "reds_pinks_7": "#e8cfbd",
+    "yellows_oranges_0": "#865840",
+    "yellows_oranges_1": "#b0805d",
+    "yellows_oranges_2": "#d6ac81",
+    "yellows_oranges_3": "#eed5b3",
+    "yellows_oranges_4": "#66613e",
+    "yellows_oranges_5": "#918c65",
+    "yellows_oranges_6": "#b9b58f",
+    "yellows_oranges_7": "#dfdbbd",
+    "purples_0": "#4e526f",
+    "purples_1": "#7b7e9a",
+    "purples_2": "#a8abc3",
+    "purples_3": "#d2d3e1",
+    "purples_4": "#695368",
+    "purples_5": "#967d91",
+    "purples_6": "#c1a7ba",
+    "purples_7": "#e1ccd9",
+    "browns_greys_0": "#635143",
+    "browns_greys_1": "#927963",
+    "browns_greys_2": "#bca38c",
+    "browns_greys_3": "#e2cdb8",
+    "browns_greys_4": "#494644",
+    "browns_greys_5": "#75716f",
+    "browns_greys_6": "#a19d9b",
+    "browns_greys_7": "#cfcbc9"
+  },
+  "palettes": {
+    "blues": [
+      "blues_0",
+      "blues_1",
+      "blues_2",
+      "blues_3",
+      "blues_4",
+      "blues_5",
+      "blues_6",
+      "blues_7"
+    ],
+    "greens": [
+      "greens_0",
+      "greens_1",
+      "greens_2",
+      "greens_3",
+      "greens_4",
+      "greens_5",
+      "greens_6",
+      "greens_7"
+    ],
+    "reds_pinks": [
+      "reds_pinks_0",
+      "reds_pinks_1",
+      "reds_pinks_2",
+      "reds_pinks_3",
+      "reds_pinks_4",
+      "reds_pinks_5",
+      "reds_pinks_6",
+      "reds_pinks_7"
+    ],
+    "yellows_oranges": [
+      "yellows_oranges_0",
+      "yellows_oranges_1",
+      "yellows_oranges_2",
+      "yellows_oranges_3",
+      "yellows_oranges_4",
+      "yellows_oranges_5",
+      "yellows_oranges_6",
+      "yellows_oranges_7"
+    ],
+    "purples": [
+      "purples_0",
+      "purples_1",
+      "purples_2",
+      "purples_3",
+      "purples_4",
+      "purples_5",
+      "purples_6",
+      "purples_7"
+    ],
+    "browns_greys": [
+      "browns_greys_0",
+      "browns_greys_1",
+      "browns_greys_2",
+      "browns_greys_3",
+      "browns_greys_4",
+      "browns_greys_5",
+      "browns_greys_6",
+      "browns_greys_7"
+    ],
+    "blues__greens": [
+      "blues_0",
+      "blues_1",
+      "blues_4",
+      "blues_5",
+      "greens_2",
+      "greens_3",
+      "greens_6",
+      "greens_7"
+    ],
+    "greens__reds_pinks": [
+      "greens_0",
+      "greens_1",
+      "greens_4",
+      "greens_5",
+      "reds_pinks_2",
+      "reds_pinks_3",
+      "reds_pinks_6",
+      "reds_pinks_7"
+    ],
+    "reds_pinks__yellows_oranges": [
+      "reds_pinks_0",
+      "reds_pinks_1",
+      "reds_pinks_4",
+      "reds_pinks_5",
+      "yellows_oranges_2",
+      "yellows_oranges_3",
+      "yellows_oranges_6",
+      "yellows_oranges_7"
+    ],
+    "yellows_oranges__purples": [
+      "yellows_oranges_0",
+      "yellows_oranges_1",
+      "yellows_oranges_4",
+      "yellows_oranges_5",
+      "purples_2",
+      "purples_3",
+      "purples_6",
+      "purples_7"
+    ],
+    "purples__browns_greys": [
+      "purples_0",
+      "purples_1",
+      "purples_4",
+      "purples_5",
+      "browns_greys_2",
+      "browns_greys_3",
+      "browns_greys_6",
+      "browns_greys_7"
+    ],
+    "browns_greys__blues": [
+      "browns_greys_0",
+      "browns_greys_1",
+      "browns_greys_4",
+      "browns_greys_5",
+      "blues_2",
+      "blues_3",
+      "blues_6",
+      "blues_7"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "asset_id": "94caf1b6c6f347fda310c88346db8d12",
+  "bbox_m": {
+    "max": [
+      0.8999944198362517,
+      0.43008446691808216,
+      0.3593893768332444
+    ],
+    "min": [
+      -0.9000055801636146,
+      -0.4190522143986204,
+      -0.3692684917163853
+    ]
+  },
+  "category": "sofa",
+  "description": "A modern mustard yellow tufted sofa with high armrests and wooden legs, perfect for contemporary interiors.",
+  "dimensions_m": [
+    1.7999999999998664,
+    0.8491366813167025,
+    0.7286578685496297
+  ],
+  "files": {
+    "94caf1b6c6f347fda310c88346db8d12_visual.mtl": "2f5e78feb9379e6ab8a720e4ccf82e3cbb6cd14e172660c92b0c7c81a02e651f",
+    "94caf1b6c6f347fda310c88346db8d12_visual.obj": "a25401cb4e39ce7cc1ddbb3a148964e34fc7735896156e9ae3dbda371794f5fa",
+    "94caf1b6c6f347fda310c88346db8d12_visual_0.png": "7ddbe80b36b0c01185d3d16bda2dd239f52b35d8d85f2e654a2e60246aad3897",
+    "model.xml": "85234ed5765ecc71ddb331dfd401b4ee52dca243c3b62d4f8e917a9575954d7e"
+  },
+  "license": {
+    "attribution": "Model by mengutay, licensed under CC-BY-4.0.",
+    "creator": "mengutay",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/94caf1b6c6f347fda310c88346db8d12"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.7999999999998664,
+  "scale": 0.7154640482270532,
+  "schema_version": 1,
+  "source_package_sha256": "627b8f6b444cdedab7d825081973f6dfd9d20d40926684da74e0e36fbbe56490"
+}

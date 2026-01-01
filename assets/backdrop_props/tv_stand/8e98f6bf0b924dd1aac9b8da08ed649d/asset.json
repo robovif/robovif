@@ -1,0 +1,40 @@
+{
+  "asset_id": "8e98f6bf0b924dd1aac9b8da08ed649d",
+  "bbox_m": {
+    "max": [
+      0.7000035642102185,
+      0.2307688112139325,
+      0.22212058069929058
+    ],
+    "min": [
+      -0.6999964357897376,
+      -0.23690851501060184,
+      -0.21632707856322345
+    ]
+  },
+  "category": "tv_stand",
+  "description": "A modern wooden TV stand with a light natural finish, featuring a central open shelf and two closed compartments for storage.",
+  "dimensions_m": [
+    1.399999999999956,
+    0.46767732622453434,
+    0.43844765926251406
+  ],
+  "files": {
+    "8e98f6bf0b924dd1aac9b8da08ed649d_visual.mtl": "03d352112a9ba5d4f12a3195011818175a5b09d4b3687422c6318ec095f98862",
+    "8e98f6bf0b924dd1aac9b8da08ed649d_visual.obj": "9d49de89ac82f3ebe1e66f3ae0559a9d9b67563c6c3b18cb227dd36c42b8a592",
+    "8e98f6bf0b924dd1aac9b8da08ed649d_visual_0.png": "9457ab830ac44ec23b260257791a32548f2b9aef710228a603080c3d10cc757c",
+    "model.xml": "a3f77ce5785ff07933cadf2a94f821f3cf8250b343171f1bbae62580ba3803c3"
+  },
+  "license": {
+    "attribution": "Model by classe-saga, licensed under CC-BY-4.0.",
+    "creator": "classe-saga",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/8e98f6bf0b924dd1aac9b8da08ed649d"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.399999999999956,
+  "scale": 0.8964761047720284,
+  "schema_version": 1,
+  "source_package_sha256": "b588fbae34577ebb7f260fc85879ec2afb1200febf225b72bf4d90ecc3e07840"
+}

@@ -1,0 +1,63 @@
+{
+  "scope": "Captured first physical press planning keys from unchanged formalV21 seed10000tasks0/2; test targets and generator/evaluator unchanged",
+  "source_signature": "24be2659764f1890c1628ac4bad6e82acfab74b85810ab6728ba2d4dfb7116aa",
+  "summary_sha256": "9b57926675ee3f78a0328ceb5ff09af0af444098880fde7f639b173b53674f5f",
+  "cases": [
+    {
+      "seed": 10000,
+      "task": 0,
+      "split": "train",
+      "cell": "a1.b1.c1.d2",
+      "case_uid": "fee073f192a4388d",
+      "part_id": "p0",
+      "key_poses": [
+        {
+          "position": [
+            0.07332399447741443,
+            -0.03648670681444399,
+            0.92875
+          ],
+          "stop": false,
+          "approach": null
+        },
+        {
+          "position": [
+            0.07332399447741443,
+            -0.03648670681444399,
+            0.8588172931281889
+          ],
+          "stop": true,
+          "approach": "line"
+        }
+      ]
+    },
+    {
+      "seed": 10000,
+      "task": 2,
+      "split": "train",
+      "cell": "a1.b1.c1.d2",
+      "case_uid": "fee073f192a4388d",
+      "part_id": "p2",
+      "key_poses": [
+        {
+          "position": [
+            0.17276775390425445,
+            0.0799907498465035,
+            0.92875
+          ],
+          "stop": false,
+          "approach": null
+        },
+        {
+          "position": [
+            0.17276775390425445,
+            0.0799907498465035,
+            0.8316901785714286
+          ],
+          "stop": true,
+          "approach": "line"
+        }
+      ]
+    }
+  ]
+}

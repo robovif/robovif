@@ -1,0 +1,40 @@
+{
+  "asset_id": "41625486719240a5a27882771dc1bc9e",
+  "bbox_m": {
+    "max": [
+      0.26666640043258805,
+      0.10333530083298736,
+      0.9000000000000045
+    ],
+    "min": [
+      -0.26666640043258805,
+      -0.10333530083298736,
+      -0.9000000000000047
+    ]
+  },
+  "category": "bookshelf",
+  "description": "A tall, white bookshelf with seven open shelves and a minimalist design, perfect for organizing items in a modern space.",
+  "dimensions_m": [
+    0.5333328008651761,
+    0.20667060166597473,
+    1.8000000000000091
+  ],
+  "files": {
+    "41625486719240a5a27882771dc1bc9e_visual.mtl": "dfb8aa7480a2169ae6d76365f3a38415d403f22dd9b77ef56f92e55f461aeabb",
+    "41625486719240a5a27882771dc1bc9e_visual.obj": "c822ba381137b29a9b7f7afdc0f3ba5c2b9f1f891ca5a149c2f04700f21d277a",
+    "41625486719240a5a27882771dc1bc9e_visual_0.png": "87c5a90f49268d8b04c564381fe093387b1e04a8e0a08abcf0fc1941cd83a108",
+    "model.xml": "47d39749e03f47577fb4ef89f2fed0f651308b5ee4d925afbf536f0970b9fa11"
+  },
+  "license": {
+    "attribution": "Model by ndfdev.buyer.partner, licensed under CC-BY-4.0.",
+    "creator": "ndfdev.buyer.partner",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/41625486719240a5a27882771dc1bc9e"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 1.8000000000000091,
+  "scale": 0.8999999999999955,
+  "schema_version": 1,
+  "source_package_sha256": "6f0c3c331a4063a4b048883c24bb382e2354ea341e1386c867667f4d9aafc71b"
+}

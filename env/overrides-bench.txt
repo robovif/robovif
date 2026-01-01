@@ -1,0 +1,11 @@
+# Overrides applied when resolving requirements-bench.lock (uv pip compile --override).
+# lerobot 0.4.4 requires rerun-sdk>=0.24,<0.27, and every rerun-sdk in that range requires numpy>=2, while the
+# simulator stack is pinned to numpy 1.26.4. VIF imports no rerun module (it is LeRobot's visualiser), so it is
+# excluded and numpy stays at 1.26.4.
+rerun-sdk ; sys_platform == "never"
+# LeRobot picks TorchCodec as its video backend whenever it is importable; VIF's production reader is PyAV, and the
+# 0.10 build in the pi0.5 donor environment does not match torch 2.6. Excluded, so LeRobot falls back to PyAV.
+torchcodec ; sys_platform == "never"
+# robosuite 1.5.2 requires opencv-python and LeRobot requires opencv-python-headless; both install the same cv2
+# package, so removing either later breaks cv2. The image is headless: keep only opencv-python-headless (same 4.11.0.86).
+opencv-python ; sys_platform == "never"

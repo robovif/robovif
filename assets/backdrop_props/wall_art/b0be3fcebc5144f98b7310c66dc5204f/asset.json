@@ -1,0 +1,40 @@
+{
+  "asset_id": "b0be3fcebc5144f98b7310c66dc5204f",
+  "bbox_m": {
+    "max": [
+      0.35000049271507844,
+      0.028102709097720332,
+      0.2729744258124845
+    ],
+    "min": [
+      -0.3499995072846614,
+      -0.028105402247036806,
+      -0.27298067390382275
+    ]
+  },
+  "category": "wall_art",
+  "description": "A framed painting of a tranquil landscape with a waterfall, vibrant flowers, and a white frame.",
+  "dimensions_m": [
+    0.6999999999997398,
+    0.05620811134475714,
+    0.5459550997163072
+  ],
+  "files": {
+    "b0be3fcebc5144f98b7310c66dc5204f_visual.mtl": "03c01ded2e145dbd9ea40e60e6d53129e83b931e3ee65eadc532e15bf3373e27",
+    "b0be3fcebc5144f98b7310c66dc5204f_visual.obj": "b4fe1a8bf1b5e61b9fd56b5b3b7a025e3409f60b458f326ab8f272321f31284f",
+    "b0be3fcebc5144f98b7310c66dc5204f_visual_0.png": "6fb6bca1b8655d1bd2a5b8f49cfef342aa4dd3bf65b70cec72fb4670971f85cb",
+    "model.xml": "22df672e871d744c2e5a71eca15917b7f2c0dafd5817d65dbaa36f6a02b5bcf2"
+  },
+  "license": {
+    "attribution": "Model by donatistudio, licensed under CC-BY-4.0.",
+    "creator": "donatistudio",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/b0be3fcebc5144f98b7310c66dc5204f"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.6999999999997398,
+  "scale": 0.9098878100143382,
+  "schema_version": 1,
+  "source_package_sha256": "1e4fca199efba650c98e2eb49b97e90c219c73140046ffe6c1d717d51d913563"
+}

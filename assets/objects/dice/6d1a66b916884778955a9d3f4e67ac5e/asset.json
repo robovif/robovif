@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "6d1a66b916884778955a9d3f4e67ac5e",
+  "category": "dice",
+  "description": "A white twenty-sided die, or d20, with embossed numbers from 1 to 20, used in tabletop games.",
+  "display_name": "dice",
+  "hashes": {
+    "content_sha256": "cf31c16d1b9a6a0e4f17808d877fc0cc52894668ee0257f34204f8515d41a95c",
+    "package_sha256": "beeb66645b7176dfd001d7e9dcb3bdf6cddaaec3814d5fe4270c127eb5a636ac"
+  },
+  "license": {
+    "attribution": "Model by 1256, licensed under CC-BY-4.0.",
+    "creator": "1256",
+    "creator_profile_url": "https://sketchfab.com/1256",
+    "creator_username": "1256",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/6d1a66b916884778955a9d3f4e67ac5e",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.012783926783412114,
+        "finite": true,
+        "residual_qvel_max": 6.267966478297132e-16,
+        "resting_bbox_z_m": [
+          -0.003502137254517885,
+          0.02906143865419566
+        ],
+        "settled_quaternion_wxyz": [
+          0.9955161752380166,
+          -0.0944549144121628,
+          -0.0022043906808955505,
+          0.004577624338736255
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.012989687162907947,
+        "finite": true,
+        "residual_qvel_max": 2.1213853218066384e-14,
+        "resting_bbox_z_m": [
+          -0.010431289779469596,
+          0.03639299152390388
+        ],
+        "settled_quaternion_wxyz": [
+          -0.1348887113419322,
+          0.5660262907535255,
+          0.6528433517155704,
+          -0.4849895172569186
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.012783926783412147,
+        "finite": true,
+        "residual_qvel_max": 3.57241395327764e-15,
+        "resting_bbox_z_m": [
+          -0.0035021372545178866,
+          0.029061438654195734
+        ],
+        "settled_quaternion_wxyz": [
+          -0.20740186400101057,
+          0.01794884859052636,
+          0.09276006160604555,
+          -0.9736826364961146
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.01298968716290797,
+        "finite": true,
+        "residual_qvel_max": 2.841321480808437e-14,
+        "resting_bbox_z_m": [
+          -0.010431289779469608,
+          0.03639299152390394
+        ],
+        "settled_quaternion_wxyz": [
+          -0.30816921828718113,
+          0.7707682629611516,
+          0.3905207913994653,
+          -0.3980471444400199
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.012783926783412121,
+        "finite": true,
+        "residual_qvel_max": 6.382799833968262e-15,
+        "resting_bbox_z_m": [
+          -0.0035021372545178796,
+          0.029061438654195672
+        ],
+        "settled_quaternion_wxyz": [
+          0.6863069320403072,
+          -0.06384044437090637,
+          -0.06964903342766661,
+          0.7211492250835035
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.012890095097341143,
+        "finite": true,
+        "residual_qvel_max": 3.5848710489169964e-14,
+        "resting_bbox_z_m": [
+          -0.006495131695782978,
+          0.032280250180224304
+        ],
+        "settled_quaternion_wxyz": [
+          0.8053095867587402,
+          -0.18411229375106938,
+          0.5560931208769583,
+          0.09132126629384586
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.005451873493139659,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 0,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.01339615907631898,
+        0.017300422702254566,
+        0.016281893317524727
+      ],
+      "min": [
+        -0.013376734543880092,
+        -0.017301945958608657,
+        -0.01628168259118885
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.9955266857782398,
+      -0.09446434671637813,
+      -0.0017542503615305045,
+      -0.00016645873661277127
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/6d1a66b916884778955a9d3f4e67ac5e/6d1a66b916884778955a9d3f4e67ac5e.xml",
+    "package_index": {
+      "offset": 764214784,
+      "path": "objaverse_6d1a66b916884778955a9d3f4e67ac5e.tar.zst",
+      "shard_id": 29,
+      "size": 203440
+    },
+    "package_path": "objaverse_6d1a66b916884778955a9d3f4e67ac5e.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/6d1a66b916884778955a9d3f4e67ac5e"
+  }
+}

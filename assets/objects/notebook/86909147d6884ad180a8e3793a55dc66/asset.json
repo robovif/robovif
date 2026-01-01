@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "86909147d6884ad180a8e3793a55dc66",
+  "category": "notebook",
+  "description": "A brown hardcover notebook with a yellow carrot design and teal abstract patterns, featuring a yellow elastic band and white pages.",
+  "display_name": "notebook",
+  "hashes": {
+    "content_sha256": "5428f9370dba1b0c4d8001e367f476d05fc11afb553d3cb57ca0b1e3385bce16",
+    "package_sha256": "9db51c037559a1c05ee824d4ac3622fdc75d245882fe1616feeca849b9f9d99c"
+  },
+  "license": {
+    "attribution": "Model by Pedro Vaz (pedrovaz), licensed under CC-BY-4.0.",
+    "creator": "Pedro Vaz",
+    "creator_profile_url": "https://sketchfab.com/pedrovaz",
+    "creator_username": "pedrovaz",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/86909147d6884ad180a8e3793a55dc66",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.0034577700263099358,
+        "finite": true,
+        "residual_qvel_max": 0.7251643503836235,
+        "resting_bbox_z_m": [
+          -0.0045221498493937615,
+          0.011345231679059981
+        ],
+        "settled_quaternion_wxyz": [
+          0.9911943046953022,
+          0.06385809406446341,
+          -0.11599997317567097,
+          1.962892002096661e-05
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.0070048387402692055,
+        "finite": true,
+        "residual_qvel_max": 0.03599935642707876,
+        "resting_bbox_z_m": [
+          -0.0004011679632770441,
+          0.014479685153418763
+        ],
+        "settled_quaternion_wxyz": [
+          0.1296253974672436,
+          -0.5387798376029965,
+          0.8323470134280434,
+          0.010582634896973146
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.007008651278376912,
+        "finite": true,
+        "residual_qvel_max": 0.00509910502356581,
+        "resting_bbox_z_m": [
+          -0.0003949005287613881,
+          0.014481289371077379
+        ],
+        "settled_quaternion_wxyz": [
+          -0.09416209510585112,
+          0.9423925481163925,
+          -0.30816321639509053,
+          -0.08980655410938276
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.007005888175702318,
+        "finite": true,
+        "residual_qvel_max": 0.06826221477017277,
+        "resting_bbox_z_m": [
+          -0.0003787500993432131,
+          0.01445881405619609
+        ],
+        "settled_quaternion_wxyz": [
+          0.1264246093905499,
+          -0.6650630077058552,
+          0.7353403173846224,
+          0.03134695440342969
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.007001410285018329,
+        "finite": true,
+        "residual_qvel_max": 0.03421378320603861,
+        "resting_bbox_z_m": [
+          -0.0003758272223338844,
+          0.014446332351976286
+        ],
+        "settled_quaternion_wxyz": [
+          0.1272523578782426,
+          -0.2740481668649533,
+          0.9528650479793171,
+          -0.02743428496900459
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.007006412787157767,
+        "finite": true,
+        "residual_qvel_max": 0.03221532469483539,
+        "resting_bbox_z_m": [
+          -0.0004077353255082603,
+          0.01448977966632604
+        ],
+        "settled_quaternion_wxyz": [
+          0.1287390014514294,
+          -0.589859428289662,
+          0.7969584591547735,
+          0.018690605788237117
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.136644497621943,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 4,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.10266266383832418,
+        0.10916703052138547,
+        0.006713086101093892
+      ],
+      "min": [
+        -0.09539679215211232,
+        -0.10639894152693771,
+        -0.008123236333173118
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.062368056775466155,
+      -0.9914648426822525,
+      0.0071877080995052505,
+      0.11426297769349926
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/86909147d6884ad180a8e3793a55dc66/86909147d6884ad180a8e3793a55dc66.xml",
+    "package_index": {
+      "offset": 281322496,
+      "path": "objaverse_86909147d6884ad180a8e3793a55dc66.tar.zst",
+      "shard_id": 36,
+      "size": 730591
+    },
+    "package_path": "objaverse_86909147d6884ad180a8e3793a55dc66.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/86909147d6884ad180a8e3793a55dc66"
+  }
+}

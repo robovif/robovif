@@ -1,0 +1,40 @@
+{
+  "asset_id": "6af67a3dba544b7aa7cb9cebf46f74bb",
+  "bbox_m": {
+    "max": [
+      0.44983543890389205,
+      0.4058568611273071,
+      0.3483305482879388
+    ],
+    "min": [
+      -0.45016456109553876,
+      -0.4048441705017549,
+      -0.3497012377608587
+    ]
+  },
+  "category": "armchair",
+  "description": "A modern armchair with a black metal frame and plush dark gray cushions, offering a minimalist and comfortable design.",
+  "dimensions_m": [
+    0.8999999999994308,
+    0.810701031629062,
+    0.6980317860487975
+  ],
+  "files": {
+    "6af67a3dba544b7aa7cb9cebf46f74bb_visual.mtl": "3c9e94c1fd9c05b5a3bc71e0e75e0b45ebdfdda303464aed23e2ab3e47f66da6",
+    "6af67a3dba544b7aa7cb9cebf46f74bb_visual.obj": "fe59e153a32614083d340dba9d2722b38bcfd126ea554a206a59af105bcaefd5",
+    "6af67a3dba544b7aa7cb9cebf46f74bb_visual_0.png": "737314716dbe9f2b5ab89b6dea1c3401da9fd141e4637e6e5c42a9beba1d55e5",
+    "model.xml": "84b2ec818ceb2db63172cc2005afa0b03f27d63839ecc0fa380dc4a43b8483d8"
+  },
+  "license": {
+    "attribution": "Model by VR.Space (vrspace01), licensed under CC-BY-4.0.",
+    "creator": "VR.Space",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/6af67a3dba544b7aa7cb9cebf46f74bb"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.8999999999994308,
+  "scale": 0.657799331477416,
+  "schema_version": 1,
+  "source_package_sha256": "3f0d5643e4842bed56c0c9a580882a21848e1875268f4cd6e7eb655b386835d4"
+}

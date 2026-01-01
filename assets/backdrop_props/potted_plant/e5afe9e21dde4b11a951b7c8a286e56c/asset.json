@@ -1,0 +1,40 @@
+{
+  "asset_id": "e5afe9e21dde4b11a951b7c8a286e56c",
+  "bbox_m": {
+    "max": [
+      0.46997016512935524,
+      0.3899613308307053,
+      0.49599286975639467
+    ],
+    "min": [
+      -0.3935728974922416,
+      -0.3997629573868745,
+      -0.5040071302418928
+    ]
+  },
+  "category": "potted_plant",
+  "description": "A lush indoor plant with broad, glossy leaves and a bushy appearance, perfect for adding greenery to indoor spaces.",
+  "dimensions_m": [
+    0.8635430626215969,
+    0.7897242882175798,
+    0.9999999999982875
+  ],
+  "files": {
+    "e5afe9e21dde4b11a951b7c8a286e56c_visual.mtl": "a6b17fe56c3f57fc6b3544779a4d8236705841ecf9a6f14cfc77cbb55bd3d674",
+    "e5afe9e21dde4b11a951b7c8a286e56c_visual.obj": "4e2504652af08460e6bd60014a785281f5dc175baf926390bf0571fb2658f460",
+    "e5afe9e21dde4b11a951b7c8a286e56c_visual_0.png": "434cca927fe94dd973ab8655205e9b2e9a17624e5db871ee66d8f08478783f1d",
+    "model.xml": "53c22f07e32b2a94a1d4d0acd0f5a6da6eee15a1c256d2e60038e3d2af75923d"
+  },
+  "license": {
+    "attribution": "Model by evolveduk, licensed under CC-BY-4.0.",
+    "creator": "evolveduk",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/e5afe9e21dde4b11a951b7c8a286e56c"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 0.9999999999982875,
+  "scale": 1.0577207109518139,
+  "schema_version": 1,
+  "source_package_sha256": "61b5237829330f812f3d894370946004be77f85f53910693655cc63c2d7f66cc"
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use RoboVIF, please cite it as below."
+title: "RoboVIF: A Benchmark for Visual Instruction Following in Robot Manipulation"
+type: software
+authors:
+  - name: "RoboVIF Contributors"
+repository-code: "https://github.com/robovif/robovif"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-10"

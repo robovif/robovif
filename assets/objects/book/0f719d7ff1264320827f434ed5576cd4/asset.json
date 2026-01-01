@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "0f719d7ff1264320827f434ed5576cd4",
+  "category": "book",
+  "description": "A weathered, purple hardcover book with an embossed sword and wings design, exuding a vintage and mystical aura.",
+  "display_name": "book",
+  "hashes": {
+    "content_sha256": "7b8cc75fe22827c24fd65285fbc710e2210d08b776a26859ae6879be1f7f15b8",
+    "package_sha256": "536bf1dcd85f26739dc1e5319e34450535e308b67f60f5e125bc8e8857d6f996"
+  },
+  "license": {
+    "attribution": "Model by Chellew (chellewwxy), licensed under CC-BY-4.0.",
+    "creator": "Chellew",
+    "creator_profile_url": "https://sketchfab.com/chellewwxy",
+    "creator_username": "chellewwxy",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/0f719d7ff1264320827f434ed5576cd4",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.03442021062051604,
+        "finite": true,
+        "residual_qvel_max": 1.157591119502004e-15,
+        "resting_bbox_z_m": [
+          -0.0025586892362398014,
+          0.0712231641256306
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999946504165845,
+          0.003095899713954161,
+          -0.0010112756858530083,
+          -0.0003030918361832731
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.12360736747316262,
+        "finite": true,
+        "residual_qvel_max": 2.1880416932370776e-14,
+        "resting_bbox_z_m": [
+          -0.006724025085129717,
+          0.2538400973485333
+        ],
+        "settled_quaternion_wxyz": [
+          -0.19257358939396765,
+          0.1705847490634378,
+          0.6580014021728546,
+          -0.7077078569533078
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.03442021062051601,
+        "finite": true,
+        "residual_qvel_max": 1.0595360447948263e-15,
+        "resting_bbox_z_m": [
+          -0.0025586892362397806,
+          0.07122316412563053
+        ],
+        "settled_quaternion_wxyz": [
+          0.3020717614049834,
+          -2.7857678095105394e-05,
+          -0.003256761812203977,
+          -0.953279625130076
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.12360736747316271,
+        "finite": true,
+        "residual_qvel_max": 1.2627220764407214e-14,
+        "resting_bbox_z_m": [
+          -0.006724025085129842,
+          0.2538400973485337
+        ],
+        "settled_quaternion_wxyz": [
+          0.37480303336472,
+          -0.354362402064872,
+          0.580079554783043,
+          -0.6304424512246348
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.03442021062051601,
+        "finite": true,
+        "residual_qvel_max": 1.0764518642088605e-15,
+        "resting_bbox_z_m": [
+          -0.0025586892362397737,
+          0.07122316412563051
+        ],
+        "settled_quaternion_wxyz": [
+          0.98455359520087,
+          0.0032252606776539054,
+          -0.0004527329376558701,
+          0.17505316593392078
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.03442021062051605,
+        "finite": true,
+        "residual_qvel_max": 7.699735438946432e-16,
+        "resting_bbox_z_m": [
+          -0.0025586892362397806,
+          0.07122316412563058
+        ],
+        "settled_quaternion_wxyz": [
+          0.6779060200012571,
+          0.0028416925463839704,
+          0.001591243860470341,
+          0.7351413610813253
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 1.4542613777315,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 2,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.09020772742883375,
+        0.1259686187280413,
+        0.03707037533381345
+      ],
+      "min": [
+        -0.09161664694433973,
+        -0.12835232691862544,
+        -0.036711478028056924
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.999994696344267,
+      0.0030962092433219285,
+      -0.0010103276068814725,
+      3.1282022657785914e-06
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/0f719d7ff1264320827f434ed5576cd4/0f719d7ff1264320827f434ed5576cd4.xml",
+    "package_index": {
+      "offset": 453471232,
+      "path": "objaverse_0f719d7ff1264320827f434ed5576cd4.tar.zst",
+      "shard_id": 4,
+      "size": 782893
+    },
+    "package_path": "objaverse_0f719d7ff1264320827f434ed5576cd4.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/0f719d7ff1264320827f434ed5576cd4"
+  }
+}

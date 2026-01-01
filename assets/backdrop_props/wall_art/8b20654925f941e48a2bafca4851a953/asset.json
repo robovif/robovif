@@ -1,0 +1,40 @@
+{
+  "asset_id": "8b20654925f941e48a2bafca4851a953",
+  "bbox_m": {
+    "max": [
+      0.34984536375231845,
+      0.06109944119474255,
+      0.2395615780039582
+    ],
+    "min": [
+      -0.3501546362475356,
+      -0.06620495123504205,
+      -0.23953164455568982
+    ]
+  },
+  "category": "wall_art",
+  "description": "A framed painting with a beige border, featuring abstract blue birds and a protruding black shape.",
+  "dimensions_m": [
+    0.6999999999998541,
+    0.1273043924297846,
+    0.47909322255964804
+  ],
+  "files": {
+    "8b20654925f941e48a2bafca4851a953_visual.mtl": "1a0c88c2eea4e66d47b7fbf0e765ed3275661b141c010d7f5d662079fe297e59",
+    "8b20654925f941e48a2bafca4851a953_visual.obj": "53d2aedeb9418db035fb2faba417693b53a2ccb53cbc4d19db321938e4c2feac",
+    "8b20654925f941e48a2bafca4851a953_visual_0.png": "a93205582135487ca9d7c1982caf7ca6d68d1a651540cc1b1ef96638fe5b49bc",
+    "model.xml": "e69bc95b7676c8651333c43d4c6b14031ad76365dd9067b4378be35a958a435f"
+  },
+  "license": {
+    "attribution": "Model by Guido Salimbeni (3dsmithery), licensed under CC-BY-4.0.",
+    "creator": "Guido Salimbeni",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/8b20654925f941e48a2bafca4851a953"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.6999999999998541,
+  "scale": 0.7963274693161658,
+  "schema_version": 1,
+  "source_package_sha256": "9f6915adccc3f2315cbd6ff868e04f436412ef01896fb94f8bd1db872985dfaf"
+}

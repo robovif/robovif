@@ -1,0 +1,40 @@
+{
+  "asset_id": "4ecf0741dc4b4f27996776c718b4e0b3",
+  "bbox_m": {
+    "max": [
+      0.3499999999999664,
+      0.03903696860802436,
+      0.24045701957115992
+    ],
+    "min": [
+      -0.34999999999996645,
+      -0.03903696860802437,
+      -0.24045701957115995
+    ]
+  },
+  "category": "wall_art",
+  "description": "A framed painting of a cardinal in motion against a snowy background, encased in a sleek black frame.",
+  "dimensions_m": [
+    0.6999999999999329,
+    0.07807393721604873,
+    0.4809140391423199
+  ],
+  "files": {
+    "4ecf0741dc4b4f27996776c718b4e0b3_visual.mtl": "23415b129d9c5e5d3570ef55ad575779510e6850d9c6c161b91c3567cdd1b651",
+    "4ecf0741dc4b4f27996776c718b4e0b3_visual.obj": "e165e8e0b2c26f2a22dab4218dd8951555bca1ef1082e222d4608d76de6d6d56",
+    "4ecf0741dc4b4f27996776c718b4e0b3_visual_0.png": "041db0162226ea3e3bc75d99bd72d6c9f9b940c736bd9eead92a08683820dced",
+    "model.xml": "728b9c987a7a7023b092ea8760f79271a6a51f9ffbe049d2412f07f7d25743d5"
+  },
+  "license": {
+    "attribution": "Model by Guido Salimbeni (3dsmithery), licensed under CC-BY-4.0.",
+    "creator": "Guido Salimbeni",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/4ecf0741dc4b4f27996776c718b4e0b3"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.6999999999999329,
+  "scale": 0.9614072449900923,
+  "schema_version": 1,
+  "source_package_sha256": "e04f21fd8c2f82b8312065339135c179c0ccb96e4200858e6c82c2c63194ed91"
+}

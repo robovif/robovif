@@ -1,0 +1,40 @@
+{
+  "asset_id": "6def942ed99848d2900595c8f9aad72e",
+  "bbox_m": {
+    "max": [
+      0.10653759330462921,
+      0.4360794708239163,
+      0.7630746596320609
+    ],
+    "min": [
+      -0.10612967646836238,
+      -0.2375728699005105,
+      -0.7369253403670972
+    ]
+  },
+  "category": "floor_lamp",
+  "description": "A tall, industrial-style floor lamp with a weathered metallic finish and a minimalist design.",
+  "dimensions_m": [
+    0.2126672697729916,
+    0.6736523407244268,
+    1.499999999999158
+  ],
+  "files": {
+    "6def942ed99848d2900595c8f9aad72e_visual.mtl": "441853de2180305bf8f80df641f7d43ff546b32bc5dbea77949e2975f2248fe9",
+    "6def942ed99848d2900595c8f9aad72e_visual.obj": "1c7cd1e3051bdb125155d2c7f5816f79016dc281f57824e4755edd28cdc19e29",
+    "6def942ed99848d2900595c8f9aad72e_visual_0.png": "5e59d90e6e472270942f35936281fea19c4166b678e0ab3350c3c38c6afe6754",
+    "model.xml": "98965099273e94d3ce4fbef152276e9eda966f5023df2371d195046b06eb2d00"
+  },
+  "license": {
+    "attribution": "Model by ginamcdonald681, licensed under CC-BY-4.0.",
+    "creator": "ginamcdonald681",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/6def942ed99848d2900595c8f9aad72e"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 1.499999999999158,
+  "scale": 0.7797741310044376,
+  "schema_version": 1,
+  "source_package_sha256": "daf33360886a4b6724765d5a0472d677bdd543a96a026b994bd29fa78713aa92"
+}

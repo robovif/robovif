@@ -1,0 +1,40 @@
+{
+  "asset_id": "0231db412b464bd38640bee9ce91d3b0",
+  "bbox_m": {
+    "max": [
+      0.7934864748687499,
+      0.7999648041293379,
+      0.03817502088577377
+    ],
+    "min": [
+      -0.7941712595594811,
+      -0.800035195871226,
+      -0.03656885102437146
+    ]
+  },
+  "category": "rug",
+  "description": "A large, flat rug with a topographical design in green and beige, featuring textured, map-like patterns.",
+  "dimensions_m": [
+    1.587657734428231,
+    1.6000000000005639,
+    0.07474387191014523
+  ],
+  "files": {
+    "0231db412b464bd38640bee9ce91d3b0_visual.mtl": "1e0966e48787bc93e06b3cc16e315cc55e79e163b1c957751df9f4f88e53d015",
+    "0231db412b464bd38640bee9ce91d3b0_visual.obj": "7ed19106d77ce85895256223cf30de505c180616cba6fdd46ddb5f8b538c8e58",
+    "0231db412b464bd38640bee9ce91d3b0_visual_0.png": "4f884dc9329a452b1b45e91956fdba013e86ebd65197ef6f1b2e6462da276536",
+    "model.xml": "25e3f4422a6c61a0811b0f103b5bdbe8e982867881d2efd42c1f3cca627633b2"
+  },
+  "license": {
+    "attribution": "Model by Hillforts and ancient sites | hillforts.eu (hillforts), licensed under CC-BY-4.0.",
+    "creator": "Hillforts and ancient sites | hillforts.eu",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/0231db412b464bd38640bee9ce91d3b0"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.6000000000005639,
+  "scale": 5.520985135458054,
+  "schema_version": 1,
+  "source_package_sha256": "8fd7c7437871d4a802115402ddc8770f1562d36a224047b5537f7eb69b170af1"
+}

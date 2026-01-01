@@ -1,0 +1,40 @@
+{
+  "asset_id": "53acf25d53d1427c8315916206af44a2",
+  "bbox_m": {
+    "max": [
+      0.7000579442661585,
+      0.16112058295049142,
+      0.14691652571441077
+    ],
+    "min": [
+      -0.6999420557342362,
+      -0.15889880819362473,
+      -0.14670071859214867
+    ]
+  },
+  "category": "tv_stand",
+  "description": "A modern wooden TV stand with a minimalist design and ample storage space.",
+  "dimensions_m": [
+    1.4000000000003947,
+    0.32001939114411615,
+    0.29361724430655944
+  ],
+  "files": {
+    "53acf25d53d1427c8315916206af44a2_visual.mtl": "08a9f26a54e6524c6c6a781e21a265d43323a23f407bb3e4821deb5d2a2b63a0",
+    "53acf25d53d1427c8315916206af44a2_visual.obj": "33b9b75f628036b8eb22337f471f0da6d153d72b65a1c029932b637046666e40",
+    "53acf25d53d1427c8315916206af44a2_visual_0.png": "ed8aceedd2d07102c194f2eb619e91c667359989b243926bc5a6dd6b7c1dbfea",
+    "model.xml": "bd6de2c1c098fe354e1a87bd86259c9c8a2f40638a99c864542a80314ecf36ea"
+  },
+  "license": {
+    "attribution": "Model by classe-saga, licensed under CC-BY-4.0.",
+    "creator": "classe-saga",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/53acf25d53d1427c8315916206af44a2"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.4000000000003947,
+  "scale": 0.6789536469718084,
+  "schema_version": 1,
+  "source_package_sha256": "19788356487c07eec6612684546a5ba5a9d7b4eaf946c9301aa6d149da8205ab"
+}

@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "51692c3fa9ff447f9a7628b7ccc83da8",
+  "category": "wrench",
+  "description": "A metallic adjustable wrench with a movable jaw and a long handle, embossed with the brand name 'Craftsman'.",
+  "display_name": "wrench",
+  "hashes": {
+    "content_sha256": "094006e0ef5e16a9feaea106342499e217ddb7ed98c1ea383e15b4b796befa55",
+    "package_sha256": "6deb463143cc4e05dabff1bc6bdffcbe2c7df9a6b5f7ab72d358f9fe24eeaf68"
+  },
+  "license": {
+    "attribution": "Model by jans.slapins, licensed under CC-BY-4.0.",
+    "creator": "jans.slapins",
+    "creator_profile_url": "https://sketchfab.com/jans.slapins",
+    "creator_username": "jans.slapins",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/51692c3fa9ff447f9a7628b7ccc83da8",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.03335485900574028,
+        "finite": true,
+        "residual_qvel_max": 2.6477467164587055e-14,
+        "resting_bbox_z_m": [
+          -0.031466314004811216,
+          0.09391211014415025
+        ],
+        "settled_quaternion_wxyz": [
+          0.703506386682402,
+          0.21528579547819762,
+          0.6328426352282044,
+          -0.24133169953367553
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.010178534196673543,
+        "finite": true,
+        "residual_qvel_max": 0.46625346824195096,
+        "resting_bbox_z_m": [
+          -0.002985758547392926,
+          0.022532337927557246
+        ],
+        "settled_quaternion_wxyz": [
+          0.6380805707827537,
+          -0.6317725507587089,
+          0.30522555703532134,
+          -0.3171024891574762
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.0101548806919376,
+        "finite": true,
+        "residual_qvel_max": 0.12432426456732279,
+        "resting_bbox_z_m": [
+          -0.00289918425929204,
+          0.022468879081739085
+        ],
+        "settled_quaternion_wxyz": [
+          0.6350655463735374,
+          -0.6273709396029237,
+          0.31405638928706614,
+          -0.3232120670689673
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.009547994375176288,
+        "finite": true,
+        "residual_qvel_max": 0.028342788295694202,
+        "resting_bbox_z_m": [
+          -0.0025506743904589717,
+          0.02241717471153519
+        ],
+        "settled_quaternion_wxyz": [
+          -0.5974286564367738,
+          -0.5923344218353069,
+          -0.3794570080450608,
+          -0.38500819760451055
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.010177071657914755,
+        "finite": true,
+        "residual_qvel_max": 0.47665230080504634,
+        "resting_bbox_z_m": [
+          -0.003060315194283318,
+          0.022555666799441054
+        ],
+        "settled_quaternion_wxyz": [
+          -0.01569280276934284,
+          0.007057385215273413,
+          0.7016152122190301,
+          -0.712348245760465
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.00951900118641764,
+        "finite": true,
+        "residual_qvel_max": 0.02007091621205038,
+        "resting_bbox_z_m": [
+          -0.0026395615205512275,
+          0.022402860492155882
+        ],
+        "settled_quaternion_wxyz": [
+          0.3117995682623644,
+          0.30514135203147724,
+          -0.6339060761332133,
+          -0.638617938327133
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.08881738581130501,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 5,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.05343621463878839,
+        0.15082434942459916,
+        0.012856913093900055
+      ],
+      "min": [
+        -0.04985532958080139,
+        -0.15869557055796069,
+        -0.012184605385451783
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.7106672982144471,
+      0.7035227406827179,
+      -0.001977731145151707,
+      0.0019578484039809445
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/51692c3fa9ff447f9a7628b7ccc83da8/51692c3fa9ff447f9a7628b7ccc83da8.xml",
+    "package_index": {
+      "offset": 1869538304,
+      "path": "objaverse_51692c3fa9ff447f9a7628b7ccc83da8.tar.zst",
+      "shard_id": 21,
+      "size": 276935
+    },
+    "package_path": "objaverse_51692c3fa9ff447f9a7628b7ccc83da8.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/51692c3fa9ff447f9a7628b7ccc83da8"
+  }
+}

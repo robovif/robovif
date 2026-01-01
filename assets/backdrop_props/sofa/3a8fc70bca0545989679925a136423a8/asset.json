@@ -1,0 +1,40 @@
+{
+  "asset_id": "3a8fc70bca0545989679925a136423a8",
+  "bbox_m": {
+    "max": [
+      0.7388896774264404,
+      1.064115101556071,
+      0.1689998953080572
+    ],
+    "min": [
+      -1.0611103225715108,
+      -0.7306839010205723,
+      -0.16857653776530557
+    ]
+  },
+  "category": "sofa",
+  "description": "A large, L-shaped sectional sofa with light brown upholstery and a modern, minimalist design.",
+  "dimensions_m": [
+    1.7999999999979512,
+    1.7947990025766434,
+    0.33757643307336277
+  ],
+  "files": {
+    "3a8fc70bca0545989679925a136423a8_visual.mtl": "e78af317823529c7838daeb4c9c05c897558a1f43a8c966b8c5e15df169ed53a",
+    "3a8fc70bca0545989679925a136423a8_visual.obj": "4852ba4560e2cda2c447b14ca20d744d80ad5c0be8f2e937ddd706af8c92f29f",
+    "3a8fc70bca0545989679925a136423a8_visual_0.png": "f9833f6bbb4256c2196e8d65c9de9ddfb08acb07043b214226d0ae7f038bd910",
+    "model.xml": "e780621e74768fe8a57706e6e278bbe1480da0f50d7e161b52049b9ff59a8240"
+  },
+  "license": {
+    "attribution": "Model by Lahcen.el, licensed under CC-BY-4.0.",
+    "creator": "Lahcen.el",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/3a8fc70bca0545989679925a136423a8"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.7999999999979512,
+  "scale": 0.4372970793404974,
+  "schema_version": 1,
+  "source_package_sha256": "f130da469d7f32ef2708d1cfd28c8442f8563dd359b53f1920aad291e5cbec6f"
+}

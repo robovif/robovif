@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "30c2f124d66d480f9171db3bdf684dd5",
+  "category": "dice",
+  "description": "A classic white six-sided die with black pips, smooth and glossy, used for games.",
+  "display_name": "dice",
+  "hashes": {
+    "content_sha256": "f0037f38335869eaabaac0ee20e824b21e995e8c5752f97df3227d0978548139",
+    "package_sha256": "6df7e938abc4d5e7ded8d1cba6daf2df224db6305fd496f0eaf2d055d92117a5"
+  },
+  "license": {
+    "attribution": "Model by aflyingbagel, licensed under CC-BY-4.0.",
+    "creator": "aflyingbagel",
+    "creator_profile_url": "https://sketchfab.com/aflyingbagel",
+    "creator_username": "aflyingbagel",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/30c2f124d66d480f9171db3bdf684dd5",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.009871831620963728,
+        "finite": true,
+        "residual_qvel_max": 0.017314810371955296,
+        "resting_bbox_z_m": [
+          -0.00012843237319103487,
+          0.01987209639079634
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999999998853106,
+          -1.0709324786675192e-05,
+          1.070932478671455e-05,
+          1.1975600616752104e-16
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.009871843428017668,
+        "finite": true,
+        "residual_qvel_max": 0.0025020740671306864,
+        "resting_bbox_z_m": [
+          -0.0001287365375237659,
+          0.019872423393559106
+        ],
+        "settled_quaternion_wxyz": [
+          0.6004012968581082,
+          0.3734999475503735,
+          -0.6004246764107817,
+          0.3735053946972918
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.00987178831810582,
+        "finite": true,
+        "residual_qvel_max": 0.03277493013764421,
+        "resting_bbox_z_m": [
+          -0.00013006603544150896,
+          0.01987364189809752
+        ],
+        "settled_quaternion_wxyz": [
+          6.393867435430408e-06,
+          0.9022693758216551,
+          -0.4311727879701894,
+          -1.80978861829937e-05
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.009871843428017675,
+        "finite": true,
+        "residual_qvel_max": 0.0025020740671354257,
+        "resting_bbox_z_m": [
+          -0.0001287365375237659,
+          0.019872423393559116
+        ],
+        "settled_quaternion_wxyz": [
+          0.6356296934864946,
+          -0.3098014713170262,
+          -0.6356375155959015,
+          -0.3097787757338171
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.009871819921281017,
+        "finite": true,
+        "residual_qvel_max": 0.017938206025211838,
+        "resting_bbox_z_m": [
+          -0.00012948533076879813,
+          0.019873125173330834
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6109533061598793,
+          0.3560078625849882,
+          0.6109608019560926,
+          0.35597943471941035
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.009871843428017668,
+        "finite": true,
+        "residual_qvel_max": 0.002502074067131599,
+        "resting_bbox_z_m": [
+          -0.0001287365375237607,
+          0.019872424168864408
+        ],
+        "settled_quaternion_wxyz": [
+          0.9088203451301634,
+          -1.5915893113019978e-05,
+          5.900999305482139e-06,
+          0.41718770354524304
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.004000009731779104,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 2,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.010000271226297005,
+        0.010000273547214092,
+        0.010000542661375024
+      ],
+      "min": [
+        -0.010000271226297005,
+        -0.010000271218928903,
+        -0.010000543436731579
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      1.3572306826941006e-05,
+      0.9999999998157925,
+      1.842075381119912e-10,
+      -1.3572306821974747e-05
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/30c2f124d66d480f9171db3bdf684dd5/30c2f124d66d480f9171db3bdf684dd5.xml",
+    "package_index": {
+      "offset": 444014592,
+      "path": "objaverse_30c2f124d66d480f9171db3bdf684dd5.tar.zst",
+      "shard_id": 13,
+      "size": 117860
+    },
+    "package_path": "objaverse_30c2f124d66d480f9171db3bdf684dd5.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/30c2f124d66d480f9171db3bdf684dd5"
+  }
+}

@@ -1,0 +1,44 @@
+# VIF benchmark environment: generators, simulator, renderer, judge, evaluation runner, LeRobot reader, tests.
+# Top-level pins. The resolved, hashed lock is requirements-bench.lock (uv pip compile, CPython 3.10, linux x86_64).
+# Versions of the simulator stack are the ones the recordings and budgets were made with.
+
+# Simulator, planners and numerics (byte-determinism depends on these exact builds)
+numpy==1.26.4
+scipy==1.15.3
+mujoco==3.3.2
+robosuite==1.5.2
+mink==0.0.5
+qpsolvers==4.13.0
+quadprog==0.1.13
+toppra==0.6.10
+numba==0.67.0
+llvmlite==0.49.0
+PyOpenGL==3.1.10
+glfw==2.10.2
+
+# Images and video
+pillow==12.3.0
+imageio==2.37.4
+imageio-ffmpeg==0.6.0
+opencv-python-headless==4.11.0.86
+scikit-image==0.25.2
+matplotlib==3.10.9
+av==15.1.0
+
+# Data format: LeRobot v3 datasets (reader, converter) and their parquet/zstd stack
+lerobot==0.4.4
+pyarrow==25.0.1
+zstandard==0.25.0
+pandas==2.3.3
+datasets==4.8.5
+huggingface-hub==0.35.3
+safetensors==0.8.0
+# CPU builds; LeRobot imports torch. Same minor as the pi0.5 runtime (2.6.0+cu124).
+torch==2.6.0+cpu
+torchvision==0.21.0+cpu
+
+# Tests
+pytest==9.1.1
+pytest-xdist==3.8.0
+threadpoolctl==3.6.0
+platformdirs==4.12.4

@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "271868f2aec448989285a1c9bff5e8f8",
+  "category": "wooden_block",
+  "description": "A rectangular wooden block with a polished surface and a small cutout on top, likely used as an organizer.",
+  "display_name": "wooden block",
+  "hashes": {
+    "content_sha256": "5068cf06ed33fafd94ec182494278a93bceaae950993c528ed7dab2c1dec58ec",
+    "package_sha256": "07cdc165bcd49c1de95e6acd721fa9dd7ab9714d6c7a4d1377bc0493668a319d"
+  },
+  "license": {
+    "attribution": "Model by trinityscsp, licensed under CC-BY-4.0.",
+    "creator": "trinityscsp",
+    "creator_profile_url": "https://sketchfab.com/trinityscsp",
+    "creator_username": "trinityscsp",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/271868f2aec448989285a1c9bff5e8f8",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.030179581925196278,
+        "finite": true,
+        "residual_qvel_max": 0.005001359904998954,
+        "resting_bbox_z_m": [
+          -0.0018711949207647245,
+          0.062317381696535584
+        ],
+        "settled_quaternion_wxyz": [
+          0.9964625640647449,
+          0.08048014146313452,
+          -0.024017605805973744,
+          -0.002908583664853364
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.030179507177739744,
+        "finite": true,
+        "residual_qvel_max": 0.006362111483619984,
+        "resting_bbox_z_m": [
+          -0.0018740016960195234,
+          0.06231990548776853
+        ],
+        "settled_quaternion_wxyz": [
+          -0.9570040133794115,
+          -0.08398588851397512,
+          0.0004016201794386861,
+          -0.2776500091976391
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.030332964788395343,
+        "finite": true,
+        "residual_qvel_max": 0.004036991091321367,
+        "resting_bbox_z_m": [
+          -0.001804019940002441,
+          0.062382805866934524
+        ],
+        "settled_quaternion_wxyz": [
+          -0.00990130191130806,
+          -0.16757584061032496,
+          -0.9822729606695252,
+          0.08342740917546539
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.030332968943656422,
+        "finite": true,
+        "residual_qvel_max": 0.00013342491085504855,
+        "resting_bbox_z_m": [
+          -0.0018040160670302445,
+          0.06238282871361907
+        ],
+        "settled_quaternion_wxyz": [
+          -0.0784308409934771,
+          0.7912015712722387,
+          -0.6057583409910533,
+          0.030091678536803352
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.030332987946482082,
+        "finite": true,
+        "residual_qvel_max": 0.008759326857351878,
+        "resting_bbox_z_m": [
+          -0.0018039933690218064,
+          0.062382785748672814
+        ],
+        "settled_quaternion_wxyz": [
+          0.0022392341438372573,
+          -0.30751456349101874,
+          -0.9478280564803108,
+          0.08397472488870421
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.030179338666756,
+        "finite": true,
+        "residual_qvel_max": 0.006754252500083003,
+        "resting_bbox_z_m": [
+          -0.0018758441795445856,
+          0.06232141873585682
+        ],
+        "settled_quaternion_wxyz": [
+          0.9448028110265709,
+          0.08392434552062253,
+          0.0030411918060710115,
+          0.31669402213749365
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.8418487713755471,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 5,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.10187146695650498,
+        0.07858153842136417,
+        0.03201342183104378
+      ],
+      "min": [
+        -0.1019496876497619,
+        -0.07623502981766068,
+        -0.032183058716240456
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.9964656552749059,
+      0.0805850739716738,
+      -0.023634518646378444,
+      0.001911344784761238
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/271868f2aec448989285a1c9bff5e8f8/271868f2aec448989285a1c9bff5e8f8.xml",
+    "package_index": {
+      "offset": 1475419136,
+      "path": "objaverse_271868f2aec448989285a1c9bff5e8f8.tar.zst",
+      "shard_id": 10,
+      "size": 1400797
+    },
+    "package_path": "objaverse_271868f2aec448989285a1c9bff5e8f8.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/271868f2aec448989285a1c9bff5e8f8"
+  }
+}

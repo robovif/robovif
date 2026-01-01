@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+out/
+.pytest_cache/
+_preview_assets/
+sweep_out*/

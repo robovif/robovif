@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "d79767574b264653aa450b1a041a650c",
+  "category": "eraser",
+  "description": "A yellow eraser with a desert-themed design, featuring 'CHUDMAN'S' text and a cactus illustration.",
+  "display_name": "eraser",
+  "hashes": {
+    "content_sha256": "1533c358d8e596ca654cc1668a3d4156c3956ef07dfa85d42d2674c636089c8f",
+    "package_sha256": "75a7a4243761d5f698c38cc90267eeb4a46e5a9738aab982dfc280f44223b1d0"
+  },
+  "license": {
+    "attribution": "Model by Ms.Bewwy, licensed under CC-BY-4.0.",
+    "creator": "Ms.Bewwy",
+    "creator_profile_url": "https://sketchfab.com/Ms.Bewwy",
+    "creator_username": "Ms.Bewwy",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/d79767574b264653aa450b1a041a650c",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.009098649034292009,
+        "finite": true,
+        "residual_qvel_max": 2.8136803885536473e-16,
+        "resting_bbox_z_m": [
+          -0.0011248375159417859,
+          0.018692501174532906
+        ],
+        "settled_quaternion_wxyz": [
+          0.9997478008384443,
+          0.022394402163564156,
+          0.0004558914397613523,
+          0.0016179102033497383
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.015023455144879658,
+        "finite": true,
+        "residual_qvel_max": 1.8988413564214466e-14,
+        "resting_bbox_z_m": [
+          -0.00171015969948363,
+          0.03109718196509429
+        ],
+        "settled_quaternion_wxyz": [
+          -0.44174851901729634,
+          -0.4981784479539881,
+          0.5516272588867503,
+          0.5023781913989424
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.007839438344233535,
+        "finite": true,
+        "residual_qvel_max": 0.10720472425688216,
+        "resting_bbox_z_m": [
+          -0.0014812978301705013,
+          0.01868502461595655
+        ],
+        "settled_quaternion_wxyz": [
+          0.020681596063116973,
+          0.7923676854421331,
+          -0.6093807634363411,
+          -0.019514297453440466
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.007864027656539044,
+        "finite": true,
+        "residual_qvel_max": 0.09950673571560568,
+        "resting_bbox_z_m": [
+          -0.0014526249602296523,
+          0.01873490889257696
+        ],
+        "settled_quaternion_wxyz": [
+          0.01029998060706412,
+          0.24452496112514058,
+          0.9692444336294381,
+          0.025820179406648627
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.008921301176824142,
+        "finite": true,
+        "residual_qvel_max": 0.002460849623133008,
+        "resting_bbox_z_m": [
+          -0.0012436261596496523,
+          0.018454277836788498
+        ],
+        "settled_quaternion_wxyz": [
+          -0.5309768640130952,
+          -0.002947532796609804,
+          -0.0120599458064571,
+          -0.8472953674134986
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.009098649034292012,
+        "finite": true,
+        "residual_qvel_max": 1.5754801268322039e-15,
+        "resting_bbox_z_m": [
+          -0.0011248375159417685,
+          0.018692501174532892
+        ],
+        "settled_quaternion_wxyz": [
+          -0.7662578457454223,
+          -0.017434278224131045,
+          0.01406282432770475,
+          0.6421426607447261
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.011831495547895879,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 4,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.036244343039373,
+        0.01599709550220672,
+        0.010081264385770984
+      ],
+      "min": [
+        -0.035928628779743545,
+        -0.015536710186163347,
+        -0.009616435002117393
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.9999229308494625,
+      0.011784495952001418,
+      0.0039058798751414542,
+      -4.6032373252791226e-05
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/d79767574b264653aa450b1a041a650c/d79767574b264653aa450b1a041a650c.xml",
+    "package_index": {
+      "offset": 990711296,
+      "path": "objaverse_d79767574b264653aa450b1a041a650c.tar.zst",
+      "shard_id": 58,
+      "size": 790305
+    },
+    "package_path": "objaverse_d79767574b264653aa450b1a041a650c.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/d79767574b264653aa450b1a041a650c"
+  }
+}

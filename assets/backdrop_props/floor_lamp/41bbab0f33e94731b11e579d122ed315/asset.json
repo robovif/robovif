@@ -1,0 +1,40 @@
+{
+  "asset_id": "41bbab0f33e94731b11e579d122ed315",
+  "bbox_m": {
+    "max": [
+      0.2388951371465119,
+      0.23882618528379682,
+      0.7499915259146559
+    ],
+    "min": [
+      -0.2388073715186902,
+      -0.23897138674368534,
+      -0.7500084740856539
+    ]
+  },
+  "category": "floor_lamp",
+  "description": "A minimalist floor lamp with a beige conical lampshade and a slender black metal stand on a circular base.",
+  "dimensions_m": [
+    0.4777025086652021,
+    0.4777975720274822,
+    1.5000000000003098
+  ],
+  "files": {
+    "41bbab0f33e94731b11e579d122ed315_visual.mtl": "e86b6cbd31de44f08d89b3659f75ca734afdd6062b2123fc75470cd65159893e",
+    "41bbab0f33e94731b11e579d122ed315_visual.obj": "d4743cc88d81c3e5e53e73a7906cdf0c61b75e711cca3756f37e5bc643d50a49",
+    "41bbab0f33e94731b11e579d122ed315_visual_0.png": "de7f7876e297c22caa284da23a148d4f0486583f8e1f6990d25f3179928b1b2e",
+    "model.xml": "e71db5c06e2785d68d3cd4226b52122e936235dd76c205fbe29f511c30ff77a5"
+  },
+  "license": {
+    "attribution": "Model by m31odyr, licensed under CC-BY-4.0.",
+    "creator": "m31odyr",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/41bbab0f33e94731b11e579d122ed315"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 1.5000000000003098,
+  "scale": 0.9998930693217938,
+  "schema_version": 1,
+  "source_package_sha256": "372510d0cd9a583fd9cee10815d33eb798d4880e886e31590663f736f64557f5"
+}
