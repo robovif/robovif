@@ -1,0 +1,40 @@
+{
+  "asset_id": "dbf48b1316884e2d895ae52b22db64e8",
+  "bbox_m": {
+    "max": [
+      0.3453789383119507,
+      0.49907713835382633,
+      0.3627518323783131
+    ],
+    "min": [
+      -0.4380046818517479,
+      -0.40092286164628327,
+      -0.38255987606452785
+    ]
+  },
+  "category": "armchair",
+  "description": "A plush, rounded armchair with dark fabric upholstery and short wooden legs, perfect for a cozy indoor setting.",
+  "dimensions_m": [
+    0.7833836201636986,
+    0.9000000000001096,
+    0.7453117084428409
+  ],
+  "files": {
+    "dbf48b1316884e2d895ae52b22db64e8_visual.mtl": "77dda152a00d5c65c98cfb59ae429b96acdb2776663fe21751259528f243257c",
+    "dbf48b1316884e2d895ae52b22db64e8_visual.obj": "caac1985a882aeb102f528e0cd1171f536614902561a9cca7d47d90479832648",
+    "dbf48b1316884e2d895ae52b22db64e8_visual_0.png": "8082e0dc2360ef4d131bb3254170ab65b97e1f6da939f444417ccf5a5ba28fc5",
+    "model.xml": "6dc3266c4ad49bf946033228412e6923b2ac75170f20310cfda04a3444ad1a95"
+  },
+  "license": {
+    "attribution": "Model by DevArtefacto, licensed under CC-BY-4.0.",
+    "creator": "DevArtefacto",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/dbf48b1316884e2d895ae52b22db64e8"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.9000000000001096,
+  "scale": 0.5077399545179371,
+  "schema_version": 1,
+  "source_package_sha256": "c30f384b391d431e3c7e15668d081122af4fe30b2530a64369b96bd9f810fac4"
+}

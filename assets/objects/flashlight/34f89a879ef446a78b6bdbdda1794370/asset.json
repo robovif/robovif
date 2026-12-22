@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "34f89a879ef446a78b6bdbdda1794370",
+  "category": "flashlight",
+  "description": "A compact black flashlight with a textured grip, clip, and a green button, branded 'Pelican'.",
+  "display_name": "flashlight",
+  "hashes": {
+    "content_sha256": "bc289f99cea0be04f930dbf7731b93cae757dd7e1c1d883bfebb2104fd053bf5",
+    "package_sha256": "757640cf6f9dca985252320e6f0e416c420644136b4b2b9af8af6daad80f94e4"
+  },
+  "license": {
+    "attribution": "Model by Manfred Kostka (manfredkostka), licensed under CC-BY-4.0.",
+    "creator": "Manfred Kostka",
+    "creator_profile_url": "https://sketchfab.com/manfredkostka",
+    "creator_username": "manfredkostka",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/34f89a879ef446a78b6bdbdda1794370",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.07333320883485021,
+        "finite": true,
+        "residual_qvel_max": 0.028773271084038664,
+        "resting_bbox_z_m": [
+          -0.0006774808844910718,
+          0.13806702167611834
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999995458374635,
+          -0.00038740713920411025,
+          -0.0004820668002184774,
+          0.0007251566548402529
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.013307970540010833,
+        "finite": true,
+        "residual_qvel_max": 2.312837112850992e-14,
+        "resting_bbox_z_m": [
+          -0.003844986486219344,
+          0.03163552122186307
+        ],
+        "settled_quaternion_wxyz": [
+          0.6969040012194005,
+          -0.10342658462787069,
+          0.6915178918108346,
+          0.1594702479527216
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.013307970540010825,
+        "finite": true,
+        "residual_qvel_max": 1.653245339948932e-15,
+        "resting_bbox_z_m": [
+          -0.0038449864862193494,
+          0.03163552122186312
+        ],
+        "settled_quaternion_wxyz": [
+          -0.7080897893576207,
+          -0.1490362656452449,
+          -0.6831414528666858,
+          0.09856367031108923
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.01334472758860796,
+        "finite": true,
+        "residual_qvel_max": 2.3022209482638815e-14,
+        "resting_bbox_z_m": [
+          -0.00858203255780708,
+          0.03536331068056334
+        ],
+        "settled_quaternion_wxyz": [
+          0.6920419785366978,
+          -0.260032617366671,
+          -0.6497859108971765,
+          0.17674616784523764
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.013344727588607969,
+        "finite": true,
+        "residual_qvel_max": 5.2245622313360427e-14,
+        "resting_bbox_z_m": [
+          -0.0085820325578072,
+          0.035363310680563455
+        ],
+        "settled_quaternion_wxyz": [
+          -0.1661507854985031,
+          0.6457366179440088,
+          -0.2699313104129779,
+          0.694661949715972
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.01334472758860796,
+        "finite": true,
+        "residual_qvel_max": 3.0012590232027826e-14,
+        "resting_bbox_z_m": [
+          -0.008582032557807099,
+          0.03536331068056336
+        ],
+        "settled_quaternion_wxyz": [
+          0.5394807677835387,
+          0.058694294420220776,
+          -0.6974192941821634,
+          0.468104485234491
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.03758833581070928,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 2,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.034360654283902774,
+        0.071286425986267,
+        0.018483871484652723
+      ],
+      "min": [
+        -0.03381335367227018,
+        -0.07084184328433968,
+        -0.016996636223429774
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.5875705627447021,
+      0.4410677012767604,
+      0.542543395492675,
+      -0.40726745597161007
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/34f89a879ef446a78b6bdbdda1794370/34f89a879ef446a78b6bdbdda1794370.xml",
+    "package_index": {
+      "offset": 574756352,
+      "path": "objaverse_34f89a879ef446a78b6bdbdda1794370.tar.zst",
+      "shard_id": 14,
+      "size": 374902
+    },
+    "package_path": "objaverse_34f89a879ef446a78b6bdbdda1794370.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/34f89a879ef446a78b6bdbdda1794370"
+  }
+}

@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use RoboVIF, please cite it as below."
+title: "RoboVIF: Do Robots Follow What They Are Shown?"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Yuyang"
+    affiliation: "IIIS, Tsinghua University"
+  - family-names: "Lyu"
+    given-names: "Xueguang"
+    affiliation: "IIIS, Tsinghua University"
+  - family-names: "Gao"
+    given-names: "Yang"
+    affiliation: "IIIS, Tsinghua University"
+url: "https://robovif.github.io"
+repository-code: "https://github.com/robovif/robovif"
+identifiers:
+  - type: other
+    value: "arXiv:2612.35352"
+    description: "arXiv preprint identifier"
+  - type: url
+    value: "https://arxiv.org/abs/2612.35352"
+    description: "arXiv abstract page"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "RoboVIF: Do Robots Follow What They Are Shown?"
+  authors:
+    - family-names: "Liu"
+      given-names: "Yuyang"
+      affiliation: "IIIS, Tsinghua University"
+    - family-names: "Lyu"
+      given-names: "Xueguang"
+      affiliation: "IIIS, Tsinghua University"
+    - family-names: "Gao"
+      given-names: "Yang"
+      affiliation: "IIIS, Tsinghua University"
+  journal: "arXiv preprint arXiv:2612.35352"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.35352"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.35352"
+      description: "arXiv preprint identifier"

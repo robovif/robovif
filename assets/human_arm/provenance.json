@@ -1,0 +1,56 @@
+{
+  "source_repository": "https://github.com/makehumancommunity/mpfb2",
+  "source_commit": "afb9f530a7c2741dedb8df0ebae2e0b183caec21",
+  "source_files": {
+    "base.obj": {
+      "path": "src/mpfb/data/3dobjs/base.obj",
+      "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c"
+    },
+    "rig.default.json": {
+      "path": "src/mpfb/data/rigs/standard/rig.default.json",
+      "sha256": "8b949de35c2dd70dbb5094e57a8586c3b9a9f650775a293212581a8f67be6797"
+    },
+    "weights.default.json": {
+      "path": "src/mpfb/data/rigs/standard/weights.default.json",
+      "sha256": "154b866774a8c2b055a8e86419f22a87b76c60440fdcb70bcb78345f00924e89"
+    },
+    "basemesh_vertex_groups.json": {
+      "path": "src/mpfb/data/mesh_metadata/basemesh_vertex_groups.json",
+      "sha256": "8cb1417bc55ae5ec8aa99f90734e81ed5fbb556511ff6a2c00e0534b70911444"
+    }
+  },
+  "license": "CC0-1.0 (MPFB2 assets; see LICENSE.md in this directory)",
+  "vertices": 8453,
+  "triangles": 16840,
+  "bones": [
+    "upperarm01.R",
+    "upperarm02.R",
+    "lowerarm01.R",
+    "lowerarm02.R",
+    "wrist.R",
+    "metacarpal1.R",
+    "metacarpal2.R",
+    "metacarpal3.R",
+    "metacarpal4.R",
+    "finger1-1.R",
+    "finger1-2.R",
+    "finger1-3.R",
+    "finger2-1.R",
+    "finger2-2.R",
+    "finger2-3.R",
+    "finger3-1.R",
+    "finger3-2.R",
+    "finger3-3.R",
+    "finger4-1.R",
+    "finger4-2.R",
+    "finger4-3.R",
+    "finger5-1.R",
+    "finger5-2.R",
+    "finger5-3.R"
+  ],
+  "subdivided": true,
+  "arm_weight_keep": 0.5,
+  "upper_arm_stretch": 1.25,
+  "forearm_stretch": 1.1,
+  "output_sha256": "4543d61c193d2028f60521294191c44307ff5d27fe78a7ef16edf81710212e75"
+}

@@ -1,0 +1,43 @@
+# Vendored backdrop props
+
+Human-screened visual-only furniture from MolmoSpaces/Objaverse. All entries are CC-BY-4.0.
+
+- `armchair/6af67a3dba544b7aa7cb9cebf46f74bb` — Model by VR.Space (vrspace01), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/6af67a3dba544b7aa7cb9cebf46f74bb
+- `armchair/cddd425043b3412c8583b16975a15e33` — Model by EmpDevTeam, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/cddd425043b3412c8583b16975a15e33
+- `armchair/dbf48b1316884e2d895ae52b22db64e8` — Model by DevArtefacto, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/dbf48b1316884e2d895ae52b22db64e8
+- `bookshelf/2789d0f1859e4d9781ca602c361922f0` — Model by ООО Центр мебели "Интерлиния" (Interline_furniture), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/2789d0f1859e4d9781ca602c361922f0
+- `bookshelf/41625486719240a5a27882771dc1bc9e` — Model by ndfdev.buyer.partner, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/41625486719240a5a27882771dc1bc9e
+- `bookshelf/b02c7301b23d40fb926f7c3c6b32cb9f` — Model by Sanzid (sanzid), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/b02c7301b23d40fb926f7c3c6b32cb9f
+- `cabinet/167a8b43d580472890879816dc746535` — Model by wood-cutter, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/167a8b43d580472890879816dc746535
+- `cabinet/4d361e54cb984d22870098140cab2c1f` — Model by classe-saga, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/4d361e54cb984d22870098140cab2c1f
+- `cabinet/56c77ff97cb84e598fc2194b7e10f6cb` — Model by classe-saga, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/56c77ff97cb84e598fc2194b7e10f6cb
+- `cabinet/d58cf1b7bcf94455b9a58b973c1f0886` — Model by underbrine, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/d58cf1b7bcf94455b9a58b973c1f0886
+- `floor_lamp/41bbab0f33e94731b11e579d122ed315` — Model by m31odyr, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/41bbab0f33e94731b11e579d122ed315
+- `floor_lamp/6def942ed99848d2900595c8f9aad72e` — Model by ginamcdonald681, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/6def942ed99848d2900595c8f9aad72e
+- `floor_lamp/f8721276526241999a86553d6961868b` — Model by inovade, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/f8721276526241999a86553d6961868b
+- `potted_plant/527624eb804b4a54aac80f462b7779c3` — Model by Martin.Laberge, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/527624eb804b4a54aac80f462b7779c3
+- `potted_plant/69c481cdd0ee44a0a79e2b282f4abc46` — Model by cgt116_Zih-Ting Yang (cgt116srodenbot), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/69c481cdd0ee44a0a79e2b282f4abc46
+- `potted_plant/78d1ed1ba4b3424d8b4459c614002b70` — Model by Lassi Kaukonen (thesidekick), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/78d1ed1ba4b3424d8b4459c614002b70
+- `potted_plant/8c395abf85934356980e718fc1094736` — Model by BarracudaByte (barracudabyte), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/8c395abf85934356980e718fc1094736
+- `potted_plant/e5afe9e21dde4b11a951b7c8a286e56c` — Model by evolveduk, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/e5afe9e21dde4b11a951b7c8a286e56c
+- `rug/0231db412b464bd38640bee9ce91d3b0` — Model by Hillforts and ancient sites | hillforts.eu (hillforts), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/0231db412b464bd38640bee9ce91d3b0
+- `rug/e324cfa280d5432ab68076430c443251` — Model by Anaïs Faure (draeskai), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/e324cfa280d5432ab68076430c443251
+- `side_table/4bb9ddcfe5034ba3af110d175b5c7549` — Model by classe-saga, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/4bb9ddcfe5034ba3af110d175b5c7549
+- `side_table/51daa1bbad5943e28f61108ad5af1e4b` — Model by bharathsrk13, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/51daa1bbad5943e28f61108ad5af1e4b
+- `side_table/57deef7271a64287bf19dec4ed1bd1b0` — Model by burns (ongbernardkevin), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/57deef7271a64287bf19dec4ed1bd1b0
+- `side_table/a6410fa0c96a49c287bb9721fc3547e1` — Model by PatoCela, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/a6410fa0c96a49c287bb9721fc3547e1
+- `sofa/3a8fc70bca0545989679925a136423a8` — Model by Lahcen.el, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/3a8fc70bca0545989679925a136423a8
+- `sofa/420d90b644694233a89582eeb5a30a6d` — Model by mengutay, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/420d90b644694233a89582eeb5a30a6d
+- `sofa/6e4f4adaa43642689e963fbb2a0057e3` — Model by seailz, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/6e4f4adaa43642689e963fbb2a0057e3
+- `sofa/94caf1b6c6f347fda310c88346db8d12` — Model by mengutay, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/94caf1b6c6f347fda310c88346db8d12
+- `sofa/e93c1da1f534454a97e8587e61d798d2` — Model by computerkoala, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/e93c1da1f534454a97e8587e61d798d2
+- `tv_stand/0481a3432ab147c9aac4d51da4ba05ee` — Model by classe-saga, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/0481a3432ab147c9aac4d51da4ba05ee
+- `tv_stand/3f23b8844c0649afb2f81b2bc8f6f096` — Model by elim641, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/3f23b8844c0649afb2f81b2bc8f6f096
+- `tv_stand/53acf25d53d1427c8315916206af44a2` — Model by classe-saga, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/53acf25d53d1427c8315916206af44a2
+- `tv_stand/8e98f6bf0b924dd1aac9b8da08ed649d` — Model by classe-saga, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/8e98f6bf0b924dd1aac9b8da08ed649d
+- `tv_stand/add5d873278d44daacfdcbc5f7ddf57c` — Model by vestram, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/add5d873278d44daacfdcbc5f7ddf57c
+- `wall_art/416b39ac316f46b0929b8cdc67bdbde6` — Model by pityblithe, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/416b39ac316f46b0929b8cdc67bdbde6
+- `wall_art/4ba76c4b60444be2a0bf75435f3889b2` — Model by dimoni, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/4ba76c4b60444be2a0bf75435f3889b2
+- `wall_art/4ecf0741dc4b4f27996776c718b4e0b3` — Model by Guido Salimbeni (3dsmithery), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/4ecf0741dc4b4f27996776c718b4e0b3
+- `wall_art/8b20654925f941e48a2bafca4851a953` — Model by Guido Salimbeni (3dsmithery), licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/8b20654925f941e48a2bafca4851a953
+- `wall_art/b0be3fcebc5144f98b7310c66dc5204f` — Model by donatistudio, licensed under CC-BY-4.0. Source: https://api.sketchfab.com/v3/models/b0be3fcebc5144f98b7310c66dc5204f

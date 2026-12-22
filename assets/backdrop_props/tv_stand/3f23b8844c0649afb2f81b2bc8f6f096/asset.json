@@ -1,0 +1,40 @@
+{
+  "asset_id": "3f23b8844c0649afb2f81b2bc8f6f096",
+  "bbox_m": {
+    "max": [
+      0.699868161570796,
+      0.21916043337683583,
+      0.18911648366130995
+    ],
+    "min": [
+      -0.7001318384293554,
+      -0.1967081626829471,
+      -0.18883981031616548
+    ]
+  },
+  "category": "tv_stand",
+  "description": "A modern TV stand made of dark wood with open shelves and cabinet doors, featuring metallic handles and a smooth finish.",
+  "dimensions_m": [
+    1.4000000000001513,
+    0.41586859605978294,
+    0.37795629397747543
+  ],
+  "files": {
+    "3f23b8844c0649afb2f81b2bc8f6f096_visual.mtl": "e159ac3a921d850f08e078427917e6e2b8e2b157239f94b67bc4920673bff49f",
+    "3f23b8844c0649afb2f81b2bc8f6f096_visual.obj": "6ad98dc23c8330b6a6f7dd99c70219aa38e8eec8592c0cdf09c161d32cb74b42",
+    "3f23b8844c0649afb2f81b2bc8f6f096_visual_0.png": "375aaf01642b9d6c88513f741f630f46d5bb57c727a8be719862924df1ef8f85",
+    "model.xml": "fe296f03e999601fca70db8a2ea0f5b0c25e81ce9d0f211a8c3242f51554ce81"
+  },
+  "license": {
+    "attribution": "Model by elim641, licensed under CC-BY-4.0.",
+    "creator": "elim641",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/3f23b8844c0649afb2f81b2bc8f6f096"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.4000000000001513,
+  "scale": 0.7297863567209212,
+  "schema_version": 1,
+  "source_package_sha256": "e1ecf86f56a047b469bfa25948c08672c6fb91142a0685a7643cee1309b6b91a"
+}

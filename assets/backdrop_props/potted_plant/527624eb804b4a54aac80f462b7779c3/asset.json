@@ -1,0 +1,40 @@
+{
+  "asset_id": "527624eb804b4a54aac80f462b7779c3",
+  "bbox_m": {
+    "max": [
+      0.33833644640554833,
+      0.3118217744967915,
+      0.49724920961488894
+    ],
+    "min": [
+      -0.32183122549950083,
+      -0.3214759031456426,
+      -0.5027507903848085
+    ]
+  },
+  "category": "potted_plant",
+  "description": "A tall, lush indoor plant with cascading green leaves in a stone-like pot, perfect for home or office decor.",
+  "dimensions_m": [
+    0.6601676719050491,
+    0.6332976776424342,
+    0.9999999999996975
+  ],
+  "files": {
+    "527624eb804b4a54aac80f462b7779c3_visual.mtl": "4673a6c4b8338f7c0fddcb005b5f5cb247e8638f898f8f8038438711a52d73f2",
+    "527624eb804b4a54aac80f462b7779c3_visual.obj": "6baf4aca16e7627a956709a7b432ad98a7e5eeb99de4039f8960ef360ac2ff1f",
+    "527624eb804b4a54aac80f462b7779c3_visual_0.png": "082b84135be52f9102c44fa9976174760fbfc99feade9ac26ee7c94b3d4c24e7",
+    "model.xml": "7e5c80cb25d3c6ae02ddda540cca6babe05b3c25a0cd5306c9987ef6644a70f7"
+  },
+  "license": {
+    "attribution": "Model by Martin.Laberge, licensed under CC-BY-4.0.",
+    "creator": "Martin.Laberge",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/527624eb804b4a54aac80f462b7779c3"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 0.9999999999996975,
+  "scale": 0.6559624768051988,
+  "schema_version": 1,
+  "source_package_sha256": "ec1cf23dd357924de4d60df6588b536e80804a5d7e13cb3e1fbd3a2974b90557"
+}

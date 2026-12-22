@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "62f84f09a21945ef89f95afb951b6da0",
+  "category": "wrench",
+  "description": "A metallic wrench with an open-end and a box-end, used for gripping and turning fasteners.",
+  "display_name": "wrench",
+  "hashes": {
+    "content_sha256": "e1fb69086296dbfc0ad5f0b42f14b083dc6c47def3007653a25fa98834de1c2d",
+    "package_sha256": "bad343915fdb93a8cb1302c69be0320aaa28e41f5212ffe9fe4446223dc0bcf9"
+  },
+  "license": {
+    "attribution": "Model by 010083671, licensed under CC-BY-4.0.",
+    "creator": "010083671",
+    "creator_profile_url": "https://sketchfab.com/010083671",
+    "creator_username": "010083671",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/62f84f09a21945ef89f95afb951b6da0",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.02592743763126101,
+        "finite": true,
+        "residual_qvel_max": 0.0021342375047832055,
+        "resting_bbox_z_m": [
+          -0.00482629391496877,
+          0.059740489187986606
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999840690666634,
+          -7.433461907830347e-05,
+          0.004794406696115667,
+          0.0029782128327566055
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.008721442208034747,
+        "finite": true,
+        "residual_qvel_max": 0.0028983817337448438,
+        "resting_bbox_z_m": [
+          -0.003966590632805429,
+          0.02508125595936706
+        ],
+        "settled_quaternion_wxyz": [
+          0.4957408632659616,
+          0.49583164687725734,
+          -0.5040496881376133,
+          -0.5043073332122813
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.008721595925799653,
+        "finite": true,
+        "residual_qvel_max": 0.010450768993758188,
+        "resting_bbox_z_m": [
+          -0.003968438390069395,
+          0.025081926471300114
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6979410022342769,
+          -0.6979225685688608,
+          0.11341495390902831,
+          0.11366395168332877
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.008721560907443896,
+        "finite": true,
+        "residual_qvel_max": 0.010752975070876119,
+        "resting_bbox_z_m": [
+          -0.003967997893872002,
+          0.025081775234624078
+        ],
+        "settled_quaternion_wxyz": [
+          -0.3627207325809537,
+          -0.3624770184555745,
+          -0.6070932645457185,
+          -0.607027058203106
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.009616394540138335,
+        "finite": true,
+        "residual_qvel_max": 4.8176550789785285e-14,
+        "resting_bbox_z_m": [
+          -0.003581559812277932,
+          0.0235162821131484
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6228740884370145,
+          0.6282650561847976,
+          -0.3215277426122535,
+          0.3375363682057697
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.009616394540138339,
+        "finite": true,
+        "residual_qvel_max": 3.9504049650096314e-14,
+        "resting_bbox_z_m": [
+          -0.003581559812278046,
+          0.023516282113148344
+        ],
+        "settled_quaternion_wxyz": [
+          -0.03611821402054774,
+          0.052592723222259684,
+          -0.7037976097972236,
+          0.7075297905556691
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.04205190346567377,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 1,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.137373210071047,
+        0.030612933726426973,
+        0.014602952934958374
+      ],
+      "min": [
+        -0.12907695780985282,
+        -0.03406075056472991,
+        -0.01444466046784686
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.7071667941818247,
+      0.7070467418081796,
+      0.00012269912290435714,
+      -0.0001226782928510083
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/62f84f09a21945ef89f95afb951b6da0/62f84f09a21945ef89f95afb951b6da0.xml",
+    "package_index": {
+      "offset": 1239242752,
+      "path": "objaverse_62f84f09a21945ef89f95afb951b6da0.tar.zst",
+      "shard_id": 26,
+      "size": 384107
+    },
+    "package_path": "objaverse_62f84f09a21945ef89f95afb951b6da0.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/62f84f09a21945ef89f95afb951b6da0"
+  }
+}

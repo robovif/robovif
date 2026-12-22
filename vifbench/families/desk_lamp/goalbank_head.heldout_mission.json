@@ -1,0 +1,2774 @@
+{
+ "test_cases": {
+  "12000": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -49.964475,
+      8.0,
+      -144.271249,
+      55.0,
+      -6.000865
+     ],
+     "achieved_head": {
+      "azimuth_deg": 123.9649,
+      "elevation_deg": 8.6805,
+      "height_mm": 855.2082
+     },
+     "commanded_deg": [
+      -51.0,
+      43.0,
+      -145.0,
+      51.0,
+      -7.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 120.0,
+      "elevation_deg": 10.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      43.820214,
+      53.847134,
+      -60.896304,
+      107.462879,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 43.8202,
+      "elevation_deg": -10.4137,
+      "height_mm": 1066.7033
+     },
+     "commanded_deg": [
+      44.0,
+      55.0,
+      -70.0,
+      108.0,
+      -23.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 45.0,
+      "elevation_deg": -10.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -83.700329,
+      53.956023,
+      -106.004164,
+      116.314117,
+      20.128397
+     ],
+     "achieved_head": {
+      "azimuth_deg": 254.1601,
+      "elevation_deg": 24.0589,
+      "height_mm": 1002.2311
+     },
+     "commanded_deg": [
+      -83.0,
+      54.0,
+      -106.0,
+      117.0,
+      20.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 255.0,
+      "elevation_deg": 20.0,
+      "height_mm": 1000.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10001
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10044
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10064
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12001": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      46.750509,
+      54.365915,
+      -57.498215,
+      100.477026,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 46.7505,
+      "elevation_deg": -7.3447,
+      "height_mm": 1066.2673
+     },
+     "commanded_deg": [
+      43.0,
+      54.0,
+      -80.0,
+      101.0,
+      -26.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 45.0,
+      "elevation_deg": -10.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      39.23346,
+      8.0,
+      -136.852108,
+      42.418972,
+      26.891197
+     ],
+     "achieved_head": {
+      "azimuth_deg": 246.1695,
+      "elevation_deg": 3.1807,
+      "height_mm": 871.4105
+     },
+     "commanded_deg": [
+      39.0,
+      34.0,
+      -136.0,
+      93.0,
+      28.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 240.0,
+      "elevation_deg": 0.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      37.778399,
+      8.0,
+      -138.318602,
+      86.808349,
+      13.096605
+     ],
+     "achieved_head": {
+      "azimuth_deg": 236.449,
+      "elevation_deg": 44.9417,
+      "height_mm": 868.0573
+     },
+     "commanded_deg": [
+      38.0,
+      43.0,
+      -138.0,
+      88.0,
+      14.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 240.0,
+      "elevation_deg": 40.0,
+      "height_mm": 850.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10076
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10078
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10114
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12002": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      0.179784,
+      44.187322,
+      -105.060223,
+      55.0,
+      6.37102
+     ],
+     "achieved_head": {
+      "azimuth_deg": 227.6775,
+      "elevation_deg": 81.3433,
+      "height_mm": 1006.1602
+     },
+     "commanded_deg": [
+      -5.0,
+      45.0,
+      -105.0,
+      144.0,
+      6.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 225.0,
+      "elevation_deg": 80.0,
+      "height_mm": 1000.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -25.453152,
+      27.413779,
+      -115.337508,
+      48.136479,
+      -31.992902
+     ],
+     "achieved_head": {
+      "azimuth_deg": 110.2374,
+      "elevation_deg": 40.6708,
+      "height_mm": 963.7
+     },
+     "commanded_deg": [
+      -26.0,
+      27.0,
+      -116.0,
+      47.0,
+      -33.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 105.0,
+      "elevation_deg": 40.0,
+      "height_mm": 950.0
+     }
+    },
+    {
+     "achieved_deg": [
+      60.778916,
+      8.0,
+      -140.211283,
+      43.169082,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 240.7789,
+      "elevation_deg": 0.9578,
+      "height_mm": 863.8363
+     },
+     "commanded_deg": [
+      60.0,
+      33.0,
+      -140.0,
+      42.0,
+      0.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 240.0,
+      "elevation_deg": 0.0,
+      "height_mm": 850.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10118
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10176
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10186
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12003": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      43.17114,
+      54.584479,
+      -93.420936,
+      38.079599,
+      18.62907
+     ],
+     "achieved_head": {
+      "azimuth_deg": 310.9272,
+      "elevation_deg": 71.3561,
+      "height_mm": 1028.32
+     },
+     "commanded_deg": [
+      43.0,
+      53.0,
+      -94.0,
+      37.0,
+      19.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      27.437048,
+      8.0,
+      -132.651526,
+      115.083699,
+      -15.57586
+     ],
+     "achieved_head": {
+      "azimuth_deg": 148.244,
+      "elevation_deg": 71.7824,
+      "height_mm": 881.3944
+     },
+     "commanded_deg": [
+      27.0,
+      47.0,
+      -133.0,
+      116.0,
+      -16.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 150.0,
+      "elevation_deg": 70.0,
+      "height_mm": 900.0
+     }
+    },
+    {
+     "achieved_deg": [
+      60.0863,
+      34.715673,
+      -26.979117,
+      117.088773,
+      20.03801
+     ],
+     "achieved_head": {
+      "azimuth_deg": 36.1309,
+      "elevation_deg": -32.4461,
+      "height_mm": 1112.8502
+     },
+     "commanded_deg": [
+      64.0,
+      35.0,
+      -28.0,
+      116.0,
+      21.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": -30.0,
+      "height_mm": 1100.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10131
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10191
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10207
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12004": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -44.036725,
+      39.341739,
+      -74.0356,
+      55.0,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 315.9633,
+      "elevation_deg": 69.6939,
+      "height_mm": 1074.4506
+     },
+     "commanded_deg": [
+      -43.0,
+      39.0,
+      -82.0,
+      58.0,
+      2.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      29.819561,
+      39.953336,
+      -34.916661,
+      114.225741,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 29.8196,
+      "elevation_deg": -29.2624,
+      "height_mm": 1102.6571
+     },
+     "commanded_deg": [
+      30.0,
+      41.0,
+      -36.0,
+      114.0,
+      -27.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": -30.0,
+      "height_mm": 1100.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -68.799545,
+      21.310356,
+      -23.901367,
+      147.85052,
+      23.379712
+     ],
+     "achieved_head": {
+      "azimuth_deg": 254.0151,
+      "elevation_deg": -48.9619,
+      "height_mm": 1136.1513
+     },
+     "commanded_deg": [
+      -68.0,
+      21.0,
+      -25.0,
+      148.0,
+      24.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 255.0,
+      "elevation_deg": -50.0,
+      "height_mm": 1150.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10154
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10258
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10283
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12005": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -37.880301,
+      46.827745,
+      -77.222477,
+      55.0,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 322.1197,
+      "elevation_deg": 65.3947,
+      "height_mm": 1063.474
+     },
+     "commanded_deg": [
+      -38.0,
+      47.0,
+      -79.0,
+      54.0,
+      -1.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -22.696457,
+      22.892958,
+      -28.136274,
+      151.5907,
+      -11.906331
+     ],
+     "achieved_head": {
+      "azimuth_deg": 358.1346,
+      "elevation_deg": -54.5384,
+      "height_mm": 1133.5353
+     },
+     "commanded_deg": [
+      -19.0,
+      23.0,
+      -29.0,
+      149.0,
+      -13.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 0.0,
+      "elevation_deg": -50.0,
+      "height_mm": 1150.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -77.185074,
+      22.777759,
+      -100.169019,
+      140.503224,
+      24.63125
+     ],
+     "achieved_head": {
+      "azimuth_deg": 255.6086,
+      "elevation_deg": 24.2738,
+      "height_mm": 1001.5124
+     },
+     "commanded_deg": [
+      -76.0,
+      23.0,
+      -112.0,
+      141.0,
+      25.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 255.0,
+      "elevation_deg": 20.0,
+      "height_mm": 1000.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10254
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10285
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10344
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12006": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -31.453508,
+      52.120743,
+      -56.383626,
+      35.646459,
+      31.812741
+     ],
+     "achieved_head": {
+      "azimuth_deg": 278.5596,
+      "elevation_deg": 46.5066,
+      "height_mm": 1072.3296
+     },
+     "commanded_deg": [
+      -32.0,
+      49.0,
+      -57.0,
+      42.0,
+      33.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 285.0,
+      "elevation_deg": 50.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -13.719569,
+      43.04808,
+      -77.209755,
+      55.0,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 346.2804,
+      "elevation_deg": 69.1617,
+      "height_mm": 1066.8238
+     },
+     "commanded_deg": [
+      -10.0,
+      43.0,
+      -79.0,
+      83.0,
+      0.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 345.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      67.295487,
+      25.058275,
+      -76.281619,
+      120.838664,
+      -28.10582
+     ],
+     "achieved_head": {
+      "azimuth_deg": 96.9683,
+      "elevation_deg": 17.8934,
+      "height_mm": 1067.6442
+     },
+     "commanded_deg": [
+      67.0,
+      26.0,
+      -80.0,
+      121.0,
+      -29.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 90.0,
+      "elevation_deg": 20.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10256
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10302
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10367
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12007": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      37.525967,
+      30.234789,
+      -76.729064,
+      55.0,
+      13.883998
+     ],
+     "achieved_head": {
+      "azimuth_deg": 338.4217,
+      "elevation_deg": 73.7615,
+      "height_mm": 1069.8264
+     },
+     "commanded_deg": [
+      35.0,
+      30.0,
+      -77.0,
+      102.0,
+      14.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 345.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      60.0863,
+      61.788592,
+      -26.979117,
+      105.385094,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 60.0863,
+      "elevation_deg": -50.1946,
+      "height_mm": 1014.1246
+     },
+     "commanded_deg": [
+      64.0,
+      62.0,
+      -28.0,
+      105.0,
+      -23.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 60.0,
+      "elevation_deg": -50.0,
+      "height_mm": 1000.0
+     }
+    },
+    {
+     "achieved_deg": [
+      77.468419,
+      24.516482,
+      -28.567415,
+      21.056792,
+      -27.304199
+     ],
+     "achieved_head": {
+      "azimuth_deg": 137.9348,
+      "elevation_deg": 58.1823,
+      "height_mm": 1131.5437
+     },
+     "commanded_deg": [
+      80.0,
+      25.0,
+      -29.0,
+      20.0,
+      -28.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 135.0,
+      "elevation_deg": 60.0,
+      "height_mm": 1150.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10356
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10374
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10402
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12008": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -51.586774,
+      40.061318,
+      -36.281674,
+      146.138664,
+      28.916603
+     ],
+     "achieved_head": {
+      "azimuth_deg": 260.6327,
+      "elevation_deg": -49.238,
+      "height_mm": 1102.7015
+     },
+     "commanded_deg": [
+      -55.0,
+      40.0,
+      -40.0,
+      145.0,
+      30.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 255.0,
+      "elevation_deg": -50.0,
+      "height_mm": 1100.0
+     }
+    },
+    {
+     "achieved_deg": [
+      63.669368,
+      52.005777,
+      -67.541904,
+      57.924792,
+      -27.89354
+     ],
+     "achieved_head": {
+      "azimuth_deg": 101.8074,
+      "elevation_deg": 40.7514,
+      "height_mm": 1066.9049
+     },
+     "commanded_deg": [
+      64.0,
+      53.0,
+      -68.0,
+      59.0,
+      -29.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 105.0,
+      "elevation_deg": 40.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      56.358684,
+      33.831698,
+      -81.048166,
+      55.0,
+      16.022062
+     ],
+     "achieved_head": {
+      "azimuth_deg": 351.6081,
+      "elevation_deg": 72.232,
+      "height_mm": 1061.6045
+     },
+     "commanded_deg": [
+      61.0,
+      34.0,
+      -82.0,
+      92.0,
+      16.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 345.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10449
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10472
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10487
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12009": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -79.191257,
+      8.0,
+      -129.181206,
+      106.030582,
+      19.474375
+     ],
+     "achieved_head": {
+      "azimuth_deg": 154.3406,
+      "elevation_deg": 65.5083,
+      "height_mm": 890.0367
+     },
+     "commanded_deg": [
+      -78.0,
+      18.0,
+      -129.0,
+      107.0,
+      20.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 150.0,
+      "elevation_deg": 70.0,
+      "height_mm": 900.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -36.339917,
+      8.0,
+      -125.248375,
+      122.864593,
+      -15.413683
+     ],
+     "achieved_head": {
+      "azimuth_deg": 34.117,
+      "elevation_deg": 73.6184,
+      "height_mm": 900.2193
+     },
+     "commanded_deg": [
+      -36.0,
+      46.0,
+      -125.0,
+      124.0,
+      -16.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": 70.0,
+      "height_mm": 900.0
+     }
+    },
+    {
+     "achieved_deg": [
+      45.468772,
+      53.217623,
+      -56.97896,
+      100.135273,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 45.4688,
+      "elevation_deg": -6.3739,
+      "height_mm": 1069.3893
+     },
+     "commanded_deg": [
+      42.0,
+      54.0,
+      -58.0,
+      101.0,
+      -5.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 45.0,
+      "elevation_deg": -10.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10488
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10507
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10526
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12010": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -20.398426,
+      8.0,
+      -136.402056,
+      55.0,
+      -31.499609
+     ],
+     "achieved_head": {
+      "azimuth_deg": 127.0053,
+      "elevation_deg": 14.0968,
+      "height_mm": 872.4537
+     },
+     "commanded_deg": [
+      -21.0,
+      34.0,
+      -136.0,
+      52.0,
+      -35.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 120.0,
+      "elevation_deg": 10.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      0.0,
+      41.409908,
+      -153.014151,
+      51.035892,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 29.4316,
+      "height_mm": 867.4065
+     },
+     "commanded_deg": [
+      -2.0,
+      42.0,
+      -89.0,
+      143.0,
+      -3.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 30.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      26.0416,
+      8.0,
+      -121.775481,
+      98.901052,
+      -17.074258
+     ],
+     "achieved_head": {
+      "azimuth_deg": 155.929,
+      "elevation_deg": 67.502,
+      "height_mm": 909.5175
+     },
+     "commanded_deg": [
+      25.0,
+      60.0,
+      -121.0,
+      100.0,
+      -18.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 150.0,
+      "elevation_deg": 70.0,
+      "height_mm": 900.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10572
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10578
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10584
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12011": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      22.820122,
+      49.383732,
+      -55.347225,
+      124.065023,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 22.8201,
+      "elevation_deg": -28.1015,
+      "height_mm": 1079.278
+     },
+     "commanded_deg": [
+      22.0,
+      50.0,
+      -56.0,
+      123.0,
+      30.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": -30.0,
+      "height_mm": 1100.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -80.218045,
+      60.360662,
+      -48.178138,
+      29.079517,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 279.782,
+      "elevation_deg": 48.738,
+      "height_mm": 1045.0794
+     },
+     "commanded_deg": [
+      -81.0,
+      61.0,
+      -50.0,
+      28.0,
+      36.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 285.0,
+      "elevation_deg": 50.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -16.1997,
+      8.0,
+      -142.221713,
+      73.469824,
+      20.017161
+     ],
+     "achieved_head": {
+      "azimuth_deg": 186.4628,
+      "elevation_deg": 27.3275,
+      "height_mm": 859.4894
+     },
+     "commanded_deg": [
+      -17.0,
+      36.0,
+      -143.0,
+      77.0,
+      21.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 30.0,
+      "height_mm": 850.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10609
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10621
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10633
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12012": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      63.185767,
+      8.0,
+      -136.402056,
+      73.894523,
+      -7.966281
+     ],
+     "achieved_head": {
+      "azimuth_deg": 233.4332,
+      "elevation_deg": 35.0991,
+      "height_mm": 872.4537
+     },
+     "commanded_deg": [
+      63.0,
+      30.0,
+      -137.0,
+      75.0,
+      -9.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 240.0,
+      "elevation_deg": 40.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      57.996539,
+      30.349294,
+      -114.37425,
+      123.295005,
+      -32.121702
+     ],
+     "achieved_head": {
+      "azimuth_deg": 102.7625,
+      "elevation_deg": 40.9698,
+      "height_mm": 970.2884
+     },
+     "commanded_deg": [
+      58.0,
+      31.0,
+      -115.0,
+      135.0,
+      -31.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 105.0,
+      "elevation_deg": 40.0,
+      "height_mm": 950.0
+     }
+    },
+    {
+     "achieved_deg": [
+      10.066332,
+      44.674855,
+      -91.69568,
+      55.0,
+      14.932284
+     ],
+     "achieved_head": {
+      "azimuth_deg": 307.5641,
+      "elevation_deg": 73.1124,
+      "height_mm": 1038.1161
+     },
+     "commanded_deg": [
+      9.0,
+      45.0,
+      -94.0,
+      148.0,
+      14.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10662
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10666
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10674
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12013": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      37.027598,
+      50.924447,
+      -85.247034,
+      49.190232,
+      15.002532
+     ],
+     "achieved_head": {
+      "azimuth_deg": 350.7816,
+      "elevation_deg": 68.9994,
+      "height_mm": 1046.4679
+     },
+     "commanded_deg": [
+      38.0,
+      50.0,
+      -86.0,
+      48.0,
+      16.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 345.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      29.820717,
+      32.922694,
+      -26.979117,
+      111.179056,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 29.8207,
+      "elevation_deg": -27.1226,
+      "height_mm": 1116.9671
+     },
+     "commanded_deg": [
+      29.0,
+      34.0,
+      -28.0,
+      106.0,
+      -19.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": -30.0,
+      "height_mm": 1100.0
+     }
+    },
+    {
+     "achieved_deg": [
+      89.789892,
+      21.321123,
+      -31.917748,
+      96.716123,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 89.7899,
+      "elevation_deg": 3.8805,
+      "height_mm": 1133.4123
+     },
+     "commanded_deg": [
+      85.0,
+      21.0,
+      -33.0,
+      97.0,
+      1.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 90.0,
+      "elevation_deg": 0.0,
+      "height_mm": 1150.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10679
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10696
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10772
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12014": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      54.227436,
+      42.628638,
+      -55.378402,
+      132.88517,
+      18.078726
+     ],
+     "achieved_head": {
+      "azimuth_deg": 33.5481,
+      "elevation_deg": -28.5066,
+      "height_mm": 1092.9601
+     },
+     "commanded_deg": [
+      55.0,
+      42.0,
+      -67.0,
+      132.0,
+      19.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": -30.0,
+      "height_mm": 1100.0
+     }
+    },
+    {
+     "achieved_deg": [
+      71.995457,
+      22.899218,
+      -28.136274,
+      75.125076,
+      -31.193047
+     ],
+     "achieved_head": {
+      "azimuth_deg": 104.8083,
+      "elevation_deg": 17.1062,
+      "height_mm": 1133.5285
+     },
+     "commanded_deg": [
+      73.0,
+      24.0,
+      -29.0,
+      76.0,
+      -32.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 105.0,
+      "elevation_deg": 20.0,
+      "height_mm": 1150.0
+     }
+    },
+    {
+     "achieved_deg": [
+      75.192895,
+      8.0,
+      -144.271249,
+      84.822001,
+      -10.861989
+     ],
+     "achieved_head": {
+      "azimuth_deg": 241.4074,
+      "elevation_deg": 37.7373,
+      "height_mm": 855.2082
+     },
+     "commanded_deg": [
+      74.0,
+      22.0,
+      -145.0,
+      86.0,
+      -12.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 240.0,
+      "elevation_deg": 40.0,
+      "height_mm": 850.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10768
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10777
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10779
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12015": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      0.0,
+      39.06916,
+      -153.020529,
+      51.956311,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 28.0049,
+      "height_mm": 866.2638
+     },
+     "commanded_deg": [
+      0.0,
+      39.0,
+      -101.0,
+      60.0,
+      -1.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 30.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      61.915069,
+      24.643159,
+      -50.848235,
+      146.9052,
+      33.690564
+     ],
+     "achieved_head": {
+      "azimuth_deg": 24.1271,
+      "elevation_deg": -25.1378,
+      "height_mm": 1114.3117
+     },
+     "commanded_deg": [
+      58.0,
+      25.0,
+      -51.0,
+      144.0,
+      34.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": -30.0,
+      "height_mm": 1100.0
+     }
+    },
+    {
+     "achieved_deg": [
+      14.035427,
+      44.883309,
+      -79.17027,
+      43.293153,
+      13.595448
+     ],
+     "achieved_head": {
+      "azimuth_deg": 316.95,
+      "elevation_deg": 73.7391,
+      "height_mm": 1062.1676
+     },
+     "commanded_deg": [
+      13.0,
+      45.0,
+      -79.0,
+      104.0,
+      13.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10789
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10807
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10827
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12016": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      29.820717,
+      27.807218,
+      -26.979117,
+      58.835371,
+      -13.991603
+     ],
+     "achieved_head": {
+      "azimuth_deg": 45.9243,
+      "elevation_deg": 29.3467,
+      "height_mm": 1126.8867
+     },
+     "commanded_deg": [
+      31.0,
+      28.0,
+      -28.0,
+      60.0,
+      -15.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 45.0,
+      "elevation_deg": 30.0,
+      "height_mm": 1150.0
+     }
+    },
+    {
+     "achieved_deg": [
+      48.863624,
+      19.82225,
+      -45.745496,
+      143.389205,
+      15.481532
+     ],
+     "achieved_head": {
+      "azimuth_deg": 31.5272,
+      "elevation_deg": -26.3905,
+      "height_mm": 1121.0445
+     },
+     "commanded_deg": [
+      48.0,
+      20.0,
+      -46.0,
+      146.0,
+      15.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": -30.0,
+      "height_mm": 1100.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -51.924503,
+      54.896309,
+      -52.282426,
+      89.173748,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 308.0755,
+      "elevation_deg": -1.7876,
+      "height_mm": 1064.8347
+     },
+     "commanded_deg": [
+      -55.0,
+      55.0,
+      -53.0,
+      90.0,
+      -24.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 0.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10846
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10856
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10862
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12017": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -51.954935,
+      53.82799,
+      -52.873621,
+      38.687897,
+      11.02837
+     ],
+     "achieved_head": {
+      "azimuth_deg": 291.0582,
+      "elevation_deg": 49.0973,
+      "height_mm": 1068.0187
+     },
+     "commanded_deg": [
+      -52.0,
+      52.0,
+      -54.0,
+      39.0,
+      12.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 285.0,
+      "elevation_deg": 50.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -65.319031,
+      61.073834,
+      -112.426809,
+      55.0,
+      14.149439
+     ],
+     "achieved_head": {
+      "azimuth_deg": 218.8422,
+      "elevation_deg": 75.3974,
+      "height_mm": 982.905
+     },
+     "commanded_deg": [
+      -66.0,
+      61.0,
+      -116.0,
+      65.0,
+      15.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 225.0,
+      "elevation_deg": 80.0,
+      "height_mm": 1000.0
+     }
+    },
+    {
+     "achieved_deg": [
+      0.0,
+      46.814976,
+      -153.074479,
+      44.884714,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 28.6252,
+      "height_mm": 869.2733
+     },
+     "commanded_deg": [
+      1.0,
+      48.0,
+      -76.0,
+      44.0,
+      -2.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 30.0,
+      "height_mm": 850.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 10871
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 10875
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10903
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12018": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      0.0,
+      44.929272,
+      -153.01007,
+      48.404649,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 30.3239,
+      "height_mm": 868.835
+     },
+     "commanded_deg": [
+      -2.0,
+      44.0,
+      -44.0,
+      85.0,
+      -1.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 30.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      72.36745,
+      8.0,
+      -142.221713,
+      42.15203,
+      -14.848658
+     ],
+     "achieved_head": {
+      "azimuth_deg": 237.5095,
+      "elevation_deg": -2.0005,
+      "height_mm": 859.4894
+     },
+     "commanded_deg": [
+      72.0,
+      23.0,
+      -142.0,
+      41.0,
+      -16.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 240.0,
+      "elevation_deg": 0.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -27.51319,
+      49.854995,
+      -109.56189,
+      55.0,
+      13.086833
+     ],
+     "achieved_head": {
+      "azimuth_deg": 223.0442,
+      "elevation_deg": 76.1064,
+      "height_mm": 994.6969
+     },
+     "commanded_deg": [
+      -28.0,
+      51.0,
+      -110.0,
+      132.0,
+      13.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 225.0,
+      "elevation_deg": 80.0,
+      "height_mm": 1000.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10923
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10992
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 11001
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12019": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -4.351206,
+      37.240974,
+      -153.018312,
+      51.844024,
+      5.640074
+     ],
+     "achieved_head": {
+      "azimuth_deg": 181.9227,
+      "elevation_deg": 25.9311,
+      "height_mm": 865.2907
+     },
+     "commanded_deg": [
+      -3.0,
+      40.0,
+      -97.0,
+      89.0,
+      6.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 180.0,
+      "elevation_deg": 30.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -49.498399,
+      20.374303,
+      -113.823294,
+      47.171408,
+      -17.947218
+     ],
+     "achieved_head": {
+      "azimuth_deg": 106.3604,
+      "elevation_deg": 41.112,
+      "height_mm": 957.2605
+     },
+     "commanded_deg": [
+      -50.0,
+      21.0,
+      -115.0,
+      46.0,
+      -19.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 105.0,
+      "elevation_deg": 40.0,
+      "height_mm": 950.0
+     }
+    },
+    {
+     "achieved_deg": [
+      61.574396,
+      22.917828,
+      -36.281674,
+      102.127863,
+      -23.825886
+     ],
+     "achieved_head": {
+      "azimuth_deg": 85.4052,
+      "elevation_deg": 1.1306,
+      "height_mm": 1129.6096
+     },
+     "commanded_deg": [
+      59.0,
+      24.0,
+      -37.0,
+      101.0,
+      -25.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 90.0,
+      "elevation_deg": 0.0,
+      "height_mm": 1150.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 10993
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 11005
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 11007
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12020": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -36.461376,
+      41.14674,
+      -75.942971,
+      129.385774,
+      13.137397
+     ],
+     "achieved_head": {
+      "azimuth_deg": 310.3604,
+      "elevation_deg": -4.4692,
+      "height_mm": 1070.2071
+     },
+     "commanded_deg": [
+      -37.0,
+      42.0,
+      -77.0,
+      130.0,
+      16.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 0.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -23.362252,
+      8.0,
+      -123.499553,
+      91.892027,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 156.6377,
+      "elevation_deg": 66.3925,
+      "height_mm": 904.8679
+     },
+     "commanded_deg": [
+      -24.0,
+      42.0,
+      -123.0,
+      93.0,
+      3.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 150.0,
+      "elevation_deg": 70.0,
+      "height_mm": 900.0
+     }
+    },
+    {
+     "achieved_deg": [
+      74.177713,
+      35.682543,
+      -86.19628,
+      119.450855,
+      -14.29187
+     ],
+     "achieved_head": {
+      "azimuth_deg": 89.4466,
+      "elevation_deg": 20.3815,
+      "height_mm": 1050.5541
+     },
+     "commanded_deg": [
+      73.0,
+      36.0,
+      -87.0,
+      120.0,
+      -15.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 90.0,
+      "elevation_deg": 20.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 11026
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 11086
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 11136
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12021": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -37.525967,
+      52.249092,
+      -59.01474,
+      101.687979,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 322.474,
+      "elevation_deg": -4.9223,
+      "height_mm": 1071.2621
+     },
+     "commanded_deg": [
+      -35.0,
+      53.0,
+      -76.0,
+      102.0,
+      -23.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 0.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      20.485215,
+      8.0,
+      -123.499553,
+      99.963318,
+      -19.154598
+     ],
+     "achieved_head": {
+      "azimuth_deg": 148.1218,
+      "elevation_deg": 65.5221,
+      "height_mm": 904.8679
+     },
+     "commanded_deg": [
+      21.0,
+      25.0,
+      -123.0,
+      102.0,
+      -20.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 150.0,
+      "elevation_deg": 70.0,
+      "height_mm": 900.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -44.013689,
+      46.939338,
+      -83.48852,
+      55.0,
+      -7.526889
+     ],
+     "achieved_head": {
+      "azimuth_deg": 338.6461,
+      "elevation_deg": 70.1226,
+      "height_mm": 1053.1233
+     },
+     "commanded_deg": [
+      -44.0,
+      48.0,
+      -83.0,
+      128.0,
+      -8.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 345.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 11042
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 11098
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 11155
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12022": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -79.78196,
+      58.208436,
+      -34.271388,
+      20.968441,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 280.218,
+      "elevation_deg": 45.0945,
+      "height_mm": 1040.7447
+     },
+     "commanded_deg": [
+      -79.0,
+      59.0,
+      -35.0,
+      20.0,
+      16.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 285.0,
+      "elevation_deg": 50.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -45.158029,
+      50.860047,
+      -36.281674,
+      71.122077,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 314.842,
+      "elevation_deg": 4.2995,
+      "height_mm": 1070.7701
+     },
+     "commanded_deg": [
+      -45.0,
+      51.0,
+      -38.0,
+      72.0,
+      -23.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 0.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -22.699809,
+      21.308772,
+      -26.979117,
+      90.411582,
+      -7.126026
+     ],
+     "achieved_head": {
+      "azimuth_deg": 344.456,
+      "elevation_deg": 5.218,
+      "height_mm": 1135.4953
+     },
+     "commanded_deg": [
+      -20.0,
+      22.0,
+      -28.0,
+      90.0,
+      -8.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 345.0,
+      "elevation_deg": 10.0,
+      "height_mm": 1150.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 11195
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 11226
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 11322
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12023": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -18.988723,
+      25.045064,
+      -75.284726,
+      74.260486,
+      30.797183
+     ],
+     "achieved_head": {
+      "azimuth_deg": 285.342,
+      "elevation_deg": 51.6832,
+      "height_mm": 1069.9232
+     },
+     "commanded_deg": [
+      -20.0,
+      26.0,
+      -81.0,
+      79.0,
+      32.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 285.0,
+      "elevation_deg": 50.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -73.970524,
+      51.533107,
+      -86.749393,
+      49.492974,
+      -17.865221
+     ],
+     "achieved_head": {
+      "azimuth_deg": 338.6102,
+      "elevation_deg": 67.2775,
+      "height_mm": 1043.2992
+     },
+     "commanded_deg": [
+      -73.0,
+      52.0,
+      -87.0,
+      49.0,
+      -19.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 345.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      78.663118,
+      16.814441,
+      -31.917748,
+      100.548441,
+      -24.923512
+     ],
+     "achieved_head": {
+      "azimuth_deg": 103.656,
+      "elevation_deg": 4.1299,
+      "height_mm": 1135.5771
+     },
+     "commanded_deg": [
+      75.0,
+      18.0,
+      -33.0,
+      101.0,
+      -26.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 105.0,
+      "elevation_deg": 0.0,
+      "height_mm": 1150.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 11208
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 11346
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 11458
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12024": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -42.581165,
+      53.893558,
+      -91.118549,
+      55.0,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 317.4188,
+      "elevation_deg": 72.225,
+      "height_mm": 1033.2227
+     },
+     "commanded_deg": [
+      -42.0,
+      53.0,
+      -91.0,
+      133.0,
+      -1.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      45.446568,
+      45.855366,
+      -55.347225,
+      128.803916,
+      17.979809
+     ],
+     "achieved_head": {
+      "azimuth_deg": 25.0322,
+      "elevation_deg": -27.7528,
+      "height_mm": 1086.9669
+     },
+     "commanded_deg": [
+      45.0,
+      46.0,
+      -55.0,
+      129.0,
+      19.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 30.0,
+      "elevation_deg": -30.0,
+      "height_mm": 1100.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -26.197765,
+      17.959679,
+      -117.066597,
+      66.736584,
+      -33.271285
+     ],
+     "achieved_head": {
+      "azimuth_deg": 103.0147,
+      "elevation_deg": 44.9233,
+      "height_mm": 943.3476
+     },
+     "commanded_deg": [
+      -29.0,
+      18.0,
+      -118.0,
+      70.0,
+      -34.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 105.0,
+      "elevation_deg": 40.0,
+      "height_mm": 950.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 11269
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 11464
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 11467
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12025": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -79.565388,
+      62.080098,
+      -43.891621,
+      24.855826,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 280.4346,
+      "elevation_deg": 46.9557,
+      "height_mm": 1035.1533
+     },
+     "commanded_deg": [
+      -81.0,
+      62.0,
+      -46.0,
+      24.0,
+      -16.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 285.0,
+      "elevation_deg": 50.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      68.266143,
+      15.717261,
+      -87.373014,
+      140.580555,
+      -19.180651
+     ],
+     "achieved_head": {
+      "azimuth_deg": 88.7113,
+      "elevation_deg": 19.8544,
+      "height_mm": 1026.0254
+     },
+     "commanded_deg": [
+      68.0,
+      16.0,
+      -88.0,
+      141.0,
+      -20.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 90.0,
+      "elevation_deg": 20.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -32.303016,
+      8.0,
+      -144.271249,
+      57.835004,
+      -29.895331
+     ],
+     "achieved_head": {
+      "azimuth_deg": 117.2914,
+      "elevation_deg": 10.0079,
+      "height_mm": 855.2082
+     },
+     "commanded_deg": [
+      -32.0,
+      59.0,
+      -145.0,
+      59.0,
+      -31.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 120.0,
+      "elevation_deg": 10.0,
+      "height_mm": 850.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 11379
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 12063
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 12073
+    }
+   ],
+   "resampled_tasks": 0
+  },
+  "12026": {
+   "attempts": 1,
+   "tasks": [
+    {
+     "achieved_deg": [
+      -13.950938,
+      44.606699,
+      -86.19628,
+      55.0,
+      7.332258
+     ],
+     "achieved_head": {
+      "azimuth_deg": 317.0269,
+      "elevation_deg": 74.7483,
+      "height_mm": 1049.535
+     },
+     "commanded_deg": [
+      -14.0,
+      45.0,
+      -85.0,
+      126.0,
+      8.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 70.0,
+      "height_mm": 1050.0
+     }
+    },
+    {
+     "achieved_deg": [
+      51.530428,
+      8.0,
+      -136.402056,
+      43.131825,
+      7.898584
+     ],
+     "achieved_head": {
+      "azimuth_deg": 239.4557,
+      "elevation_deg": 4.6848,
+      "height_mm": 872.4537
+     },
+     "commanded_deg": [
+      49.0,
+      36.0,
+      -136.0,
+      42.0,
+      9.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 240.0,
+      "elevation_deg": 0.0,
+      "height_mm": 850.0
+     }
+    },
+    {
+     "achieved_deg": [
+      -51.549474,
+      49.052094,
+      -30.865688,
+      73.454703,
+      0.0
+     ],
+     "achieved_head": {
+      "azimuth_deg": 308.4505,
+      "elevation_deg": -1.6411,
+      "height_mm": 1072.5824
+     },
+     "commanded_deg": [
+      -55.0,
+      49.0,
+      -32.0,
+      74.0,
+      -21.0
+     ],
+     "goal_head": {
+      "azimuth_deg": 315.0,
+      "elevation_deg": 0.0,
+      "height_mm": 1050.0
+     }
+    }
+   ],
+   "regrouped_from": [
+    {
+     "bank": "goalbank_head.json",
+     "task": 0,
+     "seed": 12021
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 2,
+     "seed": 12084
+    },
+    {
+     "bank": "goalbank_head.json",
+     "task": 1,
+     "seed": 12085
+    }
+   ],
+   "resampled_tasks": 0
+  }
+ },
+ "meta": {
+  "execution_backend": "DeskLampBallEnv (unpinned _SampledRig), recorded rollouts reused",
+  "built": "2026-09-23T04:59:42",
+  "d0": [
+   0.83,
+   0.26
+  ],
+  "derived_from": [
+   "vifbench/families/desk_lamp/goalbank_head.json"
+  ],
+  "mission_type": "d7_head",
+  "test_case_formation": "within_side_regrouping",
+  "test_case_formation_note": "triples formed from tasks already recorded, within one side of the partition; identical call and identical acceptance contract on both sides",
+  "joints": [
+   "yaw",
+   "shoulder",
+   "elbow",
+   "head_pitch",
+   "head_lateral"
+  ],
+  "k": 3,
+  "no_new_rollouts": true,
+  "profile": "base",
+  "quant": {
+   "azimuth_deg": 15.0,
+   "elevation_deg": 10.0,
+   "height_mm": 50.0
+  },
+  "seed_block": [
+   12000,
+   12026
+  ],
+  "sep_tau": 2.0,
+  "split": "heldout_mission",
+  "split_permille": 20,
+  "split_permille_superseded": 167,
+  "split_salt": "vifbench-desk_lamp-holdout-20260921",
+  "split_unit": "task",
+  "tau": [
+   30.0,
+   15.0
+  ]
+ }
+}

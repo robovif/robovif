@@ -1,0 +1,40 @@
+{
+  "asset_id": "e93c1da1f534454a97e8587e61d798d2",
+  "bbox_m": {
+    "max": [
+      0.8999968037220939,
+      0.41472369287065924,
+      0.38298222094488554
+    ],
+    "min": [
+      -0.9000031962786494,
+      -0.4000561327118036,
+      -0.3960883011968476
+    ]
+  },
+  "category": "sofa",
+  "description": "A classic sofa with a curved backrest, rolled arms, and patterned seat cushions in warm earthy tones.",
+  "dimensions_m": [
+    1.8000000000007432,
+    0.8147798255824629,
+    0.7790705221417331
+  ],
+  "files": {
+    "e93c1da1f534454a97e8587e61d798d2_visual.mtl": "2673702b15d73621357e2980eec3d6b8b657787ed3fefed7ed8a1fabf8ffc4fc",
+    "e93c1da1f534454a97e8587e61d798d2_visual.obj": "7063627c657e82e7a4bb5258e88337153ee1f9e0ed8e062c6ab4cc34800927dd",
+    "e93c1da1f534454a97e8587e61d798d2_visual_0.png": "6f06d49c37207b4363e18d4a53cdc91c80c467e900ca3e4e88eff46fc94f6435",
+    "model.xml": "c6cac32e3ea331156536576a4553709a5d84be91fabd1bd212eebb4308b9b19f"
+  },
+  "license": {
+    "attribution": "Model by computerkoala, licensed under CC-BY-4.0.",
+    "creator": "computerkoala",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/e93c1da1f534454a97e8587e61d798d2"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.8000000000007432,
+  "scale": 0.6746147867367214,
+  "schema_version": 1,
+  "source_package_sha256": "8623618e4f4817a6e149fe101ab66620801049e10676e6d0e662d0b2df40ec6f"
+}

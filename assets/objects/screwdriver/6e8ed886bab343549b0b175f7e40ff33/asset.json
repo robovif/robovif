@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "6e8ed886bab343549b0b175f7e40ff33",
+  "category": "screwdriver",
+  "description": "A Phillips head screwdriver with a brown ergonomic handle and a metallic shaft ending in a cross-shaped tip.",
+  "display_name": "screwdriver",
+  "hashes": {
+    "content_sha256": "b0282ce587eb4d2af049b7c70b25c294b9b306f53b26edca267fa5977ae413be",
+    "package_sha256": "82a8621336c500fba2700f86afde62c2b96d30397573e45ada91d38d91e84f29"
+  },
+  "license": {
+    "attribution": "Model by EmpDevTeam, licensed under CC-BY-4.0.",
+    "creator": "EmpDevTeam",
+    "creator_profile_url": "https://sketchfab.com/EmpDevTeam",
+    "creator_username": "EmpDevTeam",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/6e8ed886bab343549b0b175f7e40ff33",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.00874152951710634,
+        "finite": true,
+        "residual_qvel_max": 0.04660587191888876,
+        "resting_bbox_z_m": [
+          -0.004309119960427139,
+          0.02165487615920876
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999886568443563,
+          -0.004713856606156551,
+          -0.000563343014821517,
+          -0.0003852053534259355
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.008736038427696009,
+        "finite": true,
+        "residual_qvel_max": 1.0392682339761095,
+        "resting_bbox_z_m": [
+          -0.004493015289662214,
+          0.02253315233201287
+        ],
+        "settled_quaternion_wxyz": [
+          -0.003937334901723354,
+          0.26298307471646987,
+          0.9647613251578655,
+          -0.007745016861291619
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.008636036336386576,
+        "finite": true,
+        "residual_qvel_max": 0.828018152689707,
+        "resting_bbox_z_m": [
+          -0.0042430223079596,
+          0.021147548118127295
+        ],
+        "settled_quaternion_wxyz": [
+          0.9712670360052977,
+          -0.003244921573716956,
+          -0.0001702783017023199,
+          0.23797013732559644
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.008779005611753248,
+        "finite": true,
+        "residual_qvel_max": 0.3268744297797198,
+        "resting_bbox_z_m": [
+          -0.003922259333639712,
+          0.021453497136971755
+        ],
+        "settled_quaternion_wxyz": [
+          -0.7045368241520567,
+          -0.07629401495513699,
+          -0.7009000016790794,
+          0.08090904981537106
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.00834666291732711,
+        "finite": true,
+        "residual_qvel_max": 0.37886274921720375,
+        "resting_bbox_z_m": [
+          -0.0023504793452418064,
+          0.018100376297226606
+        ],
+        "settled_quaternion_wxyz": [
+          0.0662491377136222,
+          -0.9067622667285188,
+          -0.17116144606032418,
+          -0.37960111007754016
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.008743478293011558,
+        "finite": true,
+        "residual_qvel_max": 0.17233390992251882,
+        "resting_bbox_z_m": [
+          -0.004307606231230863,
+          0.02165616920062728
+        ],
+        "settled_quaternion_wxyz": [
+          -0.49916409783403354,
+          0.0024228295859544968,
+          -0.0040477258019432005,
+          0.8664946331317726
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.012153678256745196,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 0,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.012310331159569445,
+        0.10045678577265328,
+        0.01239042490071723
+      ],
+      "min": [
+        -0.012531275932130364,
+        -0.10037882963745146,
+        -0.013573407857835708
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.999988731033229,
+      -0.004713640756771287,
+      -0.000565146239356288,
+      -2.6639263670635415e-06
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/6e8ed886bab343549b0b175f7e40ff33/6e8ed886bab343549b0b175f7e40ff33.xml",
+    "package_index": {
+      "offset": 1572639232,
+      "path": "objaverse_6e8ed886bab343549b0b175f7e40ff33.tar.zst",
+      "shard_id": 29,
+      "size": 125388
+    },
+    "package_path": "objaverse_6e8ed886bab343549b0b175f7e40ff33.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/6e8ed886bab343549b0b175f7e40ff33"
+  }
+}

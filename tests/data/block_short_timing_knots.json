@@ -1,0 +1,14 @@
+{
+  "definition": "Normalized spline knots from the recorded R3 bridge first-release correction; planning-only reproduction",
+  "knots": [
+    0.0,
+    0.049267531800338354,
+    0.09853506360067671,
+    0.32425660800098755,
+    0.5499781524012984,
+    0.7749890762006493,
+    1.0
+  ],
+  "original_minimum_spacing": 2.937586365603373e-06,
+  "source_sha256": "4c7a38627e3595384470143a97732f359bdaf43f3619dc9a63de49291cba8f6c"
+}

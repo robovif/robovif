@@ -1,0 +1,40 @@
+{
+  "asset_id": "8c395abf85934356980e718fc1094736",
+  "bbox_m": {
+    "max": [
+      0.5115584892626027,
+      0.45048696710299097,
+      0.49062970917405235
+    ],
+    "min": [
+      -0.49239674763432517,
+      -0.5629227216687173,
+      -0.5093702908243297
+    ]
+  },
+  "category": "potted_plant",
+  "description": "A potted plant with large, cut-out green leaves in a brown ceramic pot, perfect for indoor decoration.",
+  "dimensions_m": [
+    1.0039552368969278,
+    1.0134096887717083,
+    0.9999999999983821
+  ],
+  "files": {
+    "8c395abf85934356980e718fc1094736_visual.mtl": "e39dd88ec5f7aa90fb0e4ef14aff063d1c13a690cd637e599a49eedd8fa5b8b8",
+    "8c395abf85934356980e718fc1094736_visual.obj": "d1fdf5ee38d1e99c2d6765a8c2cd48307023fb092550eadf6c5cbb4ffbef5027",
+    "8c395abf85934356980e718fc1094736_visual_0.png": "2db3e5995d712ba44eb5ff8a87478a7c5befac2289074ae22dc6b58486f6f020",
+    "model.xml": "17410bf1271eaf1bc2eab931d0eaa8a202e6bb121d347f953a45dc6175db8cba"
+  },
+  "license": {
+    "attribution": "Model by BarracudaByte (barracudabyte), licensed under CC-BY-4.0.",
+    "creator": "BarracudaByte",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/8c395abf85934356980e718fc1094736"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 0.9999999999983821,
+  "scale": 1.336728054242166,
+  "schema_version": 1,
+  "source_package_sha256": "ce32970a4dfc4ba0eeba0b8f9d1f56ea514953cd425c480b4ca35542b393b3f8"
+}

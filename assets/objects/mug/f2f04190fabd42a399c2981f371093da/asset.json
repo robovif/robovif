@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "f2f04190fabd42a399c2981f371093da",
+  "category": "mug",
+  "description": "A white ceramic mug with a bold orange and blue logo, featuring a smooth finish and a sturdy handle.",
+  "display_name": "mug",
+  "hashes": {
+    "content_sha256": "4118a741d49615bf318a3242843c75c285bd1f4b9248e23d552f6cdef2bb790b",
+    "package_sha256": "b6e70830a9073f6139d7112fc88de951426ab2937c93522905d2ef5af4ec5e28"
+  },
+  "license": {
+    "attribution": "Model by ScreamingHomie, licensed under CC-BY-4.0.",
+    "creator": "ScreamingHomie",
+    "creator_profile_url": "https://sketchfab.com/ScreamingHomie",
+    "creator_username": "ScreamingHomie",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/f2f04190fabd42a399c2981f371093da",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.035741435520144235,
+        "finite": true,
+        "residual_qvel_max": 0.007350874685787032,
+        "resting_bbox_z_m": [
+          -0.026554939245566032,
+          0.08952543134078533
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999532340500376,
+          0.009668163307758673,
+          -7.34678967731324e-06,
+          -0.00023722805540871643
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.05124709356373938,
+        "finite": true,
+        "residual_qvel_max": 0.00020381681400992503,
+        "resting_bbox_z_m": [
+          -0.0013226023776521656,
+          0.11294865432774157
+        ],
+        "settled_quaternion_wxyz": [
+          0.012903011657376477,
+          -0.012998548585929226,
+          -0.7070255601432327,
+          0.7069507814048843
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.03930635963674804,
+        "finite": true,
+        "residual_qvel_max": 5.282461020607977e-14,
+        "resting_bbox_z_m": [
+          -0.017680920138063744,
+          0.11006120202005815
+        ],
+        "settled_quaternion_wxyz": [
+          0.6430306322646852,
+          0.305447987861244,
+          -0.6400911259623868,
+          0.28895758018262857
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.03574147548227368,
+        "finite": true,
+        "residual_qvel_max": 0.008456647217931941,
+        "resting_bbox_z_m": [
+          -0.02655543337433816,
+          0.08952581133214671
+        ],
+        "settled_quaternion_wxyz": [
+          -0.9441735527699545,
+          -0.009129486848296274,
+          -0.003185253557245956,
+          -0.32930655760161387
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.035741512262237436,
+        "finite": true,
+        "residual_qvel_max": 0.013613521994848653,
+        "resting_bbox_z_m": [
+          -0.026556265963212637,
+          0.08952638113731601
+        ],
+        "settled_quaternion_wxyz": [
+          -0.8134132800573248,
+          -0.007861148837116905,
+          -0.005631066432959775,
+          -0.5816058194827259
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.050274911079198334,
+        "finite": true,
+        "residual_qvel_max": 0.0013581728291681494,
+        "resting_bbox_z_m": [
+          -0.01140193309519055,
+          0.10291453325387703
+        ],
+        "settled_quaternion_wxyz": [
+          0.22711371800448613,
+          0.22788531476117557,
+          -0.6693786759558448,
+          -0.6696415687410524
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.1284177339660313,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 1,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.06461889781776653,
+        0.05265384821252134,
+        0.06217962595032551
+      ],
+      "min": [
+        -0.06095658246091274,
+        -0.06392421824752875,
+        -0.05209164034953845
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.7070685205992765,
+      -0.707145036569808,
+      4.707311196996794e-05,
+      4.707820602352365e-05
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/f2f04190fabd42a399c2981f371093da/f2f04190fabd42a399c2981f371093da.xml",
+    "package_index": {
+      "offset": 1462329856,
+      "path": "objaverse_f2f04190fabd42a399c2981f371093da.tar.zst",
+      "shard_id": 65,
+      "size": 303410
+    },
+    "package_path": "objaverse_f2f04190fabd42a399c2981f371093da.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/f2f04190fabd42a399c2981f371093da"
+  }
+}

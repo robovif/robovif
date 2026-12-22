@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "98ee3f9eee6340e29d373b825730e829",
+  "category": "tin_can",
+  "description": "A round, vintage-style metal tin can with fish illustrations and Cyrillic text, featuring a dark, mottled pattern.",
+  "display_name": "tin can",
+  "hashes": {
+    "content_sha256": "f8d0bf4630788f29267c47c238ac2124aef184cd7e9c9ade6a4123eec6cfcfb9",
+    "package_sha256": "afe5df3bbf163b6fee4481cca5b8dceae254c915c38b75e1829efce8edc79595"
+  },
+  "license": {
+    "attribution": "Model by Gonya, licensed under CC-BY-4.0.",
+    "creator": "Gonya",
+    "creator_profile_url": "https://sketchfab.com/Gonya",
+    "creator_username": "Gonya",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/98ee3f9eee6340e29d373b825730e829",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.07571086740239258,
+        "finite": true,
+        "residual_qvel_max": 0.026485979334486605,
+        "resting_bbox_z_m": [
+          -0.00398969944998985,
+          0.15541239826165099
+        ],
+        "settled_quaternion_wxyz": [
+          0.9998396507485439,
+          0.0044564162532135946,
+          -0.0002165770861106724,
+          -0.017342613400889415
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.0147291299542554,
+        "finite": true,
+        "residual_qvel_max": 0.1426148163595739,
+        "resting_bbox_z_m": [
+          -0.0005228390078902412,
+          0.029934855848332352
+        ],
+        "settled_quaternion_wxyz": [
+          0.49988068033004457,
+          0.5011565248403911,
+          -0.4990802028429942,
+          -0.4998803798638944
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.014547933892325424,
+        "finite": true,
+        "residual_qvel_max": 0.3004937691141981,
+        "resting_bbox_z_m": [
+          -0.0008075871706526953,
+          0.029948959652387742
+        ],
+        "settled_quaternion_wxyz": [
+          -0.41315525288150884,
+          0.411687136256615,
+          -0.5755649814215225,
+          0.5731853025143674
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.014700262350520136,
+        "finite": true,
+        "residual_qvel_max": 0.021950494442327828,
+        "resting_bbox_z_m": [
+          -0.0005812473348160985,
+          0.029935654317656338
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6625457349071718,
+          -0.6617824974093045,
+          -0.2489339754013401,
+          -0.247202247501724
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.014614200748876012,
+        "finite": true,
+        "residual_qvel_max": 0.259397432703622,
+        "resting_bbox_z_m": [
+          -0.0008289678360077542,
+          0.030011472659697738
+        ],
+        "settled_quaternion_wxyz": [
+          -0.3572541683501538,
+          -0.3553825876568613,
+          -0.6116818909724625,
+          -0.6098507521050588
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.01447636120343827,
+        "finite": true,
+        "residual_qvel_max": 0.051449074795198196,
+        "resting_bbox_z_m": [
+          -0.0010898399460259871,
+          0.030087870929896406
+        ],
+        "settled_quaternion_wxyz": [
+          -0.7059850873728821,
+          0.708068398723,
+          -0.012018278331154715,
+          0.008930852305678548
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.27391253511375546,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 3,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.07958633265917571,
+        0.0795487768769968,
+        0.015264338753132475
+      ],
+      "min": [
+        -0.07958633265917572,
+        -0.07954877687699681,
+        -0.015262194665325874
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.7071597483374081,
+      0.7070525478144049,
+      0.0009447833456914805,
+      -0.0009446401230754635
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/98ee3f9eee6340e29d373b825730e829/98ee3f9eee6340e29d373b825730e829.xml",
+    "package_index": {
+      "offset": 508970496,
+      "path": "objaverse_98ee3f9eee6340e29d373b825730e829.tar.zst",
+      "shard_id": 41,
+      "size": 887876
+    },
+    "package_path": "objaverse_98ee3f9eee6340e29d373b825730e829.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/98ee3f9eee6340e29d373b825730e829"
+  }
+}

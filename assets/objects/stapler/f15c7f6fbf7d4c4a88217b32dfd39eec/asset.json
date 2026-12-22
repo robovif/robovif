@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "f15c7f6fbf7d4c4a88217b32dfd39eec",
+  "category": "stapler",
+  "description": "A classic gray stapler with a sleek, ergonomic design and sturdy metal construction.",
+  "display_name": "stapler",
+  "hashes": {
+    "content_sha256": "165ec57713bc9a1621e0d04cbb737c7a2c5ee30b53d19effa9d011a8ca44b06e",
+    "package_sha256": "a78276d5679de23a454efb6ba79d393d324be25fb4a3e657e9903a29c8046943"
+  },
+  "license": {
+    "attribution": "Model by viveleroi, licensed under CC-BY-4.0.",
+    "creator": "viveleroi",
+    "creator_profile_url": "https://sketchfab.com/viveleroi",
+    "creator_username": "viveleroi",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/f15c7f6fbf7d4c4a88217b32dfd39eec",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.024195614691549103,
+        "finite": true,
+        "residual_qvel_max": 3.860120411579388e-14,
+        "resting_bbox_z_m": [
+          -0.00991082008019339,
+          0.054330848930161775
+        ],
+        "settled_quaternion_wxyz": [
+          0.6744699290814299,
+          -0.7382907518893582,
+          -0.0017959799700638822,
+          -0.0037222164747788035
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.020070433418799008,
+        "finite": true,
+        "residual_qvel_max": 0.05461460504875411,
+        "resting_bbox_z_m": [
+          -0.0033504100972693053,
+          0.05462853164271278
+        ],
+        "settled_quaternion_wxyz": [
+          -0.3748603383783707,
+          -0.37512214390279147,
+          -0.5991415234644559,
+          -0.5998270906897392
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.016212492228699613,
+        "finite": true,
+        "residual_qvel_max": 4.573679643313442e-14,
+        "resting_bbox_z_m": [
+          -0.001994187702811734,
+          0.036794575711539365
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6657012118628706,
+          0.27564569412432083,
+          0.6510314034865381,
+          0.23878747770638073
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.015531267058051546,
+        "finite": true,
+        "residual_qvel_max": 4.0235653641467825e-14,
+        "resting_bbox_z_m": [
+          -0.006299683340529872,
+          0.03354546945994122
+        ],
+        "settled_quaternion_wxyz": [
+          0.7037085751885432,
+          -0.09050767487999016,
+          0.702102753760071,
+          0.06045101451964127
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.015531267058051532,
+        "finite": true,
+        "residual_qvel_max": 3.768418136271314e-14,
+        "resting_bbox_z_m": [
+          -0.006299683340529546,
+          0.03354546945994082
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6100096169153137,
+          -0.3305251269104851,
+          -0.6260136232786486,
+          0.3560173467981251
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.01621249222869963,
+        "finite": true,
+        "residual_qvel_max": 3.006316483119107e-14,
+        "resting_bbox_z_m": [
+          -0.001994187702811661,
+          0.03679457571153957
+        ],
+        "settled_quaternion_wxyz": [
+          0.5809637922797328,
+          0.36996361872843686,
+          -0.6024527847327861,
+          0.403309601974739
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.07701895680336789,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 2,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.030902640750892225,
+        0.0881968092220708,
+        0.020886931797249004
+      ],
+      "min": [
+        -0.029584049472272514,
+        -0.0858879317914926,
+        -0.017901831617102112
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.5154531431232637,
+      -0.5121993218788656,
+      -0.4873133403486514,
+      -0.4842371528800925
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/f15c7f6fbf7d4c4a88217b32dfd39eec/f15c7f6fbf7d4c4a88217b32dfd39eec.xml",
+    "package_index": {
+      "offset": 580739584,
+      "path": "objaverse_f15c7f6fbf7d4c4a88217b32dfd39eec.tar.zst",
+      "shard_id": 65,
+      "size": 163482
+    },
+    "package_path": "objaverse_f15c7f6fbf7d4c4a88217b32dfd39eec.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/f15c7f6fbf7d4c4a88217b32dfd39eec"
+  }
+}

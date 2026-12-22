@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "ef137b1e3e9b43d2a6054c65e6d3f8e5",
+  "category": "flashlight",
+  "description": "A sleek black flashlight with a conical head and a red side switch, designed for indoor use.",
+  "display_name": "flashlight",
+  "hashes": {
+    "content_sha256": "6484a5a5403b60920d6b6e77f024688f11e9b6398e4b2fc395f15b15f5836d6f",
+    "package_sha256": "b3897aa7887add08a209c30229c220dd18ed9d81aaa938ade741bb283ed7f6ea"
+  },
+  "license": {
+    "attribution": "Model by hmtr2005, licensed under CC-BY-4.0.",
+    "creator": "hmtr2005",
+    "creator_profile_url": "https://sketchfab.com/hmtr2005",
+    "creator_username": "hmtr2005",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/ef137b1e3e9b43d2a6054c65e6d3f8e5",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.029237737413781377,
+        "finite": true,
+        "residual_qvel_max": 0.0021230180551153523,
+        "resting_bbox_z_m": [
+          -0.021464385908588592,
+          0.08826279094316383
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6805661215716011,
+          0.11681219400899084,
+          -0.6986617659557707,
+          -0.18723355012218493
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.028792784899870416,
+        "finite": true,
+        "residual_qvel_max": 1.0406939505949666,
+        "resting_bbox_z_m": [
+          -0.02823990190875051,
+          0.08659092149548002
+        ],
+        "settled_quaternion_wxyz": [
+          -0.0735578343228624,
+          0.5608418975043478,
+          -0.8170839658619083,
+          -0.1114423785856571
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.02830428435939642,
+        "finite": true,
+        "residual_qvel_max": 1.915462881758581,
+        "resting_bbox_z_m": [
+          -0.019667379303380382,
+          0.08814490212595269
+        ],
+        "settled_quaternion_wxyz": [
+          0.03615712129296155,
+          0.7693029651220117,
+          0.6372668500694726,
+          0.027505858227289633
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.02914489842923567,
+        "finite": true,
+        "residual_qvel_max": 1.4418280095176648,
+        "resting_bbox_z_m": [
+          -0.03572347234337225,
+          0.09034382053009324
+        ],
+        "settled_quaternion_wxyz": [
+          0.15998146086190024,
+          0.8797522005726345,
+          0.2431508696214115,
+          -0.37592506217389976
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.02981439845955801,
+        "finite": true,
+        "residual_qvel_max": 0.2918453395153346,
+        "resting_bbox_z_m": [
+          -0.0355717427852371,
+          0.09000181828099336
+        ],
+        "settled_quaternion_wxyz": [
+          0.021738297426212177,
+          -0.3715031011027801,
+          -0.060257048853026234,
+          -0.9262191859163533
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.077263528494268,
+        "finite": true,
+        "residual_qvel_max": 0.025016588442217606,
+        "resting_bbox_z_m": [
+          -0.00042386588837645817,
+          0.2006229606517911
+        ],
+        "settled_quaternion_wxyz": [
+          0.06725755463109147,
+          -0.06574083923957427,
+          -0.7039449592243229,
+          0.704000041039621
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.14670856297560064,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 5,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.052978372236414904,
+        0.052498769124928714,
+        0.10090138636197
+      ],
+      "min": [
+        -0.051507329766914085,
+        -0.052105419635728394,
+        -0.10014265216710268
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.707205112029839,
+      -0.7070076359470594,
+      -0.0007525116661233346,
+      -0.0007523015388864326
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/ef137b1e3e9b43d2a6054c65e6d3f8e5/ef137b1e3e9b43d2a6054c65e6d3f8e5.xml",
+    "package_index": {
+      "offset": 1451485184,
+      "path": "objaverse_ef137b1e3e9b43d2a6054c65e6d3f8e5.tar.zst",
+      "shard_id": 64,
+      "size": 103823
+    },
+    "package_path": "objaverse_ef137b1e3e9b43d2a6054c65e6d3f8e5.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/ef137b1e3e9b43d2a6054c65e6d3f8e5"
+  }
+}

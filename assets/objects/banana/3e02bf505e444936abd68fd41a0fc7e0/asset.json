@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "3e02bf505e444936abd68fd41a0fc7e0",
+  "category": "banana",
+  "description": "A realistic, ripe banana with a smooth, curved shape and vibrant yellow skin with green and brown hues.",
+  "display_name": "banana",
+  "hashes": {
+    "content_sha256": "ab9580ade951a66fafecc7bee7e3937de07ccb543899ad97365a8b86ca1799fb",
+    "package_sha256": "c68cef266d650ea7c1df02816f703e688eda479a3fd3e1793401e4e4420d136b"
+  },
+  "license": {
+    "attribution": "Model by Athan (krgamesent), licensed under CC-BY-4.0.",
+    "creator": "Athan",
+    "creator_profile_url": "https://sketchfab.com/krgamesent",
+    "creator_username": "krgamesent",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/3e02bf505e444936abd68fd41a0fc7e0",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.00582234446614059,
+        "finite": true,
+        "residual_qvel_max": 5.996188443863491e-16,
+        "resting_bbox_z_m": [
+          -0.0005361745077377706,
+          0.012146602245802919
+        ],
+        "settled_quaternion_wxyz": [
+          0.9998438021777329,
+          -0.016548016103339613,
+          -0.006207599296808451,
+          1.0990427676872393e-05
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.005801287117653639,
+        "finite": true,
+        "residual_qvel_max": 3.3187518414228875e-16,
+        "resting_bbox_z_m": [
+          -0.0004915823746186885,
+          0.01209037898793766
+        ],
+        "settled_quaternion_wxyz": [
+          -0.013837463061308357,
+          0.7061914881841482,
+          0.7078582731459051,
+          -0.006226698257041406
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.005822344466140586,
+        "finite": true,
+        "residual_qvel_max": 1.1211109635045406e-15,
+        "resting_bbox_z_m": [
+          -0.0005361745077377914,
+          0.012146602245802919
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6056857879283024,
+          0.014963324507679468,
+          -0.009405851671381025,
+          0.7955076084964152
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.0058223444661405915,
+        "finite": true,
+        "residual_qvel_max": 5.609699653945091e-16,
+        "resting_bbox_z_m": [
+          -0.0005361745077377723,
+          0.012146602245802923
+        ],
+        "settled_quaternion_wxyz": [
+          0.7144910988209664,
+          -0.007483028097257916,
+          -0.01601172746713397,
+          0.6994212597423843
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.005822344466140584,
+        "finite": true,
+        "residual_qvel_max": 9.692680124724384e-16,
+        "resting_bbox_z_m": [
+          -0.0005361745077377723,
+          0.01214660224580291
+        ],
+        "settled_quaternion_wxyz": [
+          -0.9657650677175527,
+          0.014377231646526012,
+          0.010279413221008999,
+          -0.25881549963347494
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.005822344466140584,
+        "finite": true,
+        "residual_qvel_max": 5.22288732957343e-16,
+        "resting_bbox_z_m": [
+          -0.0005361745077377775,
+          0.012146602245802907
+        ],
+        "settled_quaternion_wxyz": [
+          -0.45176897487365275,
+          0.013014711225050107,
+          -0.011957776453617504,
+          0.8919598770211712
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.003469775509232171,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 1,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.03976012101908973,
+        0.022137365499495985,
+        0.006470736760151425
+      ],
+      "min": [
+        -0.03792426990728441,
+        -0.01675304894461413,
+        -0.006111224602404901
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.014181564437570992,
+      -0.9998848668646229,
+      -7.65503642205511e-05,
+      -0.005397257197904979
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/3e02bf505e444936abd68fd41a0fc7e0/3e02bf505e444936abd68fd41a0fc7e0.xml",
+    "package_index": {
+      "offset": 1392997376,
+      "path": "objaverse_3e02bf505e444936abd68fd41a0fc7e0.tar.zst",
+      "shard_id": 16,
+      "size": 368501
+    },
+    "package_path": "objaverse_3e02bf505e444936abd68fd41a0fc7e0.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/3e02bf505e444936abd68fd41a0fc7e0"
+  }
+}

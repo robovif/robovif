@@ -1,0 +1,40 @@
+{
+  "asset_id": "416b39ac316f46b0929b8cdc67bdbde6",
+  "bbox_m": {
+    "max": [
+      0.34999999999999704,
+      0.012785074270159243,
+      0.19325278025643994
+    ],
+    "min": [
+      -0.34999999999999704,
+      -0.012785064343828324,
+      -0.1932533560352912
+    ]
+  },
+  "category": "wall_art",
+  "description": "A rectangular framed painting with a black and gold frame, featuring a cloaked figure and fruits against a purple backdrop.",
+  "dimensions_m": [
+    0.6999999999999941,
+    0.02557013861398757,
+    0.38650613629173114
+  ],
+  "files": {
+    "416b39ac316f46b0929b8cdc67bdbde6_visual.mtl": "f9e23c3da9a3e5a2259273d819479c729f82a3398ce6b6f0dd437541f9d5a292",
+    "416b39ac316f46b0929b8cdc67bdbde6_visual.obj": "f654a2502ec316afed1ff9d332daf3bc110f29bf8c7f75183e5626b8a577863c",
+    "416b39ac316f46b0929b8cdc67bdbde6_visual_0.png": "73d0221a6966e736f3ce0b2d473c1286b5ea7ab3c46ca08a8e73121bc510065c",
+    "model.xml": "053a13197e36f13152c7d8ed86a6167e31188e6f74c37ec288619e9b6c99eda2"
+  },
+  "license": {
+    "attribution": "Model by pityblithe, licensed under CC-BY-4.0.",
+    "creator": "pityblithe",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/416b39ac316f46b0929b8cdc67bdbde6"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.6999999999999941,
+  "scale": 1.2883514296700112,
+  "schema_version": 1,
+  "source_package_sha256": "37ba4b292e74b6d3806335e3945b5f192af2dc68db3714562d6c92a6fa11f182"
+}

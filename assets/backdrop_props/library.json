@@ -1,0 +1,16 @@
+{
+  "count": 39,
+  "counts": {
+    "armchair": 3,
+    "bookshelf": 3,
+    "cabinet": 4,
+    "floor_lamp": 3,
+    "potted_plant": 5,
+    "rug": 2,
+    "side_table": 4,
+    "sofa": 5,
+    "tv_stand": 5,
+    "wall_art": 5
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "a3510bc6e8ea4d5fb3fe14eafa262a96",
+  "category": "book",
+  "description": "A pixelated, blocky book with a brown cover and bright yellow accents, featuring a checkered pattern and a light blue interior.",
+  "display_name": "book",
+  "hashes": {
+    "content_sha256": "8e88873e97d8c14b4ec1ba84d01b9fd12d998a84f3f59247c3e06b8be5c6af68",
+    "package_sha256": "86fde5f910516167f22455d7747282bcdffc2a9bcf0a018f14adcc73a52679f9"
+  },
+  "license": {
+    "attribution": "Model by mamickabee, licensed under CC-BY-4.0.",
+    "creator": "mamickabee",
+    "creator_profile_url": "https://sketchfab.com/mamickabee",
+    "creator_username": "mamickabee",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/a3510bc6e8ea4d5fb3fe14eafa262a96",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.034282012541069884,
+        "finite": true,
+        "residual_qvel_max": 8.674494803284586e-16,
+        "resting_bbox_z_m": [
+          -0.003927703748438434,
+          0.07277316673113818
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999394192740365,
+          0.0001290915326558066,
+          0.01100641090831542,
+          -6.0164642668639775e-06
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.03428201254106986,
+        "finite": true,
+        "residual_qvel_max": 2.021967063528538e-15,
+        "resting_bbox_z_m": [
+          -0.003927703748438427,
+          0.07277316673113815
+        ],
+        "settled_quaternion_wxyz": [
+          0.2552344199638271,
+          0.010674759310515935,
+          0.002684633935761309,
+          -0.9668165457417573
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.033442496786578076,
+        "finite": true,
+        "residual_qvel_max": 0.016474388204526284,
+        "resting_bbox_z_m": [
+          -0.009115367900976348,
+          0.07394796079900845
+        ],
+        "settled_quaternion_wxyz": [
+          0.029630201320294848,
+          0.43536003268144013,
+          0.8996536591542282,
+          -0.014387031790528327
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.034282012541069835,
+        "finite": true,
+        "residual_qvel_max": 1.120987950035746e-15,
+        "resting_bbox_z_m": [
+          -0.003927703748438455,
+          0.07277316673113811
+        ],
+        "settled_quaternion_wxyz": [
+          0.9041229882996225,
+          -0.004584797131749257,
+          0.010006866690787465,
+          0.42713050029523136
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.07723272993594736,
+        "finite": true,
+        "residual_qvel_max": 0.008714638676747311,
+        "resting_bbox_z_m": [
+          -0.004037802225657125,
+          0.1696429663048128
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6173436294102559,
+          -0.3426539652380273,
+          0.6207706495937485,
+          -0.3407622395985009
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.03428201254106984,
+        "finite": true,
+        "residual_qvel_max": 1.0401073519092867e-15,
+        "resting_bbox_z_m": [
+          -0.003927703748438434,
+          0.0727731667311381
+        ],
+        "settled_quaternion_wxyz": [
+          0.2653626677988104,
+          0.010646009039899082,
+          0.0027964687069364095,
+          -0.9640858347642041
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 1.307813173894933,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 3,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.08711447484868179,
+        0.12713563274924022,
+        0.038202587514804535
+      ],
+      "min": [
+        -0.08721093705139021,
+        -0.12734549242867244,
+        -0.03849828296477199
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.9999394192911268,
+      0.0001290409430189541,
+      0.01100641150155275,
+      -1.4203637662135724e-06
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/a3510bc6e8ea4d5fb3fe14eafa262a96/a3510bc6e8ea4d5fb3fe14eafa262a96.xml",
+    "package_index": {
+      "offset": 218977280,
+      "path": "objaverse_a3510bc6e8ea4d5fb3fe14eafa262a96.tar.zst",
+      "shard_id": 44,
+      "size": 322002
+    },
+    "package_path": "objaverse_a3510bc6e8ea4d5fb3fe14eafa262a96.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/a3510bc6e8ea4d5fb3fe14eafa262a96"
+  }
+}

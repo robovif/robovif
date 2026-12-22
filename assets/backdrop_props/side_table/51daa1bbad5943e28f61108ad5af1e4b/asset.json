@@ -1,0 +1,40 @@
+{
+  "asset_id": "51daa1bbad5943e28f61108ad5af1e4b",
+  "bbox_m": {
+    "max": [
+      0.2478836201219361,
+      0.25982691541892006,
+      0.3032256995167203
+    ],
+    "min": [
+      -0.25533951985983366,
+      -0.23197036286197437,
+      -0.2967743004830819
+    ]
+  },
+  "category": "side_table",
+  "description": "A minimalist wooden side table with a single drawer and slender legs, featuring a light natural finish.",
+  "dimensions_m": [
+    0.5032231399817697,
+    0.4917972782808944,
+    0.5999999999998022
+  ],
+  "files": {
+    "51daa1bbad5943e28f61108ad5af1e4b_visual.mtl": "6852f43daa9dc2b5de65402ee23acc9ef1215ac9c927a7b6b7f78e34397fbc4a",
+    "51daa1bbad5943e28f61108ad5af1e4b_visual.obj": "e06d7227b1d774333a637549db136e2152818b76d1e00a359f5da3661a37751e",
+    "51daa1bbad5943e28f61108ad5af1e4b_visual_0.png": "cc291c12065cf767560d7b92a51c90bc3aab4ae2173e5a4f81b3042fb3d5d4af",
+    "model.xml": "010aeb8a6e7756221b032a22861ec04f4c04b911874d9ff5237297a228597f67"
+  },
+  "license": {
+    "attribution": "Model by bharathsrk13, licensed under CC-BY-4.0.",
+    "creator": "bharathsrk13",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/51daa1bbad5943e28f61108ad5af1e4b"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.5999999999998022,
+  "scale": 0.7599879943012501,
+  "schema_version": 1,
+  "source_package_sha256": "49149aba35c919c728b67339fee71a6b2453bcf4c76b5ee8d95ddf469b7299e5"
+}

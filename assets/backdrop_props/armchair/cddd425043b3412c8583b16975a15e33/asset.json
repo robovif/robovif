@@ -1,0 +1,40 @@
+{
+  "asset_id": "cddd425043b3412c8583b16975a15e33",
+  "bbox_m": {
+    "max": [
+      0.43560282944648093,
+      0.46725868312185637,
+      0.41392167208886055
+    ],
+    "min": [
+      -0.43560459497287185,
+      -0.4327413168781115,
+      -0.43324356612719167
+    ]
+  },
+  "category": "armchair",
+  "description": "A plush, oversized armchair with a rounded back and deep, cushioned seat, upholstered in a rich, mottled red fabric.",
+  "dimensions_m": [
+    0.8712074244193528,
+    0.8999999999999679,
+    0.8471652382160522
+  ],
+  "files": {
+    "cddd425043b3412c8583b16975a15e33_visual.mtl": "ca9c7e54dd9c31b519935277d1a266354705b68ff48140c992118717fe2d925c",
+    "cddd425043b3412c8583b16975a15e33_visual.obj": "d3562fe73bd8011a796b81289bda243d4ed2f1c901e6d269563e5fcbad57d40b",
+    "cddd425043b3412c8583b16975a15e33_visual_0.png": "0c368b2974d709d2deda0271e185a02623052d6e9ca6999ef711769c889d2b48",
+    "model.xml": "393bd9ab5b7151c9951cbba886b9c2b12ffe4c778dc216f151a501345176f297"
+  },
+  "license": {
+    "attribution": "Model by EmpDevTeam, licensed under CC-BY-4.0.",
+    "creator": "EmpDevTeam",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/cddd425043b3412c8583b16975a15e33"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.8999999999999679,
+  "scale": 0.572785819323021,
+  "schema_version": 1,
+  "source_package_sha256": "e3164fd2b2a9510a77d5cb111e4afe92f9f15ee41fde011aeccad19cba29f424"
+}

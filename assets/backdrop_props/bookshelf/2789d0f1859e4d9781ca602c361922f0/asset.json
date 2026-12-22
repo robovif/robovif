@@ -1,0 +1,40 @@
+{
+  "asset_id": "2789d0f1859e4d9781ca602c361922f0",
+  "bbox_m": {
+    "max": [
+      0.4459985967004964,
+      0.20720705732119332,
+      0.8999804567626365
+    ],
+    "min": [
+      -0.4459985967004964,
+      -0.20464357294902435,
+      -0.9000195432377036
+    ]
+  },
+  "category": "bookshelf",
+  "description": "A tall, dark brown wooden bookshelf with five open shelves and a contrasting light back panel, offering a sleek and modern design.",
+  "dimensions_m": [
+    0.8919971934009928,
+    0.4118506302702177,
+    1.80000000000034
+  ],
+  "files": {
+    "2789d0f1859e4d9781ca602c361922f0_visual.mtl": "9f7eaef4de4103cf659c55041106b02937921dd65c366580e1f374eeb2ef273d",
+    "2789d0f1859e4d9781ca602c361922f0_visual.obj": "de8ba4a66699240029e48de64da3265547e223fdf8b809ecaf78ca832f5dd683",
+    "2789d0f1859e4d9781ca602c361922f0_visual_0.png": "15437f5c26652f8fa2b1d491be93e5d3385f12bedc7f3d5c6fd02ad331c771ed",
+    "model.xml": "923053a8bc6f7099cbac67cee59a4afdb0181da5477c9cbfa88c16bc30d7e879"
+  },
+  "license": {
+    "attribution": "Model by ООО Центр мебели \"Интерлиния\" (Interline_furniture), licensed under CC-BY-4.0.",
+    "creator": "ООО Центр мебели \"Интерлиния\"",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/2789d0f1859e4d9781ca602c361922f0"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 1.80000000000034,
+  "scale": 0.9985281916968114,
+  "schema_version": 1,
+  "source_package_sha256": "3484ea5d31d7745ba1fa88a59e0ed0ef007dbc72c7d055b3ebe8095898f09a6c"
+}

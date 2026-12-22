@@ -1,0 +1,40 @@
+{
+  "asset_id": "4d361e54cb984d22870098140cab2c1f",
+  "bbox_m": {
+    "max": [
+      0.31658456730488793,
+      0.1927938365632087,
+      0.6001087405479875
+    ],
+    "min": [
+      -0.31658456730488793,
+      -0.15819831288753697,
+      -0.5998912594517255
+    ]
+  },
+  "category": "cabinet",
+  "description": "A tall, minimalist wooden cabinet with four handle-less drawers and a light natural finish.",
+  "dimensions_m": [
+    0.6331691346097759,
+    0.35099214945074564,
+    1.1999999999997129
+  ],
+  "files": {
+    "4d361e54cb984d22870098140cab2c1f_visual.mtl": "8cccedc62d0f7acf8fb6a04b0120094276168b4d2fceebe2869a0c6b73005bbf",
+    "4d361e54cb984d22870098140cab2c1f_visual.obj": "f8fdf202e4ca04d14f48798e946b83ecfc40960fbade71d2a637bc1bc746898f",
+    "4d361e54cb984d22870098140cab2c1f_visual_0.png": "c912fbcf17a89d5257f42e36c45d3529c2a8bee82577241b8ec65969d8fa3e29",
+    "model.xml": "7e03c06882f9af0a6c9522327634ea4a9582f3cba06fcd7eddba7851066799fa"
+  },
+  "license": {
+    "attribution": "Model by classe-saga, licensed under CC-BY-4.0.",
+    "creator": "classe-saga",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/4d361e54cb984d22870098140cab2c1f"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.1999999999997129,
+  "scale": 0.7862427214761879,
+  "schema_version": 1,
+  "source_package_sha256": "878b97646cdbc8bb4fa7734b3212dfd514d3bdbe570060f7a9abca74872ca4ae"
+}

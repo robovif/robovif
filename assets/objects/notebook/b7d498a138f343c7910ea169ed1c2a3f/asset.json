@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "b7d498a138f343c7910ea169ed1c2a3f",
+  "category": "notebook",
+  "description": "A spiral-bound notebook with a vibrant green flame design on the front cover and a solid black back cover, bound with a black metal spiral.",
+  "display_name": "notebook",
+  "hashes": {
+    "content_sha256": "88b1df63b359ee15efeebb4a8ed3d9c9fafd34f99dafc27ebd4a123e08d9f934",
+    "package_sha256": "73e9d9aeb929450a1d4233c3a38fbe96eaf72a1f3551862459a2848dfb58e3f2"
+  },
+  "license": {
+    "attribution": "Model by Adolfo Solar (AdolfoSolar), licensed under CC-BY-4.0.",
+    "creator": "Adolfo Solar",
+    "creator_profile_url": "https://sketchfab.com/AdolfoSolar",
+    "creator_username": "AdolfoSolar",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/b7d498a138f343c7910ea169ed1c2a3f",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.0008163574926000578,
+        "finite": true,
+        "residual_qvel_max": 0.22872481910304,
+        "resting_bbox_z_m": [
+          -0.016015442237646296,
+          0.017389219179008864
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999312915399935,
+          0.011716940049419358,
+          -5.36994679280665e-05,
+          -0.00035018767255687674
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.0125380200976136,
+        "finite": true,
+        "residual_qvel_max": 0.027420346848547276,
+        "resting_bbox_z_m": [
+          -0.004109928564071889,
+          0.02893681211309856
+        ],
+        "settled_quaternion_wxyz": [
+          -0.44713129105288085,
+          -0.0047586391827150265,
+          0.010130643689837838,
+          0.8943983083464216
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.0007659643373821328,
+        "finite": true,
+        "residual_qvel_max": 0.4324516284550536,
+        "resting_bbox_z_m": [
+          -0.01597970208145012,
+          0.017248666551416016
+        ],
+        "settled_quaternion_wxyz": [
+          -0.25164437279875684,
+          -0.00230576768976131,
+          0.011508708948193915,
+          0.9677485947767768
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.01251492546993018,
+        "finite": true,
+        "residual_qvel_max": 0.007867965045460014,
+        "resting_bbox_z_m": [
+          -0.004403163194914057,
+          0.029237768362762734
+        ],
+        "settled_quaternion_wxyz": [
+          -0.0067497583836520336,
+          -0.6925993582201312,
+          -0.7212559299208342,
+          -0.007103049264659335
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.0007656980338749818,
+        "finite": true,
+        "residual_qvel_max": 0.46068078275485036,
+        "resting_bbox_z_m": [
+          -0.016046739782046314,
+          0.017318732616453454
+        ],
+        "settled_quaternion_wxyz": [
+          0.40548096310550485,
+          0.005131132571699331,
+          0.010544156828336025,
+          0.9140282713320981
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.0008340093720682992,
+        "finite": true,
+        "residual_qvel_max": 0.11757535058429625,
+        "resting_bbox_z_m": [
+          -0.01599540282756851,
+          0.017404445272718977
+        ],
+        "settled_quaternion_wxyz": [
+          -0.9385984593315008,
+          -0.01090125665408707,
+          -0.004304654623650181,
+          -0.3448123615714295
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.35823510586207064,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 3,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.07552379352448473,
+        0.1010898474341127,
+        0.016606757567408453
+      ],
+      "min": [
+        -0.07647517930042146,
+        -0.10415375026928275,
+        -0.01703443481174456
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.009798465152153933,
+      0.9999519925739704,
+      -5.023095213108067e-07,
+      5.126164144425661e-05
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/b7d498a138f343c7910ea169ed1c2a3f/b7d498a138f343c7910ea169ed1c2a3f.xml",
+    "package_index": {
+      "offset": 1644259840,
+      "path": "objaverse_b7d498a138f343c7910ea169ed1c2a3f.tar.zst",
+      "shard_id": 49,
+      "size": 544487
+    },
+    "package_path": "objaverse_b7d498a138f343c7910ea169ed1c2a3f.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/b7d498a138f343c7910ea169ed1c2a3f"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "asset_id": "f8721276526241999a86553d6961868b",
+  "bbox_m": {
+    "max": [
+      0.19216799736023,
+      0.19216799736023,
+      0.7500000000000038
+    ],
+    "min": [
+      -0.19216799736023,
+      -0.19216799736023,
+      -0.7500000000000004
+    ]
+  },
+  "category": "floor_lamp",
+  "description": "A tall, slender floor lamp with a round base and segmented pole, featuring a light-colored fixture at the top.",
+  "dimensions_m": [
+    0.38433599472046,
+    0.38433599472046,
+    1.5000000000000042
+  ],
+  "files": {
+    "f8721276526241999a86553d6961868b_visual.mtl": "d6f86467da19d0d26209c3f2d3e6b50f3115fc9a40efc20e15be0d9f2d7c8389",
+    "f8721276526241999a86553d6961868b_visual.obj": "ded7f6c30d906160a7e3a5f128c26bfd94aa9f89dc7a14c14feec30aef3ce773",
+    "f8721276526241999a86553d6961868b_visual_0.png": "b3374d812ce0bd226e60da401adc72a23122414afd9055fd886f36292c2d2f7b",
+    "model.xml": "2b13df98333c4f1e379ea3a2ed88c50a89e08444cc81c7385b3cdb9aea040be9"
+  },
+  "license": {
+    "attribution": "Model by inovade, licensed under CC-BY-4.0.",
+    "creator": "inovade",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/f8721276526241999a86553d6961868b"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 1.5000000000000042,
+  "scale": 0.9999999999999972,
+  "schema_version": 1,
+  "source_package_sha256": "640df9d69142d3c9a2746e3db5848ba0b7ddaaca51292653d9ebd5919d8df02e"
+}

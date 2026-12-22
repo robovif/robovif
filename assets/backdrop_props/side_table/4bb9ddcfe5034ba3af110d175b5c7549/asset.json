@@ -1,0 +1,40 @@
+{
+  "asset_id": "4bb9ddcfe5034ba3af110d175b5c7549",
+  "bbox_m": {
+    "max": [
+      0.2999999999998489,
+      0.1498722596561266,
+      0.10508960197957656
+    ],
+    "min": [
+      -0.2999999999998489,
+      -0.1498722596561266,
+      -0.10508960197957692
+    ]
+  },
+  "category": "side_table",
+  "description": "A rectangular wooden coffee table with a smooth surface and an open shelf beneath, featuring woven rattan side panels.",
+  "dimensions_m": [
+    0.5999999999996978,
+    0.2997445193122532,
+    0.2101792039591535
+  ],
+  "files": {
+    "4bb9ddcfe5034ba3af110d175b5c7549_visual.mtl": "1f75f9ff7a30d714c465949ff03116678cf4608dc6d2dcfe01643420b27826ea",
+    "4bb9ddcfe5034ba3af110d175b5c7549_visual.obj": "87b20b77eaadddb4e266e6c4d599f9160aab05166ac78a8b914fb5f20aadee00",
+    "4bb9ddcfe5034ba3af110d175b5c7549_visual_0.png": "ade862957757ec0e052d1b8519e873d42c90cee9fb28f3f3021c1966ed17c1bb",
+    "model.xml": "e01d0ac8923771da91fa50a47e85a7ac530784acd9d56376481de2e83ca13e14"
+  },
+  "license": {
+    "attribution": "Model by classe-saga, licensed under CC-BY-4.0.",
+    "creator": "classe-saga",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/4bb9ddcfe5034ba3af110d175b5c7549"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.5999999999996978,
+  "scale": 0.46706491006023526,
+  "schema_version": 1,
+  "source_package_sha256": "56173942f34a456caec763ff66682516e6edc25a36cfef1c58af1323a2aadf88"
+}

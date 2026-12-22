@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mujoco model="b02c7301b23d40fb926f7c3c6b32cb9f">
+  <compiler angle="radian" />
+  <default>
+    <default class="/">
+      <default class="__VISUAL_MJT__">
+        <geom contype="0" conaffinity="0" />
+      </default>
+      <default class="__STRUCTURAL_MJT__">
+        <geom contype="8" conaffinity="15" group="4" friction="0.9 0.9 0.001" solref="0.025" solimp="0.998 0.998" density="500" />
+      </default>
+      <default class="__DYNAMIC_MJT__">
+        <geom conaffinity="15" group="4" friction="0.9 0.9 0.001" solref="0.025" solimp="0.998 0.998" density="500" />
+      </default>
+      <default class="__ARTICULABLE_DYNAMIC_MJT__">
+        <geom contype="0" conaffinity="7" group="4" friction="0.9 0.9 0.001" solref="0.025" solimp="0.998 0.998" density="500" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <texture type="2d" name="b02c7301b23d40fb926f7c3c6b32cb9f_albedo" file="b02c7301b23d40fb926f7c3c6b32cb9f_visual_0.png" />
+    <material name="b02c7301b23d40fb926f7c3c6b32cb9f_mat" texture="b02c7301b23d40fb926f7c3c6b32cb9f_albedo" />
+    <mesh name="b02c7301b23d40fb926f7c3c6b32cb9f_visual_mesh" content_type="model/obj" file="b02c7301b23d40fb926f7c3c6b32cb9f_visual.obj" scale="-1.2 1.2 1.2" />
+  </asset>
+  <worldbody>
+    <body name="b02c7301b23d40fb926f7c3c6b32cb9f" quat="0.707106781187 0.707106781187 0 0">
+      <geom name="b02c7301b23d40fb926f7c3c6b32cb9f_visual" class="__VISUAL_MJT__" type="mesh" mass="1e-08" material="b02c7301b23d40fb926f7c3c6b32cb9f_mat" mesh="b02c7301b23d40fb926f7c3c6b32cb9f_visual_mesh" contype="0" conaffinity="0" group="0" />
+    </body>
+  </worldbody>
+</mujoco>

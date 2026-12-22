@@ -1,0 +1,40 @@
+{
+  "asset_id": "d58cf1b7bcf94455b9a58b973c1f0886",
+  "bbox_m": {
+    "max": [
+      0.5993914900856762,
+      0.5512672946118766,
+      0.39067009688222787
+    ],
+    "min": [
+      -0.6006085099137857,
+      -0.5491177068407762,
+      -0.39070928957261664
+    ]
+  },
+  "category": "cabinet",
+  "description": "A modern storage cabinet with a white top and four drawers featuring yellow handles, contrasted by black sides.",
+  "dimensions_m": [
+    1.199999999999462,
+    1.1003850014526528,
+    0.7813793864548445
+  ],
+  "files": {
+    "d58cf1b7bcf94455b9a58b973c1f0886_visual.mtl": "fb731938f35bf8b4bcaf75545f711345523ce65a2a8d55b6346506eda9524839",
+    "d58cf1b7bcf94455b9a58b973c1f0886_visual.obj": "ce0aadb6ae4d5cee12d6306b5400fb0f6523a0808134368e62cd0afeab007cf4",
+    "d58cf1b7bcf94455b9a58b973c1f0886_visual_0.png": "e538c1baf5f8b9bff1a99ef0f856b5045af9ca3cc35b872cab00f37927593b02",
+    "model.xml": "1611efeaba6b31749302fe5208aba6cf39d49219761b5e42f782e00678e4f907"
+  },
+  "license": {
+    "attribution": "Model by underbrine, licensed under CC-BY-4.0.",
+    "creator": "underbrine",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/d58cf1b7bcf94455b9a58b973c1f0886"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.199999999999462,
+  "scale": 0.9646265686144326,
+  "schema_version": 1,
+  "source_package_sha256": "1a4f134eea6673da7bfc5b3a101fe45397ccc6a7cd0efe83681460862ffd7fed"
+}

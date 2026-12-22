@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "eb02cd20aafd4e21bc1a5f3252e8a914",
+  "category": "stapler",
+  "description": "A sleek black stapler with vibrant pink, yellow, and red stripes, featuring a modern design and durable metal components.",
+  "display_name": "stapler",
+  "hashes": {
+    "content_sha256": "90c1a02eb6cc2ddb5cf1ad7405ad41a16c7249bc02e38583d2302ee5c13466c1",
+    "package_sha256": "d9670b66928686c7009af1610bc4a66cd518ed05773bd2273240dec8cb5f06d4"
+  },
+  "license": {
+    "attribution": "Model by Henry VIII (henryviii), licensed under CC-BY-4.0.",
+    "creator": "Henry VIII",
+    "creator_profile_url": "https://sketchfab.com/henryviii",
+    "creator_username": "henryviii",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/eb02cd20aafd4e21bc1a5f3252e8a914",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.021819038010878648,
+        "finite": true,
+        "residual_qvel_max": 4.539440412439591e-14,
+        "resting_bbox_z_m": [
+          -0.007059889906511255,
+          0.05233018114988884
+        ],
+        "settled_quaternion_wxyz": [
+          0.7209184477262848,
+          -0.6930105530268126,
+          -0.0032636027335978353,
+          0.0015211898607711749
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.02600192900699126,
+        "finite": true,
+        "residual_qvel_max": 0.0028049955500385583,
+        "resting_bbox_z_m": [
+          -0.006964962330739878,
+          0.05859670107296955
+        ],
+        "settled_quaternion_wxyz": [
+          0.2550632465592502,
+          0.25499128749180533,
+          -0.6594115121477991,
+          -0.6596200733792746
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.01824811482979124,
+        "finite": true,
+        "residual_qvel_max": 4.240802597644008e-14,
+        "resting_bbox_z_m": [
+          -0.0026699720163537183,
+          0.041988965814502316
+        ],
+        "settled_quaternion_wxyz": [
+          0.702216039005771,
+          0.058787790725070954,
+          0.705289864087982,
+          -0.07747798293364766
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.01824811482979124,
+        "finite": true,
+        "residual_qvel_max": 4.714632978592346e-14,
+        "resting_bbox_z_m": [
+          -0.002669972016353734,
+          0.041988965814502344
+        ],
+        "settled_quaternion_wxyz": [
+          -0.63343384250241,
+          0.33024889269788854,
+          -0.625959635755691,
+          -0.3128446426727697
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.017628534143566642,
+        "finite": true,
+        "residual_qvel_max": 2.6417537955856474e-14,
+        "resting_bbox_z_m": [
+          -0.007370050778934224,
+          0.04045948690034636
+        ],
+        "settled_quaternion_wxyz": [
+          0.3939099215815866,
+          -0.6066458947955226,
+          -0.365432520680807,
+          -0.5858965820315053
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.01824811482979123,
+        "finite": true,
+        "residual_qvel_max": 4.289838302060587e-14,
+        "resting_bbox_z_m": [
+          -0.0026699720163537236,
+          0.04198896581450231
+        ],
+        "settled_quaternion_wxyz": [
+          -0.16894949275698623,
+          0.691478017264668,
+          -0.15082423002721512,
+          -0.6859783321458325
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.10220998323416178,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 5,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.038982546112564076,
+        0.09944996546117765,
+        0.023868369971341178
+      ],
+      "min": [
+        -0.03840512042773849,
+        -0.09784108424976595,
+        -0.020790567859514858
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.48953142849345455,
+      -0.5232124608402271,
+      0.4765905134862555,
+      0.5093811773059336
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/eb02cd20aafd4e21bc1a5f3252e8a914/eb02cd20aafd4e21bc1a5f3252e8a914.xml",
+    "package_index": {
+      "offset": 1388881408,
+      "path": "objaverse_eb02cd20aafd4e21bc1a5f3252e8a914.tar.zst",
+      "shard_id": 63,
+      "size": 160805
+    },
+    "package_path": "objaverse_eb02cd20aafd4e21bc1a5f3252e8a914.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/eb02cd20aafd4e21bc1a5f3252e8a914"
+  }
+}

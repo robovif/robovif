@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "c67efef1abeb41969eef84c06311fac6",
+  "category": "scissors",
+  "description": "A pair of scissors with sharp metal blades and blue ergonomic handles, ideal for precise cutting tasks.",
+  "display_name": "scissors",
+  "hashes": {
+    "content_sha256": "97f836948a2c6f42257a876715b8c50284b4cba1754d14dba106541479a2e1d8",
+    "package_sha256": "557b92fcef4499d95eb108742ff040788635f1672abbba1cddc7fd40a0293c55"
+  },
+  "license": {
+    "attribution": "Model by Skript47, licensed under CC-BY-4.0.",
+    "creator": "Skript47",
+    "creator_profile_url": "https://sketchfab.com/Skript47",
+    "creator_username": "Skript47",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/c67efef1abeb41969eef84c06311fac6",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.005232774949733116,
+        "finite": true,
+        "residual_qvel_max": 9.917747421617162e-16,
+        "resting_bbox_z_m": [
+          -0.00047454284804506613,
+          0.01085140647006392
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999998271280652,
+          -0.0005879992609936218,
+          7.974951047170187e-07,
+          2.699326024362711e-07
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.03117879288280522,
+        "finite": true,
+        "residual_qvel_max": 5.538919773125034e-15,
+        "resting_bbox_z_m": [
+          -0.03183524098353849,
+          0.0742644359128714
+        ],
+        "settled_quaternion_wxyz": [
+          0.7043773331146024,
+          -0.10858944351796511,
+          -0.7006831813389759,
+          0.03322626580749083
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.005232774949733117,
+        "finite": true,
+        "residual_qvel_max": 9.280807401389164e-16,
+        "resting_bbox_z_m": [
+          -0.0004745428480450835,
+          0.010851406470063933
+        ],
+        "settled_quaternion_wxyz": [
+          0.21919762812797747,
+          -0.00012966632084503887,
+          -0.0005735245523654225,
+          0.9756803032137648
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.0052327749497330924,
+        "finite": true,
+        "residual_qvel_max": 9.783495684849418e-16,
+        "resting_bbox_z_m": [
+          -0.0004745428480450757,
+          0.010851406470063888
+        ],
+        "settled_quaternion_wxyz": [
+          -0.9976162079465247,
+          0.0005866527355558358,
+          3.977857202566279e-05,
+          -0.06900402813334455
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.005084436683233646,
+        "finite": true,
+        "residual_qvel_max": 9.234811393337351e-16,
+        "resting_bbox_z_m": [
+          -0.0005461551285426917,
+          0.010866366943568514
+        ],
+        "settled_quaternion_wxyz": [
+          0.00012181678669643063,
+          -0.8254998663676136,
+          -0.564402290925211,
+          9.892468965104236e-05
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.005084314377657124,
+        "finite": true,
+        "residual_qvel_max": 9.721177664244565e-16,
+        "resting_bbox_z_m": [
+          -0.0005448618606998272,
+          0.010866154021991557
+        ],
+        "settled_quaternion_wxyz": [
+          0.00015590878596576457,
+          -0.9621468543078742,
+          -0.27253147749192086,
+          1.4628131702656054e-05
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.02598326557553752,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 5,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.03455043794001035,
+        0.10104558016072841,
+        0.005753526086721294
+      ],
+      "min": [
+        -0.03505274864941808,
+        -0.1004069189477963,
+        -0.005657489795970099
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.0001539937763342152,
+      -0.999999987739234,
+      -4.375832141079175e-09,
+      -2.8415640565656302e-05
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/c67efef1abeb41969eef84c06311fac6/c67efef1abeb41969eef84c06311fac6.xml",
+    "package_index": {
+      "offset": 1869135360,
+      "path": "objaverse_c67efef1abeb41969eef84c06311fac6.tar.zst",
+      "shard_id": 53,
+      "size": 85891
+    },
+    "package_path": "objaverse_c67efef1abeb41969eef84c06311fac6.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/c67efef1abeb41969eef84c06311fac6"
+  }
+}

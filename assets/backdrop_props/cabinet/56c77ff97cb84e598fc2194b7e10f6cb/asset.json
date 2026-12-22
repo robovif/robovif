@@ -1,0 +1,40 @@
+{
+  "asset_id": "56c77ff97cb84e598fc2194b7e10f6cb",
+  "bbox_m": {
+    "max": [
+      0.4798204816130287,
+      0.211656804728114,
+      0.5998967585653355
+    ],
+    "min": [
+      -0.4798210883919968,
+      -0.21001180039493236,
+      -0.6001032414342472
+    ]
+  },
+  "category": "cabinet",
+  "description": "A wooden cabinet with 25 small drawers, each with a round knob, standing on tapered legs. It features a minimalist design with a natural wood finish.",
+  "dimensions_m": [
+    0.9596415700050255,
+    0.4216686051230464,
+    1.1999999999995827
+  ],
+  "files": {
+    "56c77ff97cb84e598fc2194b7e10f6cb_visual.mtl": "2d5fa303f2676c1c1b5898075e744f29dbb8f0d8057515b23c40a4210f42c054",
+    "56c77ff97cb84e598fc2194b7e10f6cb_visual.obj": "d78969d2b1a60b371a42cd2a4116c96e3f10be2caaf2b2a944f5cc73b967cd4b",
+    "56c77ff97cb84e598fc2194b7e10f6cb_visual_0.png": "83f2e1c829e28100a34d015ad9b0f91875c086f25e048a3ea2a6fb5d3e03cb06",
+    "model.xml": "46023d94387d2fe6d8ae19d633929f39b893e3c232af8b0096b5ba0fa038da32"
+  },
+  "license": {
+    "attribution": "Model by classe-saga, licensed under CC-BY-4.0.",
+    "creator": "classe-saga",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/56c77ff97cb84e598fc2194b7e10f6cb"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.1999999999995827,
+  "scale": 0.9969260085633467,
+  "schema_version": 1,
+  "source_package_sha256": "d9cc3afeb374a6ef5551c0e9ab1ddce61d8ca2d622d0c61333ddfc9223e66d6c"
+}

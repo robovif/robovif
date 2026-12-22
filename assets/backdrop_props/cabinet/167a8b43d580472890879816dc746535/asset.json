@@ -1,0 +1,40 @@
+{
+  "asset_id": "167a8b43d580472890879816dc746535",
+  "bbox_m": {
+    "max": [
+      0.5999982910837747,
+      0.2988992741252703,
+      0.29854222138228104
+    ],
+    "min": [
+      -0.6000017089159285,
+      -0.2714065565637215,
+      -0.28173583717651346
+    ]
+  },
+  "category": "cabinet",
+  "description": "A rectangular cabinet with carved front panels and a smooth, flat top, finished in light beige.",
+  "dimensions_m": [
+    1.199999999999703,
+    0.5703058306889918,
+    0.5802780585587946
+  ],
+  "files": {
+    "167a8b43d580472890879816dc746535_visual.mtl": "d99acf9ea975de95dbf2d4257122a48baa8e004a3e164f49a872c4e072b9b840",
+    "167a8b43d580472890879816dc746535_visual.obj": "e15b6e622b3b903bcc0d8c0fa48f27e7b0534e5e3b67a76cc8f5629d33afd08c",
+    "167a8b43d580472890879816dc746535_visual_0.png": "097babbbde0ce270e1562e07f6c29a32c1eb84a240e4a80d19159d0908aeb074",
+    "model.xml": "aee146b0e597b89f119454776111ff9e155818fdfc068b6db03b44f57f4d410c"
+  },
+  "license": {
+    "attribution": "Model by wood-cutter, licensed under CC-BY-4.0.",
+    "creator": "wood-cutter",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/167a8b43d580472890879816dc746535"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.199999999999703,
+  "scale": 0.6513961101461613,
+  "schema_version": 1,
+  "source_package_sha256": "a08ddddbfb32db21014ced43429b5e76957f1c44e9c1c578d521404a6d081c57"
+}

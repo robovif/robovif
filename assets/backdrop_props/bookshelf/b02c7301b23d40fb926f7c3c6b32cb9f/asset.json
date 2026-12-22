@@ -1,0 +1,40 @@
+{
+  "asset_id": "b02c7301b23d40fb926f7c3c6b32cb9f",
+  "bbox_m": {
+    "max": [
+      0.5763540029525787,
+      0.2610000014305128,
+      0.9000000000000044
+    ],
+    "min": [
+      -0.5763540029525787,
+      -0.2610000014305128,
+      -0.9000000000000048
+    ]
+  },
+  "category": "bookshelf",
+  "description": "A dark wooden bookshelf with four shelves and a modern, angled design.",
+  "dimensions_m": [
+    1.1527080059051573,
+    0.5220000028610255,
+    1.8000000000000091
+  ],
+  "files": {
+    "b02c7301b23d40fb926f7c3c6b32cb9f_visual.mtl": "53e44d9592b880e1a28e4f72e9f5b6e865d60628dcaae0e4f2ac0308846028e6",
+    "b02c7301b23d40fb926f7c3c6b32cb9f_visual.obj": "c36f4d5362a8184fac60c4f04197cfb5db20cbd9a531d8c6ae860a3b6246effd",
+    "b02c7301b23d40fb926f7c3c6b32cb9f_visual_0.png": "e96b5e568ccb6f87ba688a08839ecd194bda63c15eddf49e4a3e9e2c26bb9f32",
+    "model.xml": "b8ca7bdcc49f24b20cd39eb6db5b1586ae609a8e0a98c4e2885bc76777857e7b"
+  },
+  "license": {
+    "attribution": "Model by Sanzid (sanzid), licensed under CC-BY-4.0.",
+    "creator": "Sanzid",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/b02c7301b23d40fb926f7c3c6b32cb9f"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 1.8000000000000091,
+  "scale": 1.199999999999994,
+  "schema_version": 1,
+  "source_package_sha256": "836f777e6d2be8dab048cc64040f7600a76bdd32ce27fcf07efab6fcd0d036df"
+}

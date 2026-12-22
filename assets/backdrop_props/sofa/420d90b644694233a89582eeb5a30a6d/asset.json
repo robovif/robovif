@@ -1,0 +1,40 @@
+{
+  "asset_id": "420d90b644694233a89582eeb5a30a6d",
+  "bbox_m": {
+    "max": [
+      0.8999917666210905,
+      0.43013154183875624,
+      0.35941017650641316
+    ],
+    "min": [
+      -0.9000082333789525,
+      -0.41910107929153695,
+      -0.36928960886232265
+    ]
+  },
+  "category": "sofa",
+  "description": "A luxurious black leather sofa with a quilted pattern and dark wooden legs, offering a modern and sophisticated look.",
+  "dimensions_m": [
+    1.800000000000043,
+    0.8492326211302932,
+    0.7286997853687358
+  ],
+  "files": {
+    "420d90b644694233a89582eeb5a30a6d_visual.mtl": "237ef2017f76988280a886db2d2d7de0632cf971265525582f1c54e48e7c962d",
+    "420d90b644694233a89582eeb5a30a6d_visual.obj": "2f9d6b37216a183ba337058b59f94d935f4de68827f8dff9a861fdf7a9ff4742",
+    "420d90b644694233a89582eeb5a30a6d_visual_0.png": "1c3edbab200e6695c1df91d632dfdde56b7ea92d23af8fccb6d529b49cc168e4",
+    "model.xml": "9535add08892c513d590d7221be1a3b9a6208319c8f61670e7c45061d3e28090"
+  },
+  "license": {
+    "attribution": "Model by mengutay, licensed under CC-BY-4.0.",
+    "creator": "mengutay",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/420d90b644694233a89582eeb5a30a6d"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.800000000000043,
+  "scale": 0.7154561412179827,
+  "schema_version": 1,
+  "source_package_sha256": "26389a0fb93c1cce4df90ecb1f11375fcc972a8639b6b785320fda8a5474f0c9"
+}

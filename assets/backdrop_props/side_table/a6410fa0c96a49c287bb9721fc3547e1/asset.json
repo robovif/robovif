@@ -1,0 +1,40 @@
+{
+  "asset_id": "a6410fa0c96a49c287bb9721fc3547e1",
+  "bbox_m": {
+    "max": [
+      0.1500000208018062,
+      0.2999999404078805,
+      0.14999996654931355
+    ],
+    "min": [
+      -0.14999997919805758,
+      -0.300000059591847,
+      -0.1500000334505502
+    ]
+  },
+  "category": "side_table",
+  "description": "A modern rectangular wooden coffee table with a dark finish and a hollow center for storage.",
+  "dimensions_m": [
+    0.29999999999986376,
+    0.5999999999997275,
+    0.29999999999986376
+  ],
+  "files": {
+    "a6410fa0c96a49c287bb9721fc3547e1_visual.mtl": "7b1558b18a563bf29755bd2cd2f1186daf39ea67690cfe57406950f89839fe46",
+    "a6410fa0c96a49c287bb9721fc3547e1_visual.obj": "d03c83590c3126f7e9023a32bf28232733449d7cfbc84f049ca9f7d6bb5a90da",
+    "a6410fa0c96a49c287bb9721fc3547e1_visual_0.png": "7af7c4db683c3972061b05604a19f598852c72c79231ee4405f4701d84a3420f",
+    "model.xml": "a0744578fae0b59b3e922b23c8eee6eccfc7ebb1ee80a434ff4a85bc8facf66d"
+  },
+  "license": {
+    "attribution": "Model by PatoCela, licensed under CC-BY-4.0.",
+    "creator": "PatoCela",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/a6410fa0c96a49c287bb9721fc3547e1"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.5999999999997275,
+  "scale": 0.6666666843273028,
+  "schema_version": 1,
+  "source_package_sha256": "8f00cb94c34f3b3de0f5780367a8ba50d3a99410daf49077322f22f874a1b02a"
+}

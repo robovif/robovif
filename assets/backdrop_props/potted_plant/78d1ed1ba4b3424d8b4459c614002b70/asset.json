@@ -1,0 +1,40 @@
+{
+  "asset_id": "78d1ed1ba4b3424d8b4459c614002b70",
+  "bbox_m": {
+    "max": [
+      0.5409848887636972,
+      0.5133245700832985,
+      0.5017236528644585
+    ],
+    "min": [
+      -0.6047499824811458,
+      -0.6100041508769266,
+      -0.4982763471362432
+    ]
+  },
+  "category": "potted_plant",
+  "description": "A vibrant potted plant with two blooming orange Gerbera daisies in a terracotta pot, featuring broad green leaves and sturdy stems.",
+  "dimensions_m": [
+    1.145734871244843,
+    1.1233287209602252,
+    1.0000000000007017
+  ],
+  "files": {
+    "78d1ed1ba4b3424d8b4459c614002b70_visual.mtl": "a6a95deda5472a6d300412624dee31d3dff0b27bf395ade37cc0f5b120fcab2f",
+    "78d1ed1ba4b3424d8b4459c614002b70_visual.obj": "b5ef4bb6f651c6f77b9c73f458c70cb64fb0c0fa45339012ba5278786d0f70df",
+    "78d1ed1ba4b3424d8b4459c614002b70_visual_0.png": "a832982f8af059e8a4c1c2f2c60c05080162ed1af98231671c76dd547c4dec07",
+    "model.xml": "8b14bd1cd2216ea3465cb3ada385ac8fc54862d0eeab1c52bb6326ec445979bd"
+  },
+  "license": {
+    "attribution": "Model by Lassi Kaukonen (thesidekick), licensed under CC-BY-4.0.",
+    "creator": "Lassi Kaukonen",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/78d1ed1ba4b3424d8b4459c614002b70"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "height_z",
+  "principal_m": 1.0000000000007017,
+  "scale": 3.1164476179478133,
+  "schema_version": 1,
+  "source_package_sha256": "1fd8f7a0172ecef6c271790fcd4fa6a56c7a054c607da5abd2ca77e0afa41752"
+}

@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "2974dacfb5bf460fac5ea1ad6164e196",
+  "category": "wrench",
+  "description": "A weathered, double-ended open wrench with a rusty red and black surface, made of metal.",
+  "display_name": "wrench",
+  "hashes": {
+    "content_sha256": "1fe63a3b3cb0f672ee51ce865083d1bc992fae9e3bd0f9129b5371253e03c806",
+    "package_sha256": "c073344290f673b5fba36e4b5f1debab7def250eb4b1f10816722b3640c4fa99"
+  },
+  "license": {
+    "attribution": "Model by Pokkin (NEnikkop75), licensed under CC-BY-4.0.",
+    "creator": "Pokkin",
+    "creator_profile_url": "https://sketchfab.com/NEnikkop75",
+    "creator_username": "NEnikkop75",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/2974dacfb5bf460fac5ea1ad6164e196",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.005066966542421814,
+        "finite": true,
+        "residual_qvel_max": 4.497898341202627e-14,
+        "resting_bbox_z_m": [
+          -0.005556866146317541,
+          0.015456408202728082
+        ],
+        "settled_quaternion_wxyz": [
+          0.765247505154831,
+          0.6323381506564014,
+          0.08626457191818636,
+          0.08428014422461245
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.005066966542421824,
+        "finite": true,
+        "residual_qvel_max": 2.2825031775250635e-14,
+        "resting_bbox_z_m": [
+          -0.0055568661463175385,
+          0.015456408202728113
+        ],
+        "settled_quaternion_wxyz": [
+          0.749790429914889,
+          0.6250872405774217,
+          -0.12868199101307615,
+          -0.17470317130568305
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.0050669665424218175,
+        "finite": true,
+        "residual_qvel_max": 3.295576209936824e-14,
+        "resting_bbox_z_m": [
+          -0.005556866146317599,
+          0.015456408202728044
+        ],
+        "settled_quaternion_wxyz": [
+          0.5640486657772669,
+          0.4786622844216553,
+          -0.4221084346658169,
+          -0.523980905655064
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.005066966542421813,
+        "finite": true,
+        "residual_qvel_max": 2.918919220695391e-14,
+        "resting_bbox_z_m": [
+          -0.005556866146317491,
+          0.015456408202728106
+        ],
+        "settled_quaternion_wxyz": [
+          -0.7669189593789546,
+          -0.6369784022484216,
+          0.039390712266115596,
+          0.06739582035495488
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.005331520747451786,
+        "finite": true,
+        "residual_qvel_max": 3.9825067493745817e-14,
+        "resting_bbox_z_m": [
+          -0.004988604976560418,
+          0.016060705182467626
+        ],
+        "settled_quaternion_wxyz": [
+          -0.2977427447942344,
+          0.37685789578164874,
+          -0.6709933052628342,
+          0.5648852702999789
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.005066966542421812,
+        "finite": true,
+        "residual_qvel_max": 3.390260347471083e-14,
+        "resting_bbox_z_m": [
+          -0.00555686614631738,
+          0.015456408202728183
+        ],
+        "settled_quaternion_wxyz": [
+          0.47594873535547083,
+          0.4073969597008899,
+          -0.49124416573660734,
+          -0.605127827958477
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.03162085107029251,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 4,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.13113974781200105,
+        0.057600796340165454,
+        0.010902144778148968
+      ],
+      "min": [
+        -0.13163920687784345,
+        -0.05280751666373318,
+        -0.010147165380879088
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.6384704228207935,
+      -0.7695348789278763,
+      -0.008364175630268368,
+      -0.010081163748405399
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/2974dacfb5bf460fac5ea1ad6164e196/2974dacfb5bf460fac5ea1ad6164e196.xml",
+    "package_index": {
+      "offset": 647522816,
+      "path": "objaverse_2974dacfb5bf460fac5ea1ad6164e196.tar.zst",
+      "shard_id": 11,
+      "size": 1430181
+    },
+    "package_path": "objaverse_2974dacfb5bf460fac5ea1ad6164e196.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/2974dacfb5bf460fac5ea1ad6164e196"
+  }
+}

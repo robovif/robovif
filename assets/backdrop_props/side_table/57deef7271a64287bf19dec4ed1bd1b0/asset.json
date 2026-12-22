@@ -1,0 +1,40 @@
+{
+  "asset_id": "57deef7271a64287bf19dec4ed1bd1b0",
+  "bbox_m": {
+    "max": [
+      0.2999739023957716,
+      0.15094813513346272,
+      0.12133650649795912
+    ],
+    "min": [
+      -0.30002609760465876,
+      -0.1520655232253161,
+      -0.1209019640433323
+    ]
+  },
+  "category": "side_table",
+  "description": "A modern rectangular coffee table with a warm wood finish and sleek metal legs, featuring an open shelf design.",
+  "dimensions_m": [
+    0.6000000000004304,
+    0.3030136583587788,
+    0.2422384705412914
+  ],
+  "files": {
+    "57deef7271a64287bf19dec4ed1bd1b0_visual.mtl": "3fcb1f1b9d1449b93935bc2d0ed9c9cbf453f62bd8a7d6f9427fb8f45a7b1bec",
+    "57deef7271a64287bf19dec4ed1bd1b0_visual.obj": "7babffa06fcefd8abf7c95dc756e15e95abd42a1ff28f28d1fb029a2e5d3bb99",
+    "57deef7271a64287bf19dec4ed1bd1b0_visual_0.png": "cea571966418f491d806d1711fb0a3040b4c178a4ef2077d7f3eba9771275e27",
+    "model.xml": "ec7814c661fc166403debbe1fa738082afaf2e8a805403168b81c35ec53bdcbc"
+  },
+  "license": {
+    "attribution": "Model by burns (ongbernardkevin), licensed under CC-BY-4.0.",
+    "creator": "burns",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/57deef7271a64287bf19dec4ed1bd1b0"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 0.6000000000004304,
+  "scale": 0.5288329497546206,
+  "schema_version": 1,
+  "source_package_sha256": "967e238de0db660142fc122acf13e549c57688235a986a863b8eec9f9571cc7d"
+}

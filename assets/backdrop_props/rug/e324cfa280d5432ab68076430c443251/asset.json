@@ -1,0 +1,40 @@
+{
+  "asset_id": "e324cfa280d5432ab68076430c443251",
+  "bbox_m": {
+    "max": [
+      0.31724390088462656,
+      0.8000000000025854,
+      0.005944049397901967
+    ],
+    "min": [
+      -0.31724390088462656,
+      -0.8000000000025854,
+      -0.005944049397901967
+    ]
+  },
+  "category": "rug",
+  "description": "A rectangular rug with green and gold dragon motifs, framed by a geometric border, offering a luxurious and traditional aesthetic.",
+  "dimensions_m": [
+    0.6344878017692531,
+    1.6000000000051708,
+    0.011888098795803935
+  ],
+  "files": {
+    "e324cfa280d5432ab68076430c443251_visual.mtl": "a5e9bda2cd4cee4481cb8dbb89e4e25c7b094985463beed4c7c70525ce175121",
+    "e324cfa280d5432ab68076430c443251_visual.obj": "db348d0c91e404bdead0424a807b8930119179eea5c6fcfb19e9058035092b96",
+    "e324cfa280d5432ab68076430c443251_visual_0.png": "7191425ad12b46f24cf9b7f35994b7c08cd450f2ed2b4bdc4ccc210fc85b3c4c",
+    "model.xml": "d074e2cbed3f080a3311a5d9ca71f2922dfaed47a13faa17ae67b40af5dec36a"
+  },
+  "license": {
+    "attribution": "Model by Anaïs Faure (draeskai), licensed under CC-BY-4.0.",
+    "creator": "Anaïs Faure",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/e324cfa280d5432ab68076430c443251"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.6000000000051708,
+  "scale": 1.1888027096161582,
+  "schema_version": 1,
+  "source_package_sha256": "45b15c35ca9b83600e93b99bea95ad8d8c87800645ca1dfa8cf8247e9a552dd2"
+}

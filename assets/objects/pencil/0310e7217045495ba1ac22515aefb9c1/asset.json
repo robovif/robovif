@@ -1,0 +1,158 @@
+{
+  "accepted": true,
+  "asset_id": "0310e7217045495ba1ac22515aefb9c1",
+  "category": "pencil",
+  "description": "A bright green pencil with a sharpened graphite tip and a white eraser encased in a metallic ferrule.",
+  "display_name": "pencil",
+  "hashes": {
+    "content_sha256": "2e8d3dba42a4e4eca240c58cd66d3b71b9d0a33e076106155ec032936054b731",
+    "package_sha256": "0ad454def347a44d5ab10d23abb6c21b6a98faa3e4414a78512850228d056be6"
+  },
+  "license": {
+    "attribution": "Model by hugywagy, licensed under CC-BY-4.0.",
+    "creator": "hugywagy",
+    "creator_profile_url": "https://sketchfab.com/hugywagy",
+    "creator_username": "hugywagy",
+    "license": "CC-BY-4.0",
+    "permitted": "true",
+    "source_url": "https://api.sketchfab.com/v3/models/0310e7217045495ba1ac22515aefb9c1",
+    "upstream_code": "by"
+  },
+  "physics": {
+    "drop_trials": [
+      {
+        "center_of_mass_z_m": 0.0039500479610034,
+        "finite": true,
+        "residual_qvel_max": 0.13191166399245888,
+        "resting_bbox_z_m": [
+          -0.0013478782260416362,
+          0.009183229775116045
+        ],
+        "settled_quaternion_wxyz": [
+          0.9999931278580315,
+          0.0028069527327633558,
+          0.001479673758925312,
+          -0.0019172424556012104
+        ],
+        "trial": 0
+      },
+      {
+        "center_of_mass_z_m": 0.004436975772482209,
+        "finite": true,
+        "residual_qvel_max": 3.6165579078026976e-14,
+        "resting_bbox_z_m": [
+          -0.00015112463926685374,
+          0.00914538250640627
+        ],
+        "settled_quaternion_wxyz": [
+          0.7019162056174458,
+          0.07553494394317271,
+          0.7042595954655451,
+          -0.07501023083429822
+        ],
+        "trial": 1
+      },
+      {
+        "center_of_mass_z_m": 0.004436975772482211,
+        "finite": true,
+        "residual_qvel_max": 4.367734506882323e-14,
+        "resting_bbox_z_m": [
+          -0.0001511246392668815,
+          0.009145382506406306
+        ],
+        "settled_quaternion_wxyz": [
+          -0.6560046205670863,
+          -0.26184678286506713,
+          -0.6581210890596093,
+          0.2607121635690231
+        ],
+        "trial": 2
+      },
+      {
+        "center_of_mass_z_m": 0.004351186547836058,
+        "finite": true,
+        "residual_qvel_max": 1.0303258385966063,
+        "resting_bbox_z_m": [
+          -0.0026089775205170654,
+          0.011137707246317394
+        ],
+        "settled_quaternion_wxyz": [
+          -0.829363621066628,
+          -0.15138267576735226,
+          0.46994528581349165,
+          -0.2615161522171102
+        ],
+        "trial": 3
+      },
+      {
+        "center_of_mass_z_m": 0.00443697577248222,
+        "finite": true,
+        "residual_qvel_max": 4.679821162420928e-14,
+        "resting_bbox_z_m": [
+          -0.00015112463926682165,
+          0.00914538250640625
+        ],
+        "settled_quaternion_wxyz": [
+          0.41352943227734235,
+          -0.5738807632424777,
+          0.41514813638269377,
+          0.5721068982966273
+        ],
+        "trial": 4
+      },
+      {
+        "center_of_mass_z_m": 0.004309586509091851,
+        "finite": true,
+        "residual_qvel_max": 2.3809466430489704e-14,
+        "resting_bbox_z_m": [
+          -0.0025446812822078257,
+          0.010987970664300819
+        ],
+        "settled_quaternion_wxyz": [
+          0.3894595489316378,
+          -0.37099181872969195,
+          -0.8238897123091204,
+          -0.17858351584845894
+        ],
+        "trial": 5
+      }
+    ],
+    "mass_kg": 0.004338509403708057,
+    "sanity_pass": true,
+    "sanity_reason": "bbox and mass inside category sanity limits",
+    "selected_drop_trial": 5,
+    "settle_steps": 2000,
+    "stable_bbox_m": {
+      "max": [
+        0.006653975776901481,
+        0.0750339836582822,
+        0.0068361582534089286
+      ],
+      "min": [
+        -0.006880066135464482,
+        -0.07529336854635355,
+        -0.006696493693099707
+      ]
+    },
+    "stable_quaternion_wxyz": [
+      0.0037789216292149173,
+      0.9035629347167567,
+      -0.0017918200831968363,
+      0.4284349800589951
+    ],
+    "timestep_s": 0.002
+  },
+  "schema_version": 1,
+  "source": {
+    "dataset": "allenai/molmospaces",
+    "mjcf": "source/0310e7217045495ba1ac22515aefb9c1/0310e7217045495ba1ac22515aefb9c1.xml",
+    "package_index": {
+      "offset": 1769617920,
+      "path": "objaverse_0310e7217045495ba1ac22515aefb9c1.tar.zst",
+      "shard_id": 0,
+      "size": 52482
+    },
+    "package_path": "objaverse_0310e7217045495ba1ac22515aefb9c1.tar.zst",
+    "uri": "https://api.sketchfab.com/v3/models/0310e7217045495ba1ac22515aefb9c1"
+  }
+}

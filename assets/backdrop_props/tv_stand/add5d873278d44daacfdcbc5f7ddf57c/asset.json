@@ -1,0 +1,40 @@
+{
+  "asset_id": "add5d873278d44daacfdcbc5f7ddf57c",
+  "bbox_m": {
+    "max": [
+      0.7000789492574623,
+      0.30172182460481584,
+      0.382256877743762
+    ],
+    "min": [
+      -0.6999210507461652,
+      -0.30137898283484316,
+      -0.381970222730571
+    ]
+  },
+  "category": "tv_stand",
+  "description": "A wooden TV stand with a light oak finish, featuring drawers and open shelves for storage.",
+  "dimensions_m": [
+    1.4000000000036275,
+    0.603100807439659,
+    0.7642271004743331
+  ],
+  "files": {
+    "add5d873278d44daacfdcbc5f7ddf57c_visual.mtl": "d7dc33b1b7e84ede410fd85532340ded454ed8fa1b561951d395c9e04b67d467",
+    "add5d873278d44daacfdcbc5f7ddf57c_visual.obj": "c9a33593756874ec8572b51c723eef5a2bb3c565ca9115ba73efe4947a0221bd",
+    "add5d873278d44daacfdcbc5f7ddf57c_visual_0.png": "1ce5cc65ff90f1c91a3d35e4720a7420ea94c564f11643604aba46fd0a26c8c0",
+    "model.xml": "591f0ac04d5e218f279b47a47c45a47dfe9b83df10286b7f17d7f1d8f4d72dcc"
+  },
+  "license": {
+    "attribution": "Model by vestram, licensed under CC-BY-4.0.",
+    "creator": "vestram",
+    "name": "CC-BY-4.0",
+    "source_url": "https://api.sketchfab.com/v3/models/add5d873278d44daacfdcbc5f7ddf57c"
+  },
+  "mjcf": "model.xml",
+  "principal_dimension": "longest_dimension",
+  "principal_m": 1.4000000000036275,
+  "scale": 1.2656826836667205,
+  "schema_version": 1,
+  "source_package_sha256": "d1fb790b3f01286156ee0d6209b0f2c5b2b0ff17b6782f44f1a16009511984ca"
+}
